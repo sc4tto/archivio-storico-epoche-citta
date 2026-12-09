@@ -1,5 +1,5 @@
 {
-  "versione": "0.5.1",
+  "versione": "0.5.2",
   "nota": "Dati bibliografici preliminari: le epoche si riferiscono al tipo di evidenza indicato, non necessariamente alla composizione; nessun luogo di composizione attribuito.",
   "opere": {
     "LET-1eb4ea36c69e1f": {
@@ -199,6 +199,242 @@
         {
           "ente": "UCL — Pyramid Texts",
           "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/pyramid.html",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-0debdc42e3264f": {
+      "titolo": "Canto di Kumarbi",
+      "tipologia": "mito hurro-ittita",
+      "cronologia": "Tradizione ittita del II millennio a.C.; data di composizione non stabilita.",
+      "epoche_documentate_o_proposte": [
+        "P2"
+      ],
+      "tipo_evidenza": "tradizione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Catalog of Hittite Texts",
+          "url": "https://hethport.net/CTH/index.php?l=Mythologie&lang=EN",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-d975e06146a90e": {
+      "titolo": "Canto di Ullikummi",
+      "tipologia": "poema mitologico hurro-ittita",
+      "cronologia": "Corpus ittita del II millennio a.C.; CTH 345.",
+      "epoche_documentate_o_proposte": [
+        "P2"
+      ],
+      "tipo_evidenza": "tradizione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Catalog of Hittite Texts",
+          "url": "https://hethport.net/CTH/index.php?l=Mythologie&lang=EN",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-791d5e3b6ad833": {
+      "titolo": "Mito di Telipinu",
+      "tipologia": "narrazione mitologica e rituale",
+      "cronologia": "Tradizione ittita del II millennio a.C.; singoli testimoni da identificare.",
+      "epoche_documentate_o_proposte": [
+        "P2"
+      ],
+      "tipo_evidenza": "tradizione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Catalog of Hittite Texts",
+          "url": "https://hethport.net/CTH/index.php?l=Mythologie&lang=EN",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-d7b36bd8924656": {
+      "titolo": "Ciclo di Baal",
+      "tipologia": "poesia mitologica ugaritica",
+      "cronologia": "Testimoni di Ugarit, tarda età del Bronzo; KTU 1.1–1.6.",
+      "epoche_documentate_o_proposte": [
+        "P2"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Universität Göttingen — Edition des ugaritischen poetischen Textkorpus",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-8f969e6a6c8323": {
+      "titolo": "Leggenda di Keret",
+      "tipologia": "poesia narrativa ugaritica",
+      "cronologia": "Testimoni di Ugarit, tarda età del Bronzo; KTU 1.14–1.16.",
+      "epoche_documentate_o_proposte": [
+        "P2"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Universität Göttingen — Edition des ugaritischen poetischen Textkorpus",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-03b9e45e70c5f0": {
+      "titolo": "Racconto di Aqhat",
+      "tipologia": "poesia narrativa ugaritica",
+      "cronologia": "Testimoni di Ugarit, tarda età del Bronzo; KTU 1.17–1.19.",
+      "epoche_documentate_o_proposte": [
+        "P2"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Universität Göttingen — Edition des ugaritischen poetischen Textkorpus",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-113ece38e8441b": {
+      "titolo": "Purimspiel",
+      "tipologia": "tradizione teatrale popolare",
+      "cronologia": "Sviluppo almeno dal XV secolo, secondo YIVO; attestazioni del termine nel XVI secolo. Non opera singola.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "tradizione_performativa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "YIVO — Purim-shpil",
+          "url": "https://encyclopedia.yivo.org/article/309",
+          "data_consultazione": "2026-12-09"
+        },
+        {
+          "ente": "Università di Milano — Il Purim-shpil",
+          "url": "https://riviste.unimi.it/index.php/AMonline/it/article/view/1159",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-6f02d245a7215b": {
+      "titolo": "Torah, profeti, racconti biblici",
+      "tipologia": "aggregato di testi religiosi",
+      "cronologia": "Formazione stratificata; cronologie dei singoli libri e redazioni da distinguere.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "corpus_non_unitario",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Oxford — The Role of Law in the Formation of the Pentateuch and the Canon",
+          "url": "https://academic.oup.com/edited-volume/34224/chapter/290208241",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-a9052dfad64af2": {
+      "titolo": "Tzachut Bedichuta de-Kiddushin",
+      "tipologia": "commedia ebraica",
+      "cronologia": "Circa 1550; attribuita a Giuda Leone de’ Sommi, nel contesto teatrale mantovano.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "composizione_probabile",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Sómmi, Giuda Leone de’",
+          "url": "https://www.treccani.it/enciclopedia/giuda-leone-de-sommi/",
+          "data_consultazione": "2026-12-09"
+        },
+        {
+          "ente": "Università di Milano — Purim e gli albori del teatro ebraico",
+          "url": "https://riviste.unimi.it/index.php/AMonline/it/article/view/1158",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-5127e9ff2eb74d": {
+      "titolo": "Avesta (fonte religiosa)",
+      "tipologia": "corpus religioso zoroastriano",
+      "cronologia": "Gāthās circa 1000 a.C. secondo una proposta discussa; trasmissione orale e stratificazione successiva. Epoche candidate non esaustive.",
+      "epoche_documentate_o_proposte": [
+        "P2",
+        "P3"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Encyclopaedia Iranica — AVESTA i",
+          "url": "https://www.iranicaonline.org/articles/avesta-holy-book/",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-a53dd738da882b": {
+      "titolo": "Ciclo di Rostam e Sohrab",
+      "tipologia": "episodio e tradizione epica",
+      "cronologia": "Attestato nello Šāhnāmeh completato nel 1010; non data di origine del ciclo orale.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "redazione_letteraria",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Encyclopaedia Iranica — ŠĀH-NĀMA",
+          "url": "https://www.iranicaonline.org/articles/sah-nama/",
+          "data_consultazione": "2026-12-09"
+        },
+        {
+          "ente": "Encyclopaedia Iranica — HOJIR",
+          "url": "https://www.iranicaonline.org/articles/hojir/",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-5027e4346a4272": {
+      "titolo": "Taʿziyeh (tradizione rituale e teatrale; datazione dei singoli testi da verificare)",
+      "tipologia": "tradizione rituale e teatrale",
+      "cronologia": "Rituali di lutto in età safavide; sviluppo teatrale in età moderna. Singoli copioni ante 1800 da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "tradizione_performativa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Encyclopaedia Iranica — TAʿZIA",
+          "url": "https://www.iranicaonline.org/articles/tazia/",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-4c7588deb9b354": {
+      "titolo": "Šāhnāmeh (epica)",
+      "tipologia": "epica persiana",
+      "cronologia": "Ferdowsi; completamento nel 1010.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "completamento_redazione",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Encyclopaedia Iranica — ŠĀH-NĀMA",
+          "url": "https://www.iranicaonline.org/articles/sah-nama/",
           "data_consultazione": "2026-12-09"
         }
       ]
