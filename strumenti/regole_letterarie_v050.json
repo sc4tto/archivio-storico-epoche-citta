@@ -1,0 +1,379 @@
+{
+  "versione": "0.5.0",
+  "nota": "Finestre di ricerca orientative per tradizione, non datazioni delle opere. Non esaustive; nessuna assegnazione automatica di luogo di composizione o città. Le corrispondenze con macroregioni sono proposte da verificare.",
+  "regole": {
+    "10": {
+      "area_culturale": "Iran",
+      "macroregioni_prefissi": [
+        "Asia sud-occidentale"
+      ],
+      "epoche_da_esaminare": [
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ]
+    },
+    "11": {
+      "area_culturale": "Asia meridionale",
+      "macroregioni_prefissi": [
+        "Asia meridionale"
+      ],
+      "epoche_da_esaminare": [
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ]
+    },
+    "12": {
+      "area_culturale": "Asia meridionale",
+      "macroregioni_prefissi": [
+        "Asia meridionale"
+      ],
+      "epoche_da_esaminare": [
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ]
+    },
+    "13": {
+      "area_culturale": "Cina",
+      "macroregioni_prefissi": [
+        "Asia orientale"
+      ],
+      "epoche_da_esaminare": [
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ]
+    },
+    "14": {
+      "area_culturale": "Giappone",
+      "macroregioni_prefissi": [
+        "Asia orientale"
+      ],
+      "epoche_da_esaminare": [
+        "P4",
+        "P5",
+        "P6"
+      ]
+    },
+    "15": {
+      "area_culturale": "Corea",
+      "macroregioni_prefissi": [
+        "Asia orientale"
+      ],
+      "epoche_da_esaminare": [
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ]
+    },
+    "16": {
+      "area_culturale": "Tibet e Mongolia",
+      "macroregioni_prefissi": [
+        "Asia orientale"
+      ],
+      "epoche_da_esaminare": [
+        "P4",
+        "P5",
+        "P6"
+      ]
+    },
+    "17": {
+      "area_culturale": "Asia sud-orientale",
+      "macroregioni_prefissi": [
+        "Asia sud-orientale"
+      ],
+      "epoche_da_esaminare": [
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ]
+    },
+    "18": {
+      "area_culturale": "Asia sud-orientale",
+      "macroregioni_prefissi": [
+        "Asia sud-orientale"
+      ],
+      "epoche_da_esaminare": [
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ]
+    },
+    "19": {
+      "area_culturale": "Mondo arabo-islamico",
+      "macroregioni_prefissi": [
+        "Asia sud-occidentale",
+        "Valle del Nilo",
+        "Mediterraneo europeo",
+        "Africa subsahariana"
+      ],
+      "epoche_da_esaminare": [
+        "P4",
+        "P5",
+        "P6"
+      ]
+    },
+    "20": {
+      "area_culturale": "Mondo bizantino",
+      "macroregioni_prefissi": [
+        "Mediterraneo europeo",
+        "Asia sud-occidentale"
+      ],
+      "epoche_da_esaminare": [
+        "P3",
+        "P4",
+        "P5"
+      ]
+    },
+    "21": {
+      "area_culturale": "Europa medievale occidentale",
+      "macroregioni_prefissi": [
+        "Mediterraneo europeo"
+      ],
+      "epoche_da_esaminare": [
+        "P4",
+        "P5"
+      ]
+    },
+    "22": {
+      "area_culturale": "Mondo celtico",
+      "macroregioni_prefissi": [
+        "Mediterraneo europeo"
+      ],
+      "epoche_da_esaminare": [
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ]
+    },
+    "23": {
+      "area_culturale": "Mondo germanico e nordico",
+      "macroregioni_prefissi": [
+        "Mediterraneo europeo"
+      ],
+      "epoche_da_esaminare": [
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ]
+    },
+    "24": {
+      "area_culturale": "Europa slava e Russia",
+      "macroregioni_prefissi": [],
+      "epoche_da_esaminare": [
+        "P4",
+        "P5",
+        "P6"
+      ]
+    },
+    "25": {
+      "area_culturale": "Italia",
+      "macroregioni_prefissi": [
+        "Mediterraneo europeo"
+      ],
+      "epoche_da_esaminare": [
+        "P5",
+        "P6"
+      ]
+    },
+    "26": {
+      "area_culturale": "Francia",
+      "macroregioni_prefissi": [
+        "Mediterraneo europeo"
+      ],
+      "epoche_da_esaminare": [
+        "P5",
+        "P6"
+      ]
+    },
+    "27": {
+      "area_culturale": "Isole britanniche",
+      "macroregioni_prefissi": [
+        "Mediterraneo europeo"
+      ],
+      "epoche_da_esaminare": [
+        "P5",
+        "P6"
+      ]
+    },
+    "28": {
+      "area_culturale": "Spagna",
+      "macroregioni_prefissi": [
+        "Mediterraneo europeo"
+      ],
+      "epoche_da_esaminare": [
+        "P5",
+        "P6"
+      ]
+    },
+    "29": {
+      "area_culturale": "Portogallo",
+      "macroregioni_prefissi": [
+        "Mediterraneo europeo"
+      ],
+      "epoche_da_esaminare": [
+        "P5",
+        "P6"
+      ]
+    },
+    "30": {
+      "area_culturale": "Europa germanofona",
+      "macroregioni_prefissi": [
+        "Mediterraneo europeo"
+      ],
+      "epoche_da_esaminare": [
+        "P5",
+        "P6"
+      ]
+    },
+    "31": {
+      "area_culturale": "Paesi Bassi",
+      "macroregioni_prefissi": [
+        "Mediterraneo europeo"
+      ],
+      "epoche_da_esaminare": [
+        "P5",
+        "P6"
+      ]
+    },
+    "32": {
+      "area_culturale": "Scandinavia",
+      "macroregioni_prefissi": [],
+      "epoche_da_esaminare": [
+        "P4",
+        "P5",
+        "P6"
+      ]
+    },
+    "33": {
+      "area_culturale": "Africa subsahariana",
+      "macroregioni_prefissi": [
+        "Africa subsahariana"
+      ],
+      "epoche_da_esaminare": []
+    },
+    "34": {
+      "area_culturale": "Americhe",
+      "macroregioni_prefissi": [
+        "Mesoamerica",
+        "Ande centrali",
+        "America settentrionale"
+      ],
+      "epoche_da_esaminare": []
+    },
+    "35": {
+      "area_culturale": "Oceania",
+      "macroregioni_prefissi": [
+        "Oceania e Pacifico"
+      ],
+      "epoche_da_esaminare": []
+    },
+    "01": {
+      "area_culturale": "Asia sud-occidentale",
+      "macroregioni_prefissi": [
+        "Asia sud-occidentale"
+      ],
+      "epoche_da_esaminare": [
+        "P2",
+        "P3"
+      ]
+    },
+    "02": {
+      "area_culturale": "Valle del Nilo",
+      "macroregioni_prefissi": [
+        "Valle del Nilo"
+      ],
+      "epoche_da_esaminare": [
+        "P2",
+        "P3"
+      ]
+    },
+    "03": {
+      "area_culturale": "Anatolia",
+      "macroregioni_prefissi": [
+        "Asia sud-occidentale"
+      ],
+      "epoche_da_esaminare": [
+        "P2"
+      ]
+    },
+    "04": {
+      "area_culturale": "Levante",
+      "macroregioni_prefissi": [
+        "Asia sud-occidentale"
+      ],
+      "epoche_da_esaminare": [
+        "P2",
+        "P3"
+      ]
+    },
+    "05": {
+      "area_culturale": "Levante e diaspora",
+      "macroregioni_prefissi": [
+        "Asia sud-occidentale",
+        "Mediterraneo europeo"
+      ],
+      "epoche_da_esaminare": [
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ]
+    },
+    "06": {
+      "area_culturale": "Mondo greco",
+      "macroregioni_prefissi": [
+        "Mediterraneo europeo",
+        "Asia sud-occidentale"
+      ],
+      "epoche_da_esaminare": [
+        "P3"
+      ]
+    },
+    "07": {
+      "area_culturale": "Mondo ellenistico",
+      "macroregioni_prefissi": [
+        "Mediterraneo europeo",
+        "Asia sud-occidentale",
+        "Valle del Nilo"
+      ],
+      "epoche_da_esaminare": [
+        "P3"
+      ]
+    },
+    "08": {
+      "area_culturale": "Italia antica",
+      "macroregioni_prefissi": [
+        "Mediterraneo europeo"
+      ],
+      "epoche_da_esaminare": [
+        "P3"
+      ]
+    },
+    "09": {
+      "area_culturale": "Mondo romano",
+      "macroregioni_prefissi": [
+        "Mediterraneo europeo",
+        "Asia sud-occidentale",
+        "Valle del Nilo"
+      ],
+      "epoche_da_esaminare": [
+        "P3"
+      ]
+    }
+  }
+}
