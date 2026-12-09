@@ -1,5 +1,5 @@
 {
-  "versione": "0.5.2",
+  "versione": "0.5.3",
   "nota": "Dati bibliografici preliminari: le epoche si riferiscono al tipo di evidenza indicato, non necessariamente alla composizione; nessun luogo di composizione attribuito.",
   "opere": {
     "LET-1eb4ea36c69e1f": {
@@ -435,6 +435,540 @@
         {
           "ente": "Encyclopaedia Iranica — ŠĀH-NĀMA",
           "url": "https://www.iranicaonline.org/articles/sah-nama/",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-1ad67002226b9b": {
+      "titolo": "Mahābhārata (Vyāsa, attribuzione tradizionale)",
+      "tipologia": "epica sanscrita",
+      "cronologia": "Stratificazione testuale fino al IV secolo d.C.; parti scritte antiche intorno al 400 a.C. Attribuzione tradizionale a Vyāsa.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "stratificazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Sahapedia — Mahabharata: Texts and Performances",
+          "url": "https://www.sahapedia.org/mahabharata-texts-and-performances-0",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-c793648fc69c31": {
+      "titolo": "Nāṭyaśāstra (Bharata Muni, attribuzione tradizionale, trattato teatrale)",
+      "tipologia": "trattato teatrale",
+      "cronologia": "Proposte di datazione molto ampie, dal V secolo a.C. al VII–VIII secolo d.C.; attribuzione tradizionale a Bharata.",
+      "epoche_documentate_o_proposte": [
+        "P3",
+        "P4"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Oxford Bibliographies — Natyashastra",
+          "url": "https://doi.org/10.1093/obo/9780195399318-0071",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-18a47c501f6604": {
+      "titolo": "Rigveda",
+      "tipologia": "corpus di inni vedici",
+      "cronologia": "Composizione collocata indicativamente fra 1700 e 1200 a.C.; trasmissione orale.",
+      "epoche_documentate_o_proposte": [
+        "P2"
+      ],
+      "tipo_evidenza": "composizione_probabile",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "University of Chicago — Introduction to the Rigveda and Upanishads",
+          "url": "https://graham.uchicago.edu/article/introduction-to-the-rigveda-and-upanishads/",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-88ad715baae1ed": {
+      "titolo": "Rāmāyaṇa (Vālmīki, attribuzione tradizionale)",
+      "tipologia": "epica sanscrita",
+      "cronologia": "IV secolo a.C. come datazione orientativa della composizione sanscrita nella fonte UCLA; tradizione orale più antica e redazioni successive.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "stratificazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "UCLA — Ramayana",
+          "url": "https://southasia.ucla.edu/culture/literature/ramayana/",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-45c1420119f668": {
+      "titolo": "Mahāvīracarita",
+      "tipologia": "dramma sanscrito",
+      "cronologia": "Attività dell'autore nella prima metà dell'VIII secolo; data della singola opera non accertata.",
+      "epoche_documentate_o_proposte": [
+        "P4"
+      ],
+      "tipo_evidenza": "cronologia_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "A. B. Keith — The Sanskrit Drama (1924), studio storico",
+          "url": "https://www.gutenberg.org/files/74314/74314-h/74314-h.htm",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-2755aa698acdf6": {
+      "titolo": "Mālatīmādhava",
+      "tipologia": "dramma sanscrito",
+      "cronologia": "Attività dell'autore nella prima metà dell'VIII secolo; data della singola opera non accertata.",
+      "epoche_documentate_o_proposte": [
+        "P4"
+      ],
+      "tipo_evidenza": "cronologia_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "A. B. Keith — The Sanskrit Drama (1924), studio storico",
+          "url": "https://www.gutenberg.org/files/74314/74314-h/74314-h.htm",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-980e76edfa93b0": {
+      "titolo": "Uttararāmacarita",
+      "tipologia": "dramma sanscrito",
+      "cronologia": "Attività dell'autore nella prima metà dell'VIII secolo; data della singola opera non accertata.",
+      "epoche_documentate_o_proposte": [
+        "P4"
+      ],
+      "tipo_evidenza": "cronologia_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "A. B. Keith — The Sanskrit Drama (1924), studio storico",
+          "url": "https://www.gutenberg.org/files/74314/74314-h/74314-h.htm",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-60ad97b80d0eea": {
+      "titolo": "Dūtaghaṭotkaca",
+      "tipologia": "dramma sanscrito",
+      "cronologia": "Attribuzione a Bhāsa; anteriorità a Kālidāsa tradizionalmente sostenuta, cronologia assoluta discussa.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "cronologia_autore_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "A. B. Keith — The Sanskrit Drama (1924), studio storico",
+          "url": "https://www.gutenberg.org/files/74314/74314-h/74314-h.htm",
+          "data_consultazione": "2026-12-09"
+        },
+        {
+          "ente": "Central Sanskrit University — About Sanskrit",
+          "url": "https://sanskrit.nic.in/about_sanskrit.php",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-db6d69a3e6cb0b": {
+      "titolo": "Dūtavākya",
+      "tipologia": "dramma sanscrito",
+      "cronologia": "Attribuzione a Bhāsa; anteriorità a Kālidāsa tradizionalmente sostenuta, cronologia assoluta discussa.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "cronologia_autore_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "A. B. Keith — The Sanskrit Drama (1924), studio storico",
+          "url": "https://www.gutenberg.org/files/74314/74314-h/74314-h.htm",
+          "data_consultazione": "2026-12-09"
+        },
+        {
+          "ente": "Central Sanskrit University — About Sanskrit",
+          "url": "https://sanskrit.nic.in/about_sanskrit.php",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-42c4d350b40628": {
+      "titolo": "Karṇabhāra",
+      "tipologia": "dramma sanscrito",
+      "cronologia": "Attribuzione a Bhāsa; anteriorità a Kālidāsa tradizionalmente sostenuta, cronologia assoluta discussa.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "cronologia_autore_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "A. B. Keith — The Sanskrit Drama (1924), studio storico",
+          "url": "https://www.gutenberg.org/files/74314/74314-h/74314-h.htm",
+          "data_consultazione": "2026-12-09"
+        },
+        {
+          "ente": "Central Sanskrit University — About Sanskrit",
+          "url": "https://sanskrit.nic.in/about_sanskrit.php",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-9982d427d25027": {
+      "titolo": "Madhyamavyāyoga",
+      "tipologia": "dramma sanscrito",
+      "cronologia": "Attribuzione a Bhāsa; anteriorità a Kālidāsa tradizionalmente sostenuta, cronologia assoluta discussa.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "cronologia_autore_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "A. B. Keith — The Sanskrit Drama (1924), studio storico",
+          "url": "https://www.gutenberg.org/files/74314/74314-h/74314-h.htm",
+          "data_consultazione": "2026-12-09"
+        },
+        {
+          "ente": "Central Sanskrit University — About Sanskrit",
+          "url": "https://sanskrit.nic.in/about_sanskrit.php",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-4c2f86bff8cb1c": {
+      "titolo": "Pratijñāyaugandharāyaṇa",
+      "tipologia": "dramma sanscrito",
+      "cronologia": "Attribuzione a Bhāsa; anteriorità a Kālidāsa tradizionalmente sostenuta, cronologia assoluta discussa.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "cronologia_autore_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "A. B. Keith — The Sanskrit Drama (1924), studio storico",
+          "url": "https://www.gutenberg.org/files/74314/74314-h/74314-h.htm",
+          "data_consultazione": "2026-12-09"
+        },
+        {
+          "ente": "Central Sanskrit University — About Sanskrit",
+          "url": "https://sanskrit.nic.in/about_sanskrit.php",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-75cfcaf4c2a522": {
+      "titolo": "Svapnavāsavadattā",
+      "tipologia": "dramma sanscrito",
+      "cronologia": "Attribuzione a Bhāsa; anteriorità a Kālidāsa tradizionalmente sostenuta, cronologia assoluta discussa.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "cronologia_autore_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "A. B. Keith — The Sanskrit Drama (1924), studio storico",
+          "url": "https://www.gutenberg.org/files/74314/74314-h/74314-h.htm",
+          "data_consultazione": "2026-12-09"
+        },
+        {
+          "ente": "Central Sanskrit University — About Sanskrit",
+          "url": "https://sanskrit.nic.in/about_sanskrit.php",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-34790aebe42260": {
+      "titolo": "Ūrubhaṅga",
+      "tipologia": "dramma sanscrito",
+      "cronologia": "Attribuzione a Bhāsa; anteriorità a Kālidāsa tradizionalmente sostenuta, cronologia assoluta discussa.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "cronologia_autore_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "A. B. Keith — The Sanskrit Drama (1924), studio storico",
+          "url": "https://www.gutenberg.org/files/74314/74314-h/74314-h.htm",
+          "data_consultazione": "2026-12-09"
+        },
+        {
+          "ente": "Central Sanskrit University — About Sanskrit",
+          "url": "https://sanskrit.nic.in/about_sanskrit.php",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-f1940e7e1892de": {
+      "titolo": "Nāgānanda",
+      "tipologia": "dramma sanscrito",
+      "cronologia": "Attribuito al sovrano Harṣavardhana, VII secolo; data della singola opera non accertata.",
+      "epoche_documentate_o_proposte": [
+        "P4"
+      ],
+      "tipo_evidenza": "cronologia_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "A. B. Keith — The Sanskrit Drama (1924), studio storico",
+          "url": "https://www.gutenberg.org/files/74314/74314-h/74314-h.htm",
+          "data_consultazione": "2026-12-09"
+        },
+        {
+          "ente": "Central Sanskrit University — About Sanskrit",
+          "url": "https://sanskrit.nic.in/about_sanskrit.php",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-ee65cc55ad4db9": {
+      "titolo": "Priyadarśikā",
+      "tipologia": "dramma sanscrito",
+      "cronologia": "Attribuito al sovrano Harṣavardhana, VII secolo; data della singola opera non accertata.",
+      "epoche_documentate_o_proposte": [
+        "P4"
+      ],
+      "tipo_evidenza": "cronologia_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "A. B. Keith — The Sanskrit Drama (1924), studio storico",
+          "url": "https://www.gutenberg.org/files/74314/74314-h/74314-h.htm",
+          "data_consultazione": "2026-12-09"
+        },
+        {
+          "ente": "Central Sanskrit University — About Sanskrit",
+          "url": "https://sanskrit.nic.in/about_sanskrit.php",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-4ff75418f263cb": {
+      "titolo": "Ratnāvalī",
+      "tipologia": "dramma sanscrito",
+      "cronologia": "Attribuito al sovrano Harṣavardhana, VII secolo; data della singola opera non accertata.",
+      "epoche_documentate_o_proposte": [
+        "P4"
+      ],
+      "tipo_evidenza": "cronologia_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "A. B. Keith — The Sanskrit Drama (1924), studio storico",
+          "url": "https://www.gutenberg.org/files/74314/74314-h/74314-h.htm",
+          "data_consultazione": "2026-12-09"
+        },
+        {
+          "ente": "Central Sanskrit University — About Sanskrit",
+          "url": "https://sanskrit.nic.in/about_sanskrit.php",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-25f6deea6be0dc": {
+      "titolo": "Gītagovinda (poema performativo)",
+      "tipologia": "poema lirico e performativo",
+      "cronologia": "XII secolo.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "composizione_probabile",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ashmolean Museum — Gitagovinda",
+          "url": "https://jameelcentre.ashmolean.org/collection/921/object/21918",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-64dfa9727f0db8": {
+      "titolo": "Il riconoscimento di Śakuntalā",
+      "tipologia": "dramma sanscrito",
+      "cronologia": "Autore generalmente collocato nel V secolo; data della singola opera non accertata.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "cronologia_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "University of Toronto — Jackson Bibliography, Kalidasa",
+          "url": "https://jacksonbibliography.library.utoronto.ca/author/details/kalidasa/7999",
+          "data_consultazione": "2026-12-09"
+        },
+        {
+          "ente": "A. B. Keith — The Sanskrit Drama (1924), studio storico",
+          "url": "https://www.gutenberg.org/files/74314/74314-h/74314-h.htm",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-02fb3348b38f76": {
+      "titolo": "Mālavikāgnimitra",
+      "tipologia": "dramma sanscrito",
+      "cronologia": "Autore generalmente collocato nel V secolo; data della singola opera non accertata.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "cronologia_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "University of Toronto — Jackson Bibliography, Kalidasa",
+          "url": "https://jacksonbibliography.library.utoronto.ca/author/details/kalidasa/7999",
+          "data_consultazione": "2026-12-09"
+        },
+        {
+          "ente": "A. B. Keith — The Sanskrit Drama (1924), studio storico",
+          "url": "https://www.gutenberg.org/files/74314/74314-h/74314-h.htm",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-03ccdcc7c7f89b": {
+      "titolo": "Vikramorvaśīya",
+      "tipologia": "dramma sanscrito",
+      "cronologia": "Autore generalmente collocato nel V secolo; data della singola opera non accertata.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "cronologia_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "University of Toronto — Jackson Bibliography, Kalidasa",
+          "url": "https://jacksonbibliography.library.utoronto.ca/author/details/kalidasa/7999",
+          "data_consultazione": "2026-12-09"
+        },
+        {
+          "ente": "A. B. Keith — The Sanskrit Drama (1924), studio storico",
+          "url": "https://www.gutenberg.org/files/74314/74314-h/74314-h.htm",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-401bd197d668c2": {
+      "titolo": "Prabodhacandrodaya",
+      "tipologia": "dramma allegorico",
+      "cronologia": "XI secolo.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "composizione_probabile",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Journal of Hindu Studies — Dueling Dramas, Dueling Doxographies",
+          "url": "https://academic.oup.com/jhs/article-abstract/9/3/273/2581359",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-ea65e59e776991": {
+      "titolo": "Mattavilāsaprahasana",
+      "tipologia": "farsa sanscrita",
+      "cronologia": "Attribuzione a Mahendravarman I; datazione storica da precisare. Edizione del 1916 catalogata, non data di composizione.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "attribuzione_bibliografica",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Wellcome Collection — Mattavilāsaprahasanaṃ",
+          "url": "https://wellcomecollection.org/works/dpeffhjv",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-474c7c0c92d7bc": {
+      "titolo": "Mudrārākṣasa",
+      "tipologia": "dramma politico sanscrito",
+      "cronologia": "Cronologia dell'autore discussa; nessuna epoca definitiva assegnata.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "A. B. Keith — The Sanskrit Drama (1924), studio storico",
+          "url": "https://www.gutenberg.org/files/74314/74314-h/74314-h.htm",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-fc6cb053881f54": {
+      "titolo": "Il carretto d'argilla",
+      "tipologia": "dramma sanscrito",
+      "cronologia": "Attribuzione tradizionale a Śūdraka; cronologia controversa.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "A. B. Keith — The Sanskrit Drama (1924), studio storico",
+          "url": "https://www.gutenberg.org/files/74314/74314-h/74314-h.htm",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-cca0c875656044": {
+      "titolo": "Kathakali",
+      "tipologia": "danza-teatro",
+      "cronologia": "Sviluppo nel Kerala a partire dal XVII secolo.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "tradizione_performativa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Kerala Tourism — History of Kathakali",
+          "url": "https://www.keralatourism.org/faq/history-of-kathakali",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-b83e6bbb307cc1": {
+      "titolo": "Kutiyattam",
+      "tipologia": "tradizione teatrale sanscrita",
+      "cronologia": "Tradizione vivente del Kerala; cronologia delle origini e dei singoli repertori da approfondire.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "tradizione_performativa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "UNESCO — Kutiyattam",
+          "url": "https://ich.unesco.org/en/RL/kutiyattam-sanskrit-theatre-00010",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-365006d0735ca1": {
+      "titolo": "Ramlila",
+      "tipologia": "tradizione teatrale rituale",
+      "cronologia": "Il repertorio moderno si basa sul Ramacharitmanas di Tulsidas, XVI secolo; non data unica di origine delle rappresentazioni.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "fonte_letteraria_della_tradizione",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "UNESCO — Ramlila",
+          "url": "https://ich.unesco.org/en/RL/ramlila-the-traditional-performance-of-the-ramayana-00110",
           "data_consultazione": "2026-12-09"
         }
       ]
