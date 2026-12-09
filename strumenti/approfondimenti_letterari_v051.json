@@ -1,5 +1,5 @@
 {
-  "versione": "0.5.3",
+  "versione": "0.5.4",
   "nota": "Dati bibliografici preliminari: le epoche si riferiscono al tipo di evidenza indicato, non necessariamente alla composizione; nessun luogo di composizione attribuito.",
   "opere": {
     "LET-1eb4ea36c69e1f": {
@@ -972,6 +972,1288 @@
           "data_consultazione": "2026-12-09"
         }
       ]
+    },
+    "LET-ac4d121fe264b4": {
+      "titolo": "I briganti",
+      "tipologia": "romanzo cinese",
+      "cronologia": "Edizione del periodo Wanli (1573–1620) conservata alla Library of Congress; genesi precedente da precisare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_editoriale",
+      "fonti": [
+        {
+          "ente": "UC San Diego — Classical Chinese Novels",
+          "url": "https://pages.ucsd.edu/~dkjordan/chin/chin/novels.html",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Library of Congress — Water Margin",
+          "url": "https://blogs.loc.gov/international-collections/2017/07/the-story-of-water-margin-%E6%B0%B4%E6%BB%B8%E5%82%B3/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-6b967d5caa0d53": {
+      "titolo": "Il romanzo dei Tre Regni",
+      "tipologia": "romanzo storico",
+      "cronologia": "Tradizione narrativa precedente alle edizioni Ming; data di composizione da precisare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "tradizione_testuale",
+      "fonti": [
+        {
+          "ente": "UC San Diego — Classical Chinese Novels",
+          "url": "https://pages.ucsd.edu/~dkjordan/chin/chin/novels.html",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-36f79428c9526d": {
+      "titolo": "L'investitura degli dèi",
+      "tipologia": "romanzo mitologico",
+      "cronologia": "Tradizione romanzesca tardo-Ming; attribuzione e prima edizione da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_editoriale",
+      "fonti": [
+        {
+          "ente": "UC San Diego — Classical Chinese Novels",
+          "url": "https://pages.ucsd.edu/~dkjordan/chin/chin/novels.html",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-dbcb90ae5b045e": {
+      "titolo": "Shanhaijing",
+      "tipologia": "voce da precisare",
+      "cronologia": "Corpus geografico e mitologico cinese; datazioni delle sezioni e delle redazioni da verificare.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "fonti": [],
+      "stato": "ricerca_da_completare"
+    },
+    "LET-1f02bae7ee8ed1": {
+      "titolo": "Viaggio in Occidente",
+      "tipologia": "romanzo",
+      "cronologia": "Romanzo di epoca Ming; redazioni e attribuzione da approfondire.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_editoriale",
+      "fonti": [
+        {
+          "ente": "UC San Diego — Classical Chinese Novels",
+          "url": "https://pages.ucsd.edu/~dkjordan/chin/chin/novels.html",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-8be0c322f84cea": {
+      "titolo": "La pioggia sull'albero wutong",
+      "tipologia": "dramma cinese",
+      "cronologia": "Contesto teatrale Yuan o primo Ming; data dell'opera da precisare.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "fonti": [
+        {
+          "ente": "Columbia University Press — The Columbia Anthology of Yuan Drama",
+          "url": "https://cup.columbia.edu/book/the-columbia-anthology-of-yuan-drama/9780231122665/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-3d988f7a012a0d": {
+      "titolo": "La storia del liuto",
+      "tipologia": "dramma cinese",
+      "cronologia": "Contesto teatrale Yuan o primo Ming; data dell'opera da precisare.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "fonti": [
+        {
+          "ente": "Columbia University Press — The Columbia Anthology of Yuan Drama",
+          "url": "https://cup.columbia.edu/book/the-columbia-anthology-of-yuan-drama/9780231122665/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-9795ddef8f99a6": {
+      "titolo": "Il padiglione del fiume",
+      "tipologia": "dramma cinese",
+      "cronologia": "Contesto teatrale Yuan o primo Ming; data dell'opera da precisare.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "fonti": [
+        {
+          "ente": "Columbia University Press — The Columbia Anthology of Yuan Drama",
+          "url": "https://cup.columbia.edu/book/the-columbia-anthology-of-yuan-drama/9780231122665/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-cdc2a82fb54368": {
+      "titolo": "L'ingiustizia subita da Dou E",
+      "tipologia": "dramma cinese",
+      "cronologia": "Contesto teatrale Yuan o primo Ming; data dell'opera da precisare.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "fonti": [
+        {
+          "ente": "Columbia University Press — The Columbia Anthology of Yuan Drama",
+          "url": "https://cup.columbia.edu/book/the-columbia-anthology-of-yuan-drama/9780231122665/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-2795db7592b8f3": {
+      "titolo": "Salvare una cortigiana",
+      "tipologia": "dramma cinese",
+      "cronologia": "Contesto teatrale Yuan o primo Ming; data dell'opera da precisare.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "fonti": [
+        {
+          "ente": "Columbia University Press — The Columbia Anthology of Yuan Drama",
+          "url": "https://cup.columbia.edu/book/the-columbia-anthology-of-yuan-drama/9780231122665/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-2f9a02e9c83292": {
+      "titolo": "Il palazzo dell'eterna giovinezza",
+      "tipologia": "dramma cinese",
+      "cronologia": "Contesto dell'autore tra XVI e XVIII secolo; data dell'opera da precisare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "fonti": [
+        {
+          "ente": "Cambridge University Press — Late Imperial Theatre Figures",
+          "url": "https://www.cambridge.org/core/books/abs/kunqu-masters-on-chinese-theatrical-performance/late-imperial-theatre-figures/34974288B04791F413E3D7601E79BBDB",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-4af5871c19ad4e": {
+      "titolo": "L'orfano degli Zhao",
+      "tipologia": "dramma cinese",
+      "cronologia": "Contesto teatrale Yuan o primo Ming; data dell'opera da precisare.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "fonti": [
+        {
+          "ente": "Columbia University Press — The Columbia Anthology of Yuan Drama",
+          "url": "https://cup.columbia.edu/book/the-columbia-anthology-of-yuan-drama/9780231122665/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-8d9e636a3f3003": {
+      "titolo": "Il ventaglio dai fiori di pesco",
+      "tipologia": "dramma cinese",
+      "cronologia": "Contesto dell'autore tra XVI e XVIII secolo; data dell'opera da precisare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "fonti": [
+        {
+          "ente": "Cambridge University Press — Late Imperial Theatre Figures",
+          "url": "https://www.cambridge.org/core/books/abs/kunqu-masters-on-chinese-theatrical-performance/late-imperial-theatre-figures/34974288B04791F413E3D7601E79BBDB",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-2ed25c1e8fea0e": {
+      "titolo": "Il cerchio di gesso",
+      "tipologia": "dramma cinese",
+      "cronologia": "Contesto teatrale Yuan o primo Ming; data dell'opera da precisare.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "fonti": [
+        {
+          "ente": "Columbia University Press — The Columbia Anthology of Yuan Drama",
+          "url": "https://cup.columbia.edu/book/the-columbia-anthology-of-yuan-drama/9780231122665/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-577ee73de19df1": {
+      "titolo": "L'autunno nel palazzo degli Han",
+      "tipologia": "dramma cinese",
+      "cronologia": "Contesto teatrale Yuan o primo Ming; data dell'opera da precisare.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "fonti": [
+        {
+          "ente": "Columbia University Press — The Columbia Anthology of Yuan Drama",
+          "url": "https://cup.columbia.edu/book/the-columbia-anthology-of-yuan-drama/9780231122665/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-020a8ce768fdf2": {
+      "titolo": "Il padiglione delle peonie",
+      "tipologia": "dramma cinese",
+      "cronologia": "Contesto dell'autore tra XVI e XVIII secolo; data dell'opera da precisare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "fonti": [
+        {
+          "ente": "Cambridge University Press — Late Imperial Theatre Figures",
+          "url": "https://www.cambridge.org/core/books/abs/kunqu-masters-on-chinese-theatrical-performance/late-imperial-theatre-figures/34974288B04791F413E3D7601E79BBDB",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-80106e7c718e97": {
+      "titolo": "Il sogno di Handan",
+      "tipologia": "dramma cinese",
+      "cronologia": "Contesto dell'autore tra XVI e XVIII secolo; data dell'opera da precisare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "fonti": [
+        {
+          "ente": "Cambridge University Press — Late Imperial Theatre Figures",
+          "url": "https://www.cambridge.org/core/books/abs/kunqu-masters-on-chinese-theatrical-performance/late-imperial-theatre-figures/34974288B04791F413E3D7601E79BBDB",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-85f0e03d728ded": {
+      "titolo": "Il sogno di Nanke",
+      "tipologia": "dramma cinese",
+      "cronologia": "Contesto dell'autore tra XVI e XVIII secolo; data dell'opera da precisare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "fonti": [
+        {
+          "ente": "Cambridge University Press — Late Imperial Theatre Figures",
+          "url": "https://www.cambridge.org/core/books/abs/kunqu-masters-on-chinese-theatrical-performance/late-imperial-theatre-figures/34974288B04791F413E3D7601E79BBDB",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-aba4b4ca33f597": {
+      "titolo": "La forcina purpurea",
+      "tipologia": "dramma cinese",
+      "cronologia": "Contesto dell'autore tra XVI e XVIII secolo; data dell'opera da precisare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "fonti": [
+        {
+          "ente": "Cambridge University Press — Late Imperial Theatre Figures",
+          "url": "https://www.cambridge.org/core/books/abs/kunqu-masters-on-chinese-theatrical-performance/late-imperial-theatre-figures/34974288B04791F413E3D7601E79BBDB",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-715f97d1e929d6": {
+      "titolo": "Storia del padiglione occidentale",
+      "tipologia": "dramma cinese",
+      "cronologia": "Contesto teatrale Yuan o primo Ming; data dell'opera da precisare.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "fonti": [
+        {
+          "ente": "Columbia University Press — The Columbia Anthology of Yuan Drama",
+          "url": "https://cup.columbia.edu/book/the-columbia-anthology-of-yuan-drama/9780231122665/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-761a93e1f55bcb": {
+      "titolo": "L'anima separata dal corpo",
+      "tipologia": "dramma cinese",
+      "cronologia": "Contesto teatrale Yuan o primo Ming; data dell'opera da precisare.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "fonti": [
+        {
+          "ente": "Columbia University Press — The Columbia Anthology of Yuan Drama",
+          "url": "https://cup.columbia.edu/book/the-columbia-anthology-of-yuan-drama/9780231122665/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-ecfbf59ac266d4": {
+      "titolo": "Aoi no Ue",
+      "tipologia": "dramma Nō",
+      "cronologia": "Appartenenza al repertorio Nō; datazione e attribuzione del singolo dramma da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "fonti": [
+        {
+          "ente": "The Noh — Plays Database",
+          "url": "https://www.the-noh.com/en/plays/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Università di Bologna — Stories and characters",
+          "url": "https://site.unibo.it/noh-maov-heritage/en/stories-and-characters",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-aac4513909641d": {
+      "titolo": "Ataka",
+      "tipologia": "dramma Nō",
+      "cronologia": "Appartenenza al repertorio Nō; datazione e attribuzione del singolo dramma da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "fonti": [
+        {
+          "ente": "The Noh — Plays Database",
+          "url": "https://www.the-noh.com/en/plays/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Università di Bologna — Stories and characters",
+          "url": "https://site.unibo.it/noh-maov-heritage/en/stories-and-characters",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-66f61d13f4c181": {
+      "titolo": "Atsumori",
+      "tipologia": "dramma Nō",
+      "cronologia": "Appartenenza al repertorio Nō; datazione e attribuzione del singolo dramma da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "fonti": [
+        {
+          "ente": "The Noh — Plays Database",
+          "url": "https://www.the-noh.com/en/plays/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Università di Bologna — Stories and characters",
+          "url": "https://site.unibo.it/noh-maov-heritage/en/stories-and-characters",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-490c4a9a583429": {
+      "titolo": "Dōjōji",
+      "tipologia": "dramma Nō",
+      "cronologia": "Appartenenza al repertorio Nō; datazione e attribuzione del singolo dramma da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "fonti": [
+        {
+          "ente": "The Noh — Plays Database",
+          "url": "https://www.the-noh.com/en/plays/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Università di Bologna — Stories and characters",
+          "url": "https://site.unibo.it/noh-maov-heritage/en/stories-and-characters",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-2f5fb510fbebce": {
+      "titolo": "Funa Benkei",
+      "tipologia": "dramma Nō",
+      "cronologia": "Appartenenza al repertorio Nō; datazione e attribuzione del singolo dramma da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "fonti": [
+        {
+          "ente": "The Noh — Plays Database",
+          "url": "https://www.the-noh.com/en/plays/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Università di Bologna — Stories and characters",
+          "url": "https://site.unibo.it/noh-maov-heritage/en/stories-and-characters",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-ee5a96e026a0e0": {
+      "titolo": "Genji monogatari",
+      "tipologia": "narrazione di corte",
+      "cronologia": "XI secolo; attribuito a Murasaki Shikibu.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "cronologia_letteraria",
+      "fonti": [
+        {
+          "ente": "Kyoto National Museum — The Tale of Genji",
+          "url": "https://www.kyohaku.go.jp/eng/exhibitions/special/2026_genji/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "World Mime Organisation — Noh",
+          "url": "https://www.worldmime.org/en/about-mime/liaisons/101-liaisons/262-noh.html",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-455fc76e29d22f": {
+      "titolo": "Gli amanti suicidi di Amijima",
+      "tipologia": "voce da precisare",
+      "cronologia": "Dramma giapponese; data e attribuzione specifiche da verificare.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "fonti": [],
+      "stato": "ricerca_da_completare"
+    },
+    "LET-fccc1a4b691479": {
+      "titolo": "Gli amanti suicidi di Sonezaki",
+      "tipologia": "dramma jōruri",
+      "cronologia": "Rappresentato nel 1703.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "rappresentazione",
+      "fonti": [
+        {
+          "ente": "Japan Arts Council — History of Bunraku",
+          "url": "https://www2.ntj.jac.go.jp/unesco/bunraku/en/history/history2.html",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-2ca8220b3463fb": {
+      "titolo": "Hagoromo",
+      "tipologia": "dramma Nō",
+      "cronologia": "Appartenenza al repertorio Nō; datazione e attribuzione del singolo dramma da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "fonti": [
+        {
+          "ente": "The Noh — Plays Database",
+          "url": "https://www.the-noh.com/en/plays/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Università di Bologna — Stories and characters",
+          "url": "https://site.unibo.it/noh-maov-heritage/en/stories-and-characters",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-7d81e3956ae84d": {
+      "titolo": "Heike monogatari",
+      "tipologia": "epica guerriera",
+      "cronologia": "Tradizione medievale; data delle singole redazioni da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "tradizione_testuale",
+      "fonti": [
+        {
+          "ente": "Università di Bologna — Stories and characters",
+          "url": "https://site.unibo.it/noh-maov-heritage/en/stories-and-characters",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-e3ebaf7fd9bc6b": {
+      "titolo": "Izutsu",
+      "tipologia": "dramma Nō",
+      "cronologia": "Appartenenza al repertorio Nō; datazione e attribuzione del singolo dramma da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "fonti": [
+        {
+          "ente": "The Noh — Plays Database",
+          "url": "https://www.the-noh.com/en/plays/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Università di Bologna — Stories and characters",
+          "url": "https://site.unibo.it/noh-maov-heritage/en/stories-and-characters",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-8d049d3fd83b1e": {
+      "titolo": "Kagekiyo",
+      "tipologia": "dramma Nō",
+      "cronologia": "Appartenenza al repertorio Nō; datazione e attribuzione del singolo dramma da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "fonti": [
+        {
+          "ente": "The Noh — Plays Database",
+          "url": "https://www.the-noh.com/en/plays/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Università di Bologna — Stories and characters",
+          "url": "https://site.unibo.it/noh-maov-heritage/en/stories-and-characters",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-db790fe181ed97": {
+      "titolo": "Kanadehon Chūshingura",
+      "tipologia": "dramma jōruri",
+      "cronologia": "1748.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "fonti": [
+        {
+          "ente": "Theatre Research International — Japanese Political Theatre in the Eighteenth Century",
+          "url": "https://www.tandfonline.com/doi/full/10.1017/S0307883321000390",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Japan Arts Council — Bunraku playwrights",
+          "url": "https://www2.ntj.jac.go.jp/unesco/bunraku/en/play/playwright1.html",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-09946abc366441": {
+      "titolo": "Kantan",
+      "tipologia": "dramma Nō",
+      "cronologia": "Appartenenza al repertorio Nō; datazione e attribuzione del singolo dramma da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "fonti": [
+        {
+          "ente": "The Noh — Plays Database",
+          "url": "https://www.the-noh.com/en/plays/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Università di Bologna — Stories and characters",
+          "url": "https://site.unibo.it/noh-maov-heritage/en/stories-and-characters",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-b0870a4a60de0c": {
+      "titolo": "Kojiki",
+      "tipologia": "cronaca mitico-storica",
+      "cronologia": "Presentato alla corte nel 712.",
+      "epoche_documentate_o_proposte": [
+        "P4"
+      ],
+      "tipo_evidenza": "attestazione_redazione",
+      "fonti": [
+        {
+          "ente": "Oxford — The Birth and Flowering of Japanese Historiography",
+          "url": "https://academic.oup.com/book/11088/chapter-abstract/159493458",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-56fe7d4a99ec05": {
+      "titolo": "Kumasaka",
+      "tipologia": "dramma Nō",
+      "cronologia": "Appartenenza al repertorio Nō; datazione e attribuzione del singolo dramma da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "fonti": [
+        {
+          "ente": "The Noh — Plays Database",
+          "url": "https://www.the-noh.com/en/plays/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Università di Bologna — Stories and characters",
+          "url": "https://site.unibo.it/noh-maov-heritage/en/stories-and-characters",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-fc3a0aa58d755c": {
+      "titolo": "La festa estiva di Osaka",
+      "tipologia": "voce da precisare",
+      "cronologia": "Dramma giapponese; identificazione del titolo originale da verificare.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "fonti": [],
+      "stato": "ricerca_da_completare"
+    },
+    "LET-1ffcb93ed5409a": {
+      "titolo": "Le battaglie di Coxinga",
+      "tipologia": "dramma jōruri",
+      "cronologia": "1715.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "fonti": [
+        {
+          "ente": "Theatre Research International — Japanese Political Theatre in the Eighteenth Century",
+          "url": "https://www.tandfonline.com/doi/full/10.1017/S0307883321000390",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Japan Arts Council — Bunraku playwrights",
+          "url": "https://www2.ntj.jac.go.jp/unesco/bunraku/en/play/playwright1.html",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-5f6c4deb6c8fcd": {
+      "titolo": "Matsukaze",
+      "tipologia": "dramma Nō",
+      "cronologia": "Appartenenza al repertorio Nō; datazione e attribuzione del singolo dramma da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "fonti": [
+        {
+          "ente": "The Noh — Plays Database",
+          "url": "https://www.the-noh.com/en/plays/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Università di Bologna — Stories and characters",
+          "url": "https://site.unibo.it/noh-maov-heritage/en/stories-and-characters",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-364f39a1ba3ac3": {
+      "titolo": "Momijigari",
+      "tipologia": "dramma Nō",
+      "cronologia": "Appartenenza al repertorio Nō; datazione e attribuzione del singolo dramma da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "fonti": [
+        {
+          "ente": "The Noh — Plays Database",
+          "url": "https://www.the-noh.com/en/plays/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Università di Bologna — Stories and characters",
+          "url": "https://site.unibo.it/noh-maov-heritage/en/stories-and-characters",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-ffaff1b7cd5932": {
+      "titolo": "Nihon Shoki",
+      "tipologia": "cronaca storica",
+      "cronologia": "Presentata alla corte nel 720.",
+      "epoche_documentate_o_proposte": [
+        "P4"
+      ],
+      "tipo_evidenza": "attestazione_redazione",
+      "fonti": [
+        {
+          "ente": "Oxford — The Birth and Flowering of Japanese Historiography",
+          "url": "https://academic.oup.com/book/11088/chapter-abstract/159493458",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-c34db6cb7f0cfd": {
+      "titolo": "Nonomiya",
+      "tipologia": "dramma Nō",
+      "cronologia": "Appartenenza al repertorio Nō; datazione e attribuzione del singolo dramma da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "fonti": [
+        {
+          "ente": "The Noh — Plays Database",
+          "url": "https://www.the-noh.com/en/plays/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Università di Bologna — Stories and characters",
+          "url": "https://site.unibo.it/noh-maov-heritage/en/stories-and-characters",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-fcfb014b49ab58": {
+      "titolo": "Semimaru",
+      "tipologia": "dramma Nō",
+      "cronologia": "Appartenenza al repertorio Nō; datazione e attribuzione del singolo dramma da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "fonti": [
+        {
+          "ente": "The Noh — Plays Database",
+          "url": "https://www.the-noh.com/en/plays/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Università di Bologna — Stories and characters",
+          "url": "https://site.unibo.it/noh-maov-heritage/en/stories-and-characters",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-016094d8c76907": {
+      "titolo": "Shakkyō",
+      "tipologia": "dramma Nō",
+      "cronologia": "Appartenenza al repertorio Nō; datazione e attribuzione del singolo dramma da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "fonti": [
+        {
+          "ente": "The Noh — Plays Database",
+          "url": "https://www.the-noh.com/en/plays/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Università di Bologna — Stories and characters",
+          "url": "https://site.unibo.it/noh-maov-heritage/en/stories-and-characters",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-9f24bed8de68dd": {
+      "titolo": "Shibaraku",
+      "tipologia": "voce da precisare",
+      "cronologia": "Repertorio kabuki; distinguere prima rappresentazione e versione corrente.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "fonti": [],
+      "stato": "ricerca_da_completare"
+    },
+    "LET-dd400add7a7e41": {
+      "titolo": "Sotoba Komachi",
+      "tipologia": "dramma Nō",
+      "cronologia": "Appartenenza al repertorio Nō; datazione e attribuzione del singolo dramma da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "fonti": [
+        {
+          "ente": "The Noh — Plays Database",
+          "url": "https://www.the-noh.com/en/plays/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Università di Bologna — Stories and characters",
+          "url": "https://site.unibo.it/noh-maov-heritage/en/stories-and-characters",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-9b33641879bb5b": {
+      "titolo": "Sugawara Denju Tenarai Kagami",
+      "tipologia": "dramma jōruri",
+      "cronologia": "1746.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "fonti": [
+        {
+          "ente": "Theatre Research International — Japanese Political Theatre in the Eighteenth Century",
+          "url": "https://www.tandfonline.com/doi/full/10.1017/S0307883321000390",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Japan Arts Council — Bunraku playwrights",
+          "url": "https://www2.ntj.jac.go.jp/unesco/bunraku/en/play/playwright1.html",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-0102f32ac12035": {
+      "titolo": "Sumidagawa",
+      "tipologia": "dramma Nō",
+      "cronologia": "Appartenenza al repertorio Nō; datazione e attribuzione del singolo dramma da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "fonti": [
+        {
+          "ente": "The Noh — Plays Database",
+          "url": "https://www.the-noh.com/en/plays/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Università di Bologna — Stories and characters",
+          "url": "https://site.unibo.it/noh-maov-heritage/en/stories-and-characters",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-fe916e37b6ea61": {
+      "titolo": "Takasago",
+      "tipologia": "dramma Nō",
+      "cronologia": "Appartenenza al repertorio Nō; datazione e attribuzione del singolo dramma da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "fonti": [
+        {
+          "ente": "The Noh — Plays Database",
+          "url": "https://www.the-noh.com/en/plays/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Università di Bologna — Stories and characters",
+          "url": "https://site.unibo.it/noh-maov-heritage/en/stories-and-characters",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-8f2bf449fd381d": {
+      "titolo": "Tsuchigumo",
+      "tipologia": "dramma Nō",
+      "cronologia": "Appartenenza al repertorio Nō; datazione e attribuzione del singolo dramma da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "fonti": [
+        {
+          "ente": "The Noh — Plays Database",
+          "url": "https://www.the-noh.com/en/plays/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Università di Bologna — Stories and characters",
+          "url": "https://site.unibo.it/noh-maov-heritage/en/stories-and-characters",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-0526a9dc1a3688": {
+      "titolo": "Yamanba",
+      "tipologia": "dramma Nō",
+      "cronologia": "Appartenenza al repertorio Nō; datazione e attribuzione del singolo dramma da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "fonti": [
+        {
+          "ente": "The Noh — Plays Database",
+          "url": "https://www.the-noh.com/en/plays/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Università di Bologna — Stories and characters",
+          "url": "https://site.unibo.it/noh-maov-heritage/en/stories-and-characters",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-921f1823648b41": {
+      "titolo": "Yoshitsune Senbon Zakura",
+      "tipologia": "dramma jōruri",
+      "cronologia": "1747.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "fonti": [
+        {
+          "ente": "Theatre Research International — Japanese Political Theatre in the Eighteenth Century",
+          "url": "https://www.tandfonline.com/doi/full/10.1017/S0307883321000390",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Japan Arts Council — Bunraku playwrights",
+          "url": "https://www2.ntj.jac.go.jp/unesco/bunraku/en/play/playwright1.html",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-9f8efdc501d3b1": {
+      "titolo": "Maschere Hahoe",
+      "tipologia": "voce da precisare",
+      "cronologia": "Patrimonio materiale e performativo; non opera letteraria unitaria.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "fonti": [],
+      "stato": "ricerca_da_completare"
+    },
+    "LET-ff70e5e06e7372": {
+      "titolo": "Pansori",
+      "tipologia": "canto epico performativo",
+      "cronologia": "Tradizione vivente; origine e repertori ante 1800 da verificare separatamente.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "tradizione_performativa",
+      "fonti": [
+        {
+          "ente": "UNESCO — Pansori",
+          "url": "https://ich.unesco.org/en/RL/pansori-epic-chant-00070",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-9aa80ca6fe147a": {
+      "titolo": "Talchum",
+      "tipologia": "teatro-danza mascherato",
+      "cronologia": "Tradizione vivente; datazione dei repertori storici da approfondire.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "tradizione_performativa",
+      "fonti": [
+        {
+          "ente": "UNESCO — Republic of Korea",
+          "url": "https://ich.unesco.org/en/state/republic-of-korea-KR?cp=KR&topic=en-state",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-726cbb86e7e52f": {
+      "titolo": "Ache Lhamo (tradizione teatrale)",
+      "tipologia": "teatro tibetano",
+      "cronologia": "Tradizione performativa; data delle singole opere non stabilita.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "tradizione_performativa",
+      "fonti": [
+        {
+          "ente": "UNESCO — Tibetan opera",
+          "url": "https://ich.unesco.org/en/RL/tibetan-opera-00208",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-2119e3f5e2737b": {
+      "titolo": "Drime Kunden",
+      "tipologia": "voce da precisare",
+      "cronologia": "Titolo del repertorio tibetano; identificazione e datazione specifiche da verificare.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "fonti": [],
+      "stato": "ricerca_da_completare"
+    },
+    "LET-787d55c99e5634": {
+      "titolo": "Epopea di Gesar (fonte epica)",
+      "tipologia": "epica orale",
+      "cronologia": "Tradizione orale vivente; nessuna data unica di composizione.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "tradizione_orale",
+      "fonti": [
+        {
+          "ente": "UNESCO — Gesar epic tradition",
+          "url": "https://ich.unesco.org/en/RL/gesar-epic-tradition-00204",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-cb0227f776dbab": {
+      "titolo": "Nangsa Öbum",
+      "tipologia": "voce da precisare",
+      "cronologia": "Titolo del repertorio tibetano; identificazione e datazione specifiche da verificare.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "fonti": [],
+      "stato": "ricerca_da_completare"
+    },
+    "LET-48c224662290c8": {
+      "titolo": "Ciclo di Panji (tradizione narrativa)",
+      "tipologia": "ciclo narrativo",
+      "cronologia": "Diffusione attestata in epoca Majapahit, XIV–XV secolo; circolazione regionale nei secoli XVII–XVIII.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "diffusione_culturale",
+      "fonti": [
+        {
+          "ente": "UNESCO — Panji Tales Manuscripts",
+          "url": "https://www.unesco.org/en/memory-world/panji-tales-manuscripts?hub=1081",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-38314f62a88687": {
+      "titolo": "Wayang kulit (teatro delle ombre)",
+      "tipologia": "teatro delle ombre",
+      "cronologia": "Tradizione performativa, cronologie dei singoli repertori da precisare.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "tradizione_performativa",
+      "fonti": [
+        {
+          "ente": "UNESCO — Intangible Cultural Heritage list",
+          "url": "https://ich.unesco.org/en/lists/01398/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-1660fd9cbd4157": {
+      "titolo": "Inao",
+      "tipologia": "voce da precisare",
+      "cronologia": "Tradizione narrativa thailandese; identificare redazione e cronologia.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "fonti": [],
+      "stato": "ricerca_da_completare"
+    },
+    "LET-e9b89fa807ca7c": {
+      "titolo": "Khon (forma teatrale)",
+      "tipologia": "voce da precisare",
+      "cronologia": "Forma performativa thailandese; cronologia del repertorio da verificare.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "fonti": [],
+      "stato": "ricerca_da_completare"
+    },
+    "LET-85c73ffbc70291": {
+      "titolo": "Ramakien",
+      "tipologia": "voce da precisare",
+      "cronologia": "Tradizione epica thailandese; distinguere le diverse redazioni.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "fonti": [],
+      "stato": "ricerca_da_completare"
+    },
+    "LET-8e1deaaebbabde": {
+      "titolo": "Reamker",
+      "tipologia": "voce da precisare",
+      "cronologia": "Tradizione epica khmer; distinguere le diverse redazioni.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "fonti": [],
+      "stato": "ricerca_da_completare"
+    },
+    "LET-bd60755ef080ca": {
+      "titolo": "Sbek Thom (teatro delle ombre)",
+      "tipologia": "teatro delle ombre khmer",
+      "cronologia": "Tradizione performativa; cronologia storica da precisare.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "tradizione_performativa",
+      "fonti": [
+        {
+          "ente": "UNESCO — Intangible Cultural Heritage list",
+          "url": "https://ich.unesco.org/en/lists/01398/",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
+    },
+    "LET-abfa0ef844c285": {
+      "titolo": "Yama Zatdaw (tradizione del Rāmāyaṇa)",
+      "tipologia": "voce da precisare",
+      "cronologia": "Tradizione birmana; cronologia delle versioni da verificare.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "fonti": [],
+      "stato": "ricerca_da_completare"
     }
   }
 }
