@@ -1,0 +1,207 @@
+{
+  "versione": "0.5.1",
+  "nota": "Dati bibliografici preliminari: le epoche si riferiscono al tipo di evidenza indicato, non necessariamente alla composizione; nessun luogo di composizione attribuito.",
+  "opere": {
+    "LET-1eb4ea36c69e1f": {
+      "titolo": "Atrahasis",
+      "tipologia": "mito epico accadico",
+      "cronologia": "Copie paleobabilonesi; trasmissione anche in epoche successive.",
+      "epoche_documentate_o_proposte": [
+        "P2",
+        "P3"
+      ],
+      "tipo_evidenza": "attestazioni_e_trasmissione",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/321999",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-95a5c215e3ebd3": {
+      "titolo": "Discesa di Inanna agli inferi",
+      "tipologia": "narrazione mitologica sumera",
+      "cronologia": null,
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "testo_identificato",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Oxford — ETCSL",
+          "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.4.1",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-deb59b91e5dcd0": {
+      "titolo": "Enki e Ninhursag",
+      "tipologia": "narrazione mitologica sumera",
+      "cronologia": null,
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "testo_identificato",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Oxford — ETCSL",
+          "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?display=Crit&lineid=c111.152&text=c.1.1.1",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-a4530ea6a43fab": {
+      "titolo": "Enmerkar e il signore di Aratta",
+      "tipologia": "narrazione letteraria sumera",
+      "cronologia": null,
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "testo_identificato",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Oxford — ETCSL",
+          "url": "https://etcsl.orinst.ox.ac.uk/edition2/etcslgloss.php?charenc=&lookup=c1823.119&sn=ON",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-fd8035ada94a87": {
+      "titolo": "Enūma eliš",
+      "tipologia": "poema cosmogonico babilonese",
+      "cronologia": "Probabile composizione alla fine del II millennio a.C.; ipotesi del regno di Nabucodonosor I.",
+      "epoche_documentate_o_proposte": [
+        "P2"
+      ],
+      "tipo_evidenza": "composizione_probabile",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Oxford University Press — Babylonian Epic of Creation",
+          "url": "https://academic.oup.com/edited-volume/61673/chapter-abstract/548068091",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-f6060f05e984e1": {
+      "titolo": "Epopea di Gilgameš",
+      "tipologia": "epica mesopotamica",
+      "cronologia": "Versione paleobabilonese attestata nel XVIII secolo a.C.; tradizione con redazioni successive nel I millennio a.C.",
+      "epoche_documentate_o_proposte": [
+        "P2",
+        "P3"
+      ],
+      "tipo_evidenza": "redazioni_e_trasmissione",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Columbia — World Epics",
+          "url": "https://edblogs.columbia.edu/worldepics/project/gilgamesh/",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-47eba259994ad2": {
+      "titolo": "Poema di Erra",
+      "tipologia": "poema narrativo babilonese",
+      "cronologia": "Possibile VIII secolo a.C.; datazione discussa.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "composizione_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Oracc — Erra",
+          "url": "https://oracc.museum.upenn.edu/amgg/listofdeities/erra/index.html",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-47bfe4a5b1842d": {
+      "titolo": "Ciclo di Osiride",
+      "tipologia": "ciclo mitologico e rituale",
+      "cronologia": "Il corpus non è un'opera unitaria; culto attestato ad Abido nel Medio Regno.",
+      "epoche_documentate_o_proposte": [
+        "P2"
+      ],
+      "tipo_evidenza": "attestazione_parziale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Metropolitan Museum of Art — Stela of Mentuwoser",
+          "url": "https://www.metmuseum.org/art/collection/search/544320",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-96bffa69f765ec": {
+      "titolo": "Contesa di Horus e Seth",
+      "tipologia": "racconto mitologico egizio",
+      "cronologia": "Testimone del Nuovo Regno: papiro Chester Beatty I.",
+      "epoche_documentate_o_proposte": [
+        "P2"
+      ],
+      "tipo_evidenza": "attestazione_manuscritta",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "UCL — Digital Egypt",
+          "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/literaturelateegyptian.html",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-cbf3d19d5b563f": {
+      "titolo": "Libro dei morti",
+      "tipologia": "corpus funerario egizio",
+      "cronologia": "Prime attestazioni nella XVII dinastia (circa 1650–1550 a.C.); uso fino all'età romana.",
+      "epoche_documentate_o_proposte": [
+        "P2",
+        "P3"
+      ],
+      "tipo_evidenza": "attestazioni_e_trasmissione",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "UCL — Book of the Dead",
+          "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/bdfront.html",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-bf5c5615d301d0": {
+      "titolo": "Rituali di Abido",
+      "tipologia": "aggregato rituale",
+      "cronologia": "Abido è attestato come centro di pellegrinaggio osiriaco nel Medio Regno; i singoli rituali restano da identificare.",
+      "epoche_documentate_o_proposte": [
+        "P2"
+      ],
+      "tipo_evidenza": "attestazione_parziale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Metropolitan Museum of Art — Stela of Mentuwoser",
+          "url": "https://www.metmuseum.org/art/collection/search/544320",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    },
+    "LET-8fe1e314ce5544": {
+      "titolo": "Testi delle piramidi",
+      "tipologia": "corpus funerario egizio",
+      "cronologia": "Prime iscrizioni nelle piramidi del tardo Antico Regno, a partire da Unas; riuso in periodi successivi.",
+      "epoche_documentate_o_proposte": [
+        "P2"
+      ],
+      "tipo_evidenza": "prima_attestazione",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "UCL — Pyramid Texts",
+          "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/pyramid.html",
+          "data_consultazione": "2026-12-09"
+        }
+      ]
+    }
+  }
+}
