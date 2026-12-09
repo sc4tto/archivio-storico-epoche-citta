@@ -19,6 +19,8 @@ jobs:
       - name: Test unitario e rigenerazione
         run: |
           python strumenti/test_patrimonio_letterario.py
+          python strumenti/test_classificatore_letterario_v050.py
+          python strumenti/classificatore_letterario_v050.py
           python - <<'PY'
           import json, re, subprocess, sys
           from pathlib import Path
