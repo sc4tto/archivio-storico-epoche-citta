@@ -52,7 +52,17 @@ def build(root):
     actual = {p.stem for p in (root/"letteratura/opere").glob("LET-*.html")}
     if seen != actual or not set(known).issubset(seen):
         raise ValueError("Inventario incoerente con le pagine o relazioni esistenti")
-    return {"versione":"0.5.0","nota":"Proposte di ricerca, non classificazioni storiche validate.","conteggi":dict(Counter(r["stato"] for r in rows)),"opere":rows}
+    research_path=root/"strumenti/approfondimenti_letterari_v051.json"
+    research=load(research_path)["opere"] if research_path.is_file() else {}
+    if not set(research).issubset(seen):
+        raise ValueError("Approfondimenti con ID sconosciuto")
+    for row in rows:
+        record=research.get(row["id"])
+        if record:
+            if record["titolo"] != row["titolo"]:
+                raise ValueError("Titolo non coincidente: "+row["id"])
+            row["approfondimento_storico"]=record
+    return {"versione":"0.5.1","nota":"Proposte di ricerca, non classificazioni storiche validate.","conteggi":dict(Counter(r["stato"] for r in rows)),"approfondimenti":len(research),"opere":rows}
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--root",type=Path,default=ROOT)
