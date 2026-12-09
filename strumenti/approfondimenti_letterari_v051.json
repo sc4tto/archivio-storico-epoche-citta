@@ -1,5 +1,5 @@
 {
-  "versione": "0.5.4",
+  "versione": "0.5.5",
   "nota": "Dati bibliografici preliminari: le epoche si riferiscono al tipo di evidenza indicato, non necessariamente alla composizione; nessun luogo di composizione attribuito.",
   "opere": {
     "LET-1eb4ea36c69e1f": {
@@ -2254,6 +2254,760 @@
       "tipo_evidenza": "verifica_necessaria",
       "fonti": [],
       "stato": "ricerca_da_completare"
+    },
+    "LET-d7735074b6dd0e": {
+      "titolo": "Ciclo epico troiano",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-cf5b1de53929b5": {
+      "titolo": "Ciclo tebano",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-955f1402ca268c": {
+      "titolo": "Inni omerici",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-3b5fbf44bb4eb4": {
+      "titolo": "Le opere e i giorni",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-d32b7c45b18f4b": {
+      "titolo": "Teogonia",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-75c6b9e7e2bb36": {
+      "titolo": "Iliade",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-f0ae7a76e830d1": {
+      "titolo": "Odissea",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-c397ae67ee1e48": {
+      "titolo": "Apollonio Rodio, Argonautiche",
+      "tipologia": "epica greca",
+      "cronologia": "Autore attivo nell'Alessandria del III secolo a.C.; non data esatta della redazione.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "cronologia_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Oxford Classical Dictionary — Apollonius Rhodius",
+          "url": "https://academic.oup.com/edited-volume/61673/chapter-abstract/548074892",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-42909261aceaaf": {
+      "titolo": "Nonno di Panopoli, Dionisiache (tarda antichità)",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-b6737f4abdca9c": {
+      "titolo": "Pseudo-Apollodoro, Biblioteca",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-ee15b6fa32916f": {
+      "titolo": "Le mille e una notte (raccolta narrativa)",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-a0e0ad5bd1357e": {
+      "titolo": "Trilogia del teatro delle ombre di Ibn Dāniyāl",
+      "tipologia": "teatro delle ombre",
+      "cronologia": "Autore 1248–1310; contesto del Cairo mamelucco, data delle singole opere da precisare.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "cronologia_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Universidad de Granada — Ibn Dāniyāl",
+          "url": "https://revistaseug.ugr.es/index.php/meaharabe/en/article/view/14244",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Università di Torino — Ibn Dāniyāl",
+          "url": "https://www.paulkahle.unito.it/it/oggetti/866-ibn-daniyal",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Brill — The Performing Arts in Medieval Islam",
+          "url": "https://doi.org/10.1163/9789004218802",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-72fdc9a4be048d": {
+      "titolo": "Christus patiens (attribuzione e datazione discusse)",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-98d4269d77cde7": {
+      "titolo": "Tradizioni agiografiche e liturgiche",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-13da20eb1e929a": {
+      "titolo": "Abraham",
+      "tipologia": "dramma latino",
+      "cronologia": "Contesto di Rosvita di Gandersheim, X secolo; identificazione e data della singola opera da verificare mediante edizione critica.",
+      "epoche_documentate_o_proposte": [
+        "P4"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Cambridge — Convent and City",
+          "url": "https://www.cambridge.org/core/books/abs/women-and-medieval-literary-culture/convent-and-city/30A4EA1C862E5AF86C4120C99FA255D0",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-9c8cfaaedb6f37": {
+      "titolo": "Auto de los Reyes Magos",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-b7fab06adc97ea": {
+      "titolo": "Ciclo di Chester",
+      "tipologia": "ciclo teatrale biblico",
+      "cronologia": "Repertorio medievale inglese; distinguere manoscritti, rappresentazioni e redazioni. Nessuna data unica.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Cambridge — Civic Drama and Worship",
+          "url": "https://www.cambridge.org/core/books/abs/york-mystery-cycle-and-the-worship-of-the-city/introduction-civic-drama-and-worship/7C4C7BEAF946C09C811A591D9761B852",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Universitat de València — Medieval English Literature",
+          "url": "https://www.uv.es/tronch/stu/med/Medieval_Eng_Lit_webpage.html",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-b0f8963da810d8": {
+      "titolo": "Ciclo di Wakefield",
+      "tipologia": "ciclo teatrale biblico",
+      "cronologia": "Repertorio medievale inglese; distinguere manoscritti, rappresentazioni e redazioni. Nessuna data unica.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Cambridge — Civic Drama and Worship",
+          "url": "https://www.cambridge.org/core/books/abs/york-mystery-cycle-and-the-worship-of-the-city/introduction-civic-drama-and-worship/7C4C7BEAF946C09C811A591D9761B852",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Universitat de València — Medieval English Literature",
+          "url": "https://www.uv.es/tronch/stu/med/Medieval_Eng_Lit_webpage.html",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-9ba406cfa9911b": {
+      "titolo": "Ciclo di York",
+      "tipologia": "ciclo teatrale biblico",
+      "cronologia": "Repertorio medievale inglese; distinguere manoscritti, rappresentazioni e redazioni. Nessuna data unica.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Cambridge — Civic Drama and Worship",
+          "url": "https://www.cambridge.org/core/books/abs/york-mystery-cycle-and-the-worship-of-the-city/introduction-civic-drama-and-worship/7C4C7BEAF946C09C811A591D9761B852",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Universitat de València — Medieval English Literature",
+          "url": "https://www.uv.es/tronch/stu/med/Medieval_Eng_Lit_webpage.html",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-eb15f3f1c74510": {
+      "titolo": "Ciclo N-Town",
+      "tipologia": "ciclo teatrale biblico",
+      "cronologia": "Repertorio medievale inglese; distinguere manoscritti, rappresentazioni e redazioni. Nessuna data unica.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Cambridge — Civic Drama and Worship",
+          "url": "https://www.cambridge.org/core/books/abs/york-mystery-cycle-and-the-worship-of-the-city/introduction-civic-drama-and-worship/7C4C7BEAF946C09C811A591D9761B852",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Universitat de València — Medieval English Literature",
+          "url": "https://www.uv.es/tronch/stu/med/Medieval_Eng_Lit_webpage.html",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-d9c225dbc16095": {
+      "titolo": "Dramma della Passione di Francoforte",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-dfede39a14c3cd": {
+      "titolo": "Dulcitius",
+      "tipologia": "dramma latino",
+      "cronologia": "Contesto di Rosvita di Gandersheim, X secolo; identificazione e data della singola opera da verificare mediante edizione critica.",
+      "epoche_documentate_o_proposte": [
+        "P4"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Cambridge — Convent and City",
+          "url": "https://www.cambridge.org/core/books/abs/women-and-medieval-literary-culture/convent-and-city/30A4EA1C862E5AF86C4120C99FA255D0",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-8512c7b3679a81": {
+      "titolo": "Elckerlijc",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-9f7e7389a4f5a0": {
+      "titolo": "Esmoreit",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-69aa64b45d77d1": {
+      "titolo": "Everyman",
+      "tipologia": "moralità teatrale",
+      "cronologia": "Contesto del teatro inglese tardomedievale; data dei singoli testimoni da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Universitat de València — Medieval English Literature",
+          "url": "https://www.uv.es/tronch/stu/med/Medieval_Eng_Lit_webpage.html",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-f7158d4e0138dd": {
+      "titolo": "Gallicanus",
+      "tipologia": "dramma latino",
+      "cronologia": "Contesto di Rosvita di Gandersheim, X secolo; identificazione e data della singola opera da verificare mediante edizione critica.",
+      "epoche_documentate_o_proposte": [
+        "P4"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Cambridge — Convent and City",
+          "url": "https://www.cambridge.org/core/books/abs/women-and-medieval-literary-culture/convent-and-city/30A4EA1C862E5AF86C4120C99FA255D0",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-8151e4ec039824": {
+      "titolo": "Gloriant",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-b54a6dd5173b22": {
+      "titolo": "Jeu d'Adam",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-ea7fce5c456638": {
+      "titolo": "La Farce de Maître Pathelin",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-83bbe5b80b3aa7": {
+      "titolo": "La rappresentazione di Abramo e Isacco",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-02a65828bc19d5": {
+      "titolo": "La rappresentazione di San Giovanni e Paolo",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-e4ae4b6c4efd4f": {
+      "titolo": "Lanseloet van Denemerken",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-520ced6cd78828": {
+      "titolo": "Laude drammatiche di Jacopone da Todi",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-2d1db4df6579af": {
+      "titolo": "Le Jeu de la feuillée",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-bedbd17ce546c6": {
+      "titolo": "Le Jeu de Robin et Marion",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-a25d1253dfe04d": {
+      "titolo": "Ludus Danielis",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-ddb9cede1c4fe2": {
+      "titolo": "Ludus de Antichristo",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-b8b2318b47e1ed": {
+      "titolo": "Mankind",
+      "tipologia": "moralità teatrale",
+      "cronologia": "Contesto del teatro inglese tardomedievale; data dei singoli testimoni da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Universitat de València — Medieval English Literature",
+          "url": "https://www.uv.es/tronch/stu/med/Medieval_Eng_Lit_webpage.html",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-0a01f451510e23": {
+      "titolo": "Mariken van Nieumeghen",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-6c967c08d5d041": {
+      "titolo": "Miracle de Théophile",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-4d443a8bf720d4": {
+      "titolo": "Mystère de la Passion",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-918e2ed8b4b03b": {
+      "titolo": "Ordo Virtutum",
+      "tipologia": "dramma musicale latino",
+      "cronologia": "Completamento intorno al 1152, Ildegarda di Bingen, comunità di Rupertsberg.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "completamento_redazione",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Cambridge — Ordo virtutum and Benedictine Monasticism",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-hildegard-of-bingen/ordo-virtutum-and-benedictine-monasticism/68F76BBB8FE86B8BB6EEE24B2E6D058E",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-9fd74de0e9dc78": {
+      "titolo": "Pafnutius",
+      "tipologia": "dramma latino",
+      "cronologia": "Contesto di Rosvita di Gandersheim, X secolo; identificazione e data della singola opera da verificare mediante edizione critica.",
+      "epoche_documentate_o_proposte": [
+        "P4"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Cambridge — Convent and City",
+          "url": "https://www.cambridge.org/core/books/abs/women-and-medieval-literary-culture/convent-and-city/30A4EA1C862E5AF86C4120C99FA255D0",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-e0fc129e894360": {
+      "titolo": "Quem quaeritis",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-8d4a23ba6c0fc2": {
+      "titolo": "Sapientia",
+      "tipologia": "dramma latino",
+      "cronologia": "Contesto di Rosvita di Gandersheim, X secolo; identificazione e data della singola opera da verificare mediante edizione critica.",
+      "epoche_documentate_o_proposte": [
+        "P4"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Cambridge — Convent and City",
+          "url": "https://www.cambridge.org/core/books/abs/women-and-medieval-literary-culture/convent-and-city/30A4EA1C862E5AF86C4120C99FA255D0",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-3a4a83a2b3a5d2": {
+      "titolo": "The Castle of Perseverance",
+      "tipologia": "moralità teatrale",
+      "cronologia": "Contesto del teatro inglese tardomedievale; data dei singoli testimoni da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Universitat de València — Medieval English Literature",
+          "url": "https://www.uv.es/tronch/stu/med/Medieval_Eng_Lit_webpage.html",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-5499522bc3e1a4": {
+      "titolo": "Ciclo arturiano",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-13934c3d2f413a": {
+      "titolo": "Ciclo dell'Ulster",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-7715c1924aa928": {
+      "titolo": "Odino, Thor, Loki, Ragnarök",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-daaa291766876a": {
+      "titolo": "Sigfrido, Brunilde, Nibelunghi",
+      "tipologia": "voce da precisare",
+      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-408d53e3a4ea6b": {
+      "titolo": "Chorev",
+      "tipologia": "dramma russo",
+      "cronologia": "Contesto teatrale russo del XVIII secolo; data e attribuzione della singola opera da confermare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Cambridge — Theatre Administration at the Court of Catherine II",
+          "url": "https://www.cambridge.org/core/journals/theatre-research-international/article/abs/theatre-administration-at-the-court-of-catherine-ii-the-reforms-of-ivan-elagin/71051B20182245855AB3BE4745159B49",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-66e223598cc7fb": {
+      "titolo": "Dmitrij l'impostore",
+      "tipologia": "dramma russo",
+      "cronologia": "Contesto teatrale russo del XVIII secolo; data e attribuzione della singola opera da confermare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Cambridge — Theatre Administration at the Court of Catherine II",
+          "url": "https://www.cambridge.org/core/journals/theatre-research-international/article/abs/theatre-administration-at-the-court-of-catherine-ii-the-reforms-of-ivan-elagin/71051B20182245855AB3BE4745159B49",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-f34038a43fb87e": {
+      "titolo": "Sinav e Truvor",
+      "tipologia": "dramma russo",
+      "cronologia": "Contesto teatrale russo del XVIII secolo; data e attribuzione della singola opera da confermare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Cambridge — Theatre Administration at the Court of Catherine II",
+          "url": "https://www.cambridge.org/core/journals/theatre-research-international/article/abs/theatre-administration-at-the-court-of-catherine-ii-the-reforms-of-ivan-elagin/71051B20182245855AB3BE4745159B49",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-336742fb2b34e6": {
+      "titolo": "O vremya!",
+      "tipologia": "dramma russo",
+      "cronologia": "Contesto teatrale russo del XVIII secolo; data e attribuzione della singola opera da confermare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Cambridge — Theatre Administration at the Court of Catherine II",
+          "url": "https://www.cambridge.org/core/journals/theatre-research-international/article/abs/theatre-administration-at-the-court-of-catherine-ii-the-reforms-of-ivan-elagin/71051B20182245855AB3BE4745159B49",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-ba919c8717746d": {
+      "titolo": "Obmanshchik",
+      "tipologia": "dramma russo",
+      "cronologia": "Contesto teatrale russo del XVIII secolo; data e attribuzione della singola opera da confermare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Cambridge — Theatre Administration at the Court of Catherine II",
+          "url": "https://www.cambridge.org/core/journals/theatre-research-international/article/abs/theatre-administration-at-the-court-of-catherine-ii-the-reforms-of-ivan-elagin/71051B20182245855AB3BE4745159B49",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-8ed7f072cb3a5f": {
+      "titolo": "Il brigadiere",
+      "tipologia": "dramma russo",
+      "cronologia": "Contesto teatrale russo del XVIII secolo; data e attribuzione della singola opera da confermare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Cambridge — Theatre Administration at the Court of Catherine II",
+          "url": "https://www.cambridge.org/core/journals/theatre-research-international/article/abs/theatre-administration-at-the-court-of-catherine-ii-the-reforms-of-ivan-elagin/71051B20182245855AB3BE4745159B49",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-71c7b0cf47f32b": {
+      "titolo": "Il minorenne",
+      "tipologia": "dramma russo",
+      "cronologia": "Contesto teatrale russo del XVIII secolo; data e attribuzione della singola opera da confermare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Cambridge — Theatre Administration at the Court of Catherine II",
+          "url": "https://www.cambridge.org/core/journals/theatre-research-international/article/abs/theatre-administration-at-the-court-of-catherine-ii-the-reforms-of-ivan-elagin/71051B20182245855AB3BE4745159B49",
+          "data_consultazione": "2026-12-09",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
     }
   }
 }
