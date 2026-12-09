@@ -165,11 +165,53 @@ def claims_table(rows,sts):
 def sources(master):
     return '<div class="source-list">'+''.join(f'<div class="source-item"><strong>{esc(s["id"])}</strong> — {esc(s["title"])}<br><span>{esc(s.get("use",""))}</span><br><a href="{esc(s.get("url","#"))}">{esc(s.get("url","#"))}</a></div>' for s in master.get('sources',[]))+'</div>'
 
+
+def patrimonio_letterario(data_dir: Path, out: Path, root: Path) -> str:
+    """Optional extension; preserve legacy marked section if no JSON exists."""
+    p = data_dir / '07_patrimonio_letterario.json'
+    if not p.exists():
+        old = out / 'index.html'
+        if not old.exists():
+            return ''
+        markup = old.read_text(encoding='utf-8')
+        return '\n'.join(m.group(0) for m in re.finditer(
+            r'<!-- ATLANTE-LETTERATURA-([A-Z0-9-]+)-START -->.*?<!-- ATLANTE-LETTERATURA-\1-END -->',
+            markup, flags=re.S))
+    data = load(p)
+    marker = data['marker']
+    if not re.fullmatch(r'[A-Z0-9-]+', marker):
+        raise ValueError('Marker letterario non valido')
+    items = []
+    seen = set()
+    for item in data['opere']:
+        oid = item['id']
+        if not re.fullmatch(r'LET-[0-9a-f]{14}', oid) or oid in seen:
+            raise ValueError('ID letterario non valido o duplicato: ' + oid)
+        seen.add(oid)
+        target = root / 'letteratura' / 'opere' / (oid + '.html')
+        if not target.is_file():
+            raise FileNotFoundError(target)
+        items.append(f'<li><a href="{esc(rel(out,target))}">{esc(item["titolo"])}</a> — {esc(item["autore"])}</li>')
+    refs = []
+    for source in data.get('fonti_generali', []):
+        url = source['url']
+        if not url.startswith('https://'):
+            raise ValueError('URL fonte non HTTPS')
+        refs.append(f'<a href="{esc(url)}">{esc(source["titolo"])}</a>')
+    sources_html = '<p>Fonti generali: ' + '; '.join(refs) + '.</p>' if refs else ''
+    return (f'<!-- ATLANTE-LETTERATURA-{marker}-START -->\n'
+            f'<section class="card"><h2>{esc(data["titolo"])}</h2><p>{esc(data["nota"])}</p>'
+            '<ol class="index-list">' + '\n'.join(items) + '</ol>' + sources_html +
+            f'</section>\n<!-- ATLANTE-LETTERATURA-{marker}-END -->\n')
+
 def generate(data_dir:Path,out:Path,root:Path):
     require(data_dir);master=load(data_dir/FILES['master']);sts=statuses(master);meta=master['meta'];display=meta.get('short_name') or meta.get('site','Centro').split('/')[0].strip();docs=out/'documenti';docs.mkdir(parents=True,exist_ok=True);cssc=rel(out,root/'assets'/'style.css');jsc=rel(out,root/'assets'/'interactions.js');cssd=rel(docs,root/'assets'/'style.css');jsd=rel(docs,root/'assets'/'interactions.js')
     cards=''.join(f'<a class="link-card" href="documenti/{f}"><span class="small">{i:02d} · {esc(k)}</span><strong>{esc(l)}</strong><p>{esc(d)}</p></a>' for i,(f,l,k,d) in enumerate(PAGES,1))
     body=f'<div class="card intro"><div><h2>Modulo generato da JSON</h2><p>Le sei visualizzazioni sono prodotte automaticamente dai file nella cartella <code>dati</code>. Modificando i JSON e avviando <code>RIGENERA_CENTRO.bat</code>, le pagine vengono ricostruite.</p><div class="note">{esc(meta.get("warning",""))}</div></div><div><h3>Localizzazione</h3><p><strong>{esc(meta.get("site",""))}</strong><br>{esc(meta.get("modern_location",""))}<br>{esc(abs(float(meta.get("coordinates",{}).get("lat",0))))} {'N' if float(meta.get("coordinates",{}).get("lat",0)) >= 0 else 'S'}, {esc(abs(float(meta.get("coordinates",{}).get("lon",0))))} {'E' if float(meta.get("coordinates",{}).get("lon",0)) >= 0 else 'W'}</p></div></div><div class="card"><h2>Documenti</h2><div class="cards">{cards}</div></div><div class="card"><h2>Metadati</h2><div class="meta-grid"><div class="meta-box"><strong>Ambito</strong><br>{esc(meta.get("scope",""))}</div><div class="meta-box"><strong>Versione dati</strong><br>{esc(meta.get("version",""))}</div><div class="meta-box"><strong>Fonti registrate</strong><br>{len(master.get("sources",[]))}</div></div></div><div class="card"><h2>File dati canonici</h2><pre>{esc(chr(10).join(FILES.values()))}</pre></div>'
     index=f'<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(display)} — modulo multi-grafo JSON</title><link rel="stylesheet" href="{cssc}"><script defer src="{jsc}"></script></head><body><header><h1>{esc(display)} — modulo multi-grafo JSON</h1><p>{esc(meta.get("scope",""))}</p></header><nav><a href="../index.html">Macroregione</a><a href="index.html" aria-current="page">Centro</a>{"".join(f"<a href=\"documenti/{f}\">{esc(l)}</a>" for f,l,_,_ in PAGES)}</nav><main>{body}</main></body></html>'
+    extra = patrimonio_letterario(data_dir, out, root)
+    if extra:
+        index = index.replace('</main>', extra + '</main>', 1)
     (out/'index.html').write_text(index,encoding='utf-8');made=[out/'index.html']
     food=load(data_dir/FILES['food']);b=intro('Perché un grafo stratificato','La domanda alimentare richiede una catena leggibile: <strong>territorio → alimento → acquisizione → trasformazione → prodotto o evidenza</strong>.','Le identificazioni incerte restano separate dai dati documentati e dalle inferenze.',sts)+f'<div class="card"><h2>Catene alimentari</h2>{controls()}<div class="graph-wrap">{layered(food,sts,["Territorio","Alimenti / risorse","Acquisizione","Trasformazione","Prodotti / evidenze"],920)}</div></div>';p=docs/'01_alimentazione.html';p.write_text(shell(f'{display} — Alimentazione','Grafo stratificato delle risorse alimentari, delle modalità di acquisizione e delle trasformazioni.','01_alimentazione.html',cssd,jsd,b),encoding='utf-8');made.append(p)
     places=load(data_dir/FILES['places']);b=intro('Perché una mappa a flussi','La provenienza è una proprietà geografica. La mappa distingue approvvigionamento locale, hinterland regionale e connessioni lontane.','La presenza di materiali esotici non dimostra automaticamente il commercio di alimenti.',sts)+f'<div class="card"><h2>Territori di approvvigionamento</h2>{controls()}<div class="graph-wrap">{provenance(places,sts)}</div></div>';p=docs/'02_provenienze.html';p.write_text(shell(f'{display} — Provenienze','Mappa geografica a flussi con coordinate e toponimi moderni.','02_provenienze.html',cssd,jsd,b),encoding='utf-8');made.append(p)

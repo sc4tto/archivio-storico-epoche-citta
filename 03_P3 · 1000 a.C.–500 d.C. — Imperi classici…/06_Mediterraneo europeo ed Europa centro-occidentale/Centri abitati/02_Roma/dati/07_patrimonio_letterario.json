@@ -1,0 +1,224 @@
+{
+  "versione": "0.4.0",
+  "marker": "P3-ROMA",
+  "titolo": "Patrimonio letterario e teatrale",
+  "nota": "Contesto culturale romano e latino, P3. Comprende 37 voci teatrali e 4 fonti letterarie. Le associazioni non attestano la composizione o la prima rappresentazione di ogni titolo a Roma. Le attribuzioni controverse restano tali.",
+  "stato_verifica": "sintesi",
+  "opere": [
+    {
+      "id": "LET-c33a46be8f165f",
+      "titolo": "Igino, Fabulae",
+      "autore": "Fonte letteraria"
+    },
+    {
+      "id": "LET-9b478ef096efda",
+      "titolo": "Ovidio, Metamorfosi e Fasti",
+      "autore": "Fonte letteraria"
+    },
+    {
+      "id": "LET-bf52926c00e8ad",
+      "titolo": "Stazio, Tebaide",
+      "autore": "Fonte letteraria"
+    },
+    {
+      "id": "LET-13a263a0fbc791",
+      "titolo": "Virgilio, Eneide",
+      "autore": "Fonte letteraria"
+    },
+    {
+      "id": "LET-004b2d641b061d",
+      "titolo": "Anfitrione",
+      "autore": "Plauto"
+    },
+    {
+      "id": "LET-4966d238cea3fa",
+      "titolo": "Asinaria",
+      "autore": "Plauto"
+    },
+    {
+      "id": "LET-f9fa5e3d9bc391",
+      "titolo": "Aulularia",
+      "autore": "Plauto"
+    },
+    {
+      "id": "LET-31985c1ca2ffa1",
+      "titolo": "Bacchides",
+      "autore": "Plauto"
+    },
+    {
+      "id": "LET-ff4d136fd5d39e",
+      "titolo": "Captivi",
+      "autore": "Plauto"
+    },
+    {
+      "id": "LET-6e5aad99a104f8",
+      "titolo": "Casina",
+      "autore": "Plauto"
+    },
+    {
+      "id": "LET-6c570ba253ed99",
+      "titolo": "Cistellaria",
+      "autore": "Plauto"
+    },
+    {
+      "id": "LET-f19b88477d52d5",
+      "titolo": "Curculio",
+      "autore": "Plauto"
+    },
+    {
+      "id": "LET-cc61b62af7c1eb",
+      "titolo": "Epidicus",
+      "autore": "Plauto"
+    },
+    {
+      "id": "LET-f892aeac1b5426",
+      "titolo": "Menaechmi",
+      "autore": "Plauto"
+    },
+    {
+      "id": "LET-f8eaadd80ca9ca",
+      "titolo": "Mercator",
+      "autore": "Plauto"
+    },
+    {
+      "id": "LET-cd4f939251fa96",
+      "titolo": "Miles gloriosus",
+      "autore": "Plauto"
+    },
+    {
+      "id": "LET-6f088335590cef",
+      "titolo": "Mostellaria",
+      "autore": "Plauto"
+    },
+    {
+      "id": "LET-60ea3236daaec0",
+      "titolo": "Persa",
+      "autore": "Plauto"
+    },
+    {
+      "id": "LET-6788bbd903b851",
+      "titolo": "Poenulus",
+      "autore": "Plauto"
+    },
+    {
+      "id": "LET-cbc539f339e40e",
+      "titolo": "Pseudolus",
+      "autore": "Plauto"
+    },
+    {
+      "id": "LET-86a0a0e66e8c6e",
+      "titolo": "Rudens",
+      "autore": "Plauto"
+    },
+    {
+      "id": "LET-52e8e20db2b4b6",
+      "titolo": "Stichus",
+      "autore": "Plauto"
+    },
+    {
+      "id": "LET-af0b120009a142",
+      "titolo": "Trinummus",
+      "autore": "Plauto"
+    },
+    {
+      "id": "LET-76c726d6e0bdf8",
+      "titolo": "Truculentus",
+      "autore": "Plauto"
+    },
+    {
+      "id": "LET-9f40e37721bc29",
+      "titolo": "Vidularia (frammentaria)",
+      "autore": "Plauto"
+    },
+    {
+      "id": "LET-1caea66806ea66",
+      "titolo": "Ercole sull'Eta",
+      "autore": "Pseudo-Seneca / attribuzione discussa"
+    },
+    {
+      "id": "LET-741e0a41e9f29d",
+      "titolo": "Ottavia",
+      "autore": "Pseudo-Seneca / attribuzione discussa"
+    },
+    {
+      "id": "LET-9d5d2eb68a0d60",
+      "titolo": "Agamennone",
+      "autore": "Seneca"
+    },
+    {
+      "id": "LET-2642aff5418071",
+      "titolo": "Edipo",
+      "autore": "Seneca"
+    },
+    {
+      "id": "LET-0d347e71983528",
+      "titolo": "Ercole furioso",
+      "autore": "Seneca"
+    },
+    {
+      "id": "LET-8f762b329948d9",
+      "titolo": "Fedra",
+      "autore": "Seneca"
+    },
+    {
+      "id": "LET-5e444591fc1a72",
+      "titolo": "Fenicie",
+      "autore": "Seneca"
+    },
+    {
+      "id": "LET-a10550fee530b1",
+      "titolo": "Medea",
+      "autore": "Seneca"
+    },
+    {
+      "id": "LET-ff4134960f9510",
+      "titolo": "Tieste",
+      "autore": "Seneca"
+    },
+    {
+      "id": "LET-0d21c4e5636abe",
+      "titolo": "Troiane",
+      "autore": "Seneca"
+    },
+    {
+      "id": "LET-41385d7d51a2b8",
+      "titolo": "Adelphoe",
+      "autore": "Terenzio"
+    },
+    {
+      "id": "LET-3ade1371aa81db",
+      "titolo": "Andria",
+      "autore": "Terenzio"
+    },
+    {
+      "id": "LET-cfc847420eef39",
+      "titolo": "Eunuchus",
+      "autore": "Terenzio"
+    },
+    {
+      "id": "LET-007b243a3778ea",
+      "titolo": "Heautontimorumenos",
+      "autore": "Terenzio"
+    },
+    {
+      "id": "LET-0ad00283c73d09",
+      "titolo": "Hecyra",
+      "autore": "Terenzio"
+    },
+    {
+      "id": "LET-2e3cc8a772253d",
+      "titolo": "Phormio",
+      "autore": "Terenzio"
+    }
+  ],
+  "fonti_generali": [
+    {
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10093998/",
+      "titolo": "UCL — Plautus and Terence in Their Roman Contexts"
+    },
+    {
+      "url": "https://www.worldhistory.org/Roman_Literature/",
+      "titolo": "World History Encyclopedia"
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "versione": "0.4.0",
+  "marker": "P3-ATENE",
+  "titolo": "Patrimonio letterario e teatrale",
+  "nota": "Contesto teatrale attico, P3. Associazioni preliminari: non attestano la composizione o la prima rappresentazione di ogni titolo ad Atene.",
+  "stato_verifica": "sintesi",
+  "opere": [
+    {
+      "id": "LET-6e91893c3acd6e",
+      "titolo": "Gli Acarnesi",
+      "autore": "Aristofane"
+    },
+    {
+      "id": "LET-23e74fd0864ddd",
+      "titolo": "Gli uccelli",
+      "autore": "Aristofane"
+    },
+    {
+      "id": "LET-288db141b19886",
+      "titolo": "I cavalieri",
+      "autore": "Aristofane"
+    },
+    {
+      "id": "LET-e58c9f33fa5a80",
+      "titolo": "La pace",
+      "autore": "Aristofane"
+    },
+    {
+      "id": "LET-6babd5e35e1e70",
+      "titolo": "Le donne al parlamento",
+      "autore": "Aristofane"
+    },
+    {
+      "id": "LET-e8174adc1b62a2",
+      "titolo": "Le donne alle Tesmoforie",
+      "autore": "Aristofane"
+    },
+    {
+      "id": "LET-5785fb7662d137",
+      "titolo": "Le nuvole",
+      "autore": "Aristofane"
+    },
+    {
+      "id": "LET-5b7027b684e8f9",
+      "titolo": "Le rane",
+      "autore": "Aristofane"
+    },
+    {
+      "id": "LET-cf2e27c9f9e9b0",
+      "titolo": "Le vespe",
+      "autore": "Aristofane"
+    },
+    {
+      "id": "LET-5590008d2e85ad",
+      "titolo": "Lisistrata",
+      "autore": "Aristofane"
+    },
+    {
+      "id": "LET-f87d57027dc156",
+      "titolo": "Pluto",
+      "autore": "Aristofane"
+    },
+    {
+      "id": "LET-da102659c09c2f",
+      "titolo": "Agamennone",
+      "autore": "Eschilo"
+    },
+    {
+      "id": "LET-b02caf71321350",
+      "titolo": "I Persiani",
+      "autore": "Eschilo"
+    },
+    {
+      "id": "LET-5c8b2b39c74ade",
+      "titolo": "Le Coefore",
+      "autore": "Eschilo"
+    },
+    {
+      "id": "LET-073f79ed1b1b3c",
+      "titolo": "Le Eumenidi",
+      "autore": "Eschilo"
+    },
+    {
+      "id": "LET-1fd9c530239ac0",
+      "titolo": "Le supplici",
+      "autore": "Eschilo"
+    },
+    {
+      "id": "LET-5172d710a9bae9",
+      "titolo": "Prometeo incatenato (attribuzione discussa)",
+      "autore": "Eschilo"
+    },
+    {
+      "id": "LET-aeedc3ec475771",
+      "titolo": "Sette contro Tebe",
+      "autore": "Eschilo"
+    },
+    {
+      "id": "LET-20477363f61458",
+      "titolo": "Alcesti",
+      "autore": "Euripide"
+    },
+    {
+      "id": "LET-cb78f221704ed0",
+      "titolo": "Andromaca",
+      "autore": "Euripide"
+    },
+    {
+      "id": "LET-dc9ab698f7e7aa",
+      "titolo": "Ecuba",
+      "autore": "Euripide"
+    },
+    {
+      "id": "LET-b80b1f55e58a67",
+      "titolo": "Elena",
+      "autore": "Euripide"
+    },
+    {
+      "id": "LET-152b3eaabdabbd",
+      "titolo": "Elettra",
+      "autore": "Euripide"
+    },
+    {
+      "id": "LET-3d8162e87bc8dd",
+      "titolo": "Eracle",
+      "autore": "Euripide"
+    },
+    {
+      "id": "LET-a3708d8d882c2f",
+      "titolo": "Gli Eraclidi",
+      "autore": "Euripide"
+    },
+    {
+      "id": "LET-27f6f83d40aa84",
+      "titolo": "Ifigenia in Aulide",
+      "autore": "Euripide"
+    },
+    {
+      "id": "LET-66b0f1fc428a6b",
+      "titolo": "Ifigenia in Tauride",
+      "autore": "Euripide"
+    },
+    {
+      "id": "LET-cc6dc31805f37d",
+      "titolo": "Il Ciclope",
+      "autore": "Euripide"
+    },
+    {
+      "id": "LET-2a876ba8cbea94",
+      "titolo": "Ione",
+      "autore": "Euripide"
+    },
+    {
+      "id": "LET-af7c9091cf9a1f",
+      "titolo": "Ippolito",
+      "autore": "Euripide"
+    },
+    {
+      "id": "LET-cb468c21e5bdcd",
+      "titolo": "Le Baccanti",
+      "autore": "Euripide"
+    },
+    {
+      "id": "LET-9ac94e4a58fd66",
+      "titolo": "Le Fenicie",
+      "autore": "Euripide"
+    },
+    {
+      "id": "LET-a4534391a9c4de",
+      "titolo": "Le Troiane",
+      "autore": "Euripide"
+    },
+    {
+      "id": "LET-a5ed8dfe2bd76b",
+      "titolo": "Le supplici",
+      "autore": "Euripide"
+    },
+    {
+      "id": "LET-7b8e157c388fa1",
+      "titolo": "Medea",
+      "autore": "Euripide"
+    },
+    {
+      "id": "LET-3a69ed99d87018",
+      "titolo": "Oreste",
+      "autore": "Euripide"
+    },
+    {
+      "id": "LET-300e657cb432d1",
+      "titolo": "Reso (attribuzione discussa)",
+      "autore": "Euripide"
+    },
+    {
+      "id": "LET-ca51090107c046",
+      "titolo": "Il contadino",
+      "autore": "Menandro (opere complete, parziali e frammentarie)"
+    },
+    {
+      "id": "LET-5eebbc407962bf",
+      "titolo": "Il misantropo",
+      "autore": "Menandro (opere complete, parziali e frammentarie)"
+    },
+    {
+      "id": "LET-846a5a8b88d3fe",
+      "titolo": "Il sicione",
+      "autore": "Menandro (opere complete, parziali e frammentarie)"
+    },
+    {
+      "id": "LET-cca2d7dd72f8e6",
+      "titolo": "L'arbitrato",
+      "autore": "Menandro (opere complete, parziali e frammentarie)"
+    },
+    {
+      "id": "LET-42adf0b4568fd5",
+      "titolo": "L'uomo odiato",
+      "autore": "Menandro (opere complete, parziali e frammentarie)"
+    },
+    {
+      "id": "LET-6da1c014c896c5",
+      "titolo": "La donna di Samo",
+      "autore": "Menandro (opere complete, parziali e frammentarie)"
+    },
+    {
+      "id": "LET-c02b2c9a7e0ce8",
+      "titolo": "La donna tosata",
+      "autore": "Menandro (opere complete, parziali e frammentarie)"
+    },
+    {
+      "id": "LET-611befd682f2ba",
+      "titolo": "La fanciulla di Perinto",
+      "autore": "Menandro (opere complete, parziali e frammentarie)"
+    },
+    {
+      "id": "LET-3cf4b2a7c92e09",
+      "titolo": "Lo scudo",
+      "autore": "Menandro (opere complete, parziali e frammentarie)"
+    },
+    {
+      "id": "LET-4b9bbfd412bafd",
+      "titolo": "Aiace",
+      "autore": "Sofocle"
+    },
+    {
+      "id": "LET-fd92ef17c35584",
+      "titolo": "Antigone",
+      "autore": "Sofocle"
+    },
+    {
+      "id": "LET-06add4ea3c04a3",
+      "titolo": "Edipo a Colono",
+      "autore": "Sofocle"
+    },
+    {
+      "id": "LET-ec6a789091b6b4",
+      "titolo": "Edipo re",
+      "autore": "Sofocle"
+    },
+    {
+      "id": "LET-e8b9f0c25c0f2c",
+      "titolo": "Elettra",
+      "autore": "Sofocle"
+    },
+    {
+      "id": "LET-f0effabb2bb2f2",
+      "titolo": "Filottete",
+      "autore": "Sofocle"
+    },
+    {
+      "id": "LET-b07bb117d9561c",
+      "titolo": "Le Trachinie",
+      "autore": "Sofocle"
+    }
+  ],
+  "fonti_generali": [
+    {
+      "url": "https://www.ancientlanguagesproject.org/ancient-greek/history/athenian-drama",
+      "titolo": "Ancient Languages Project"
+    },
+    {
+      "url": "https://www.ebsco.com/research-starters/drama-and-theater-arts/drama",
+      "titolo": "EBSCO"
+    }
+  ]
+}

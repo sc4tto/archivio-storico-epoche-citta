@@ -1,0 +1,40 @@
+name: Validazione patrimonio letterario
+on:
+  pull_request:
+    paths:
+      - 'strumenti/**'
+      - '**/07_patrimonio_letterario.json'
+      - '.github/workflows/valida-letteratura.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verifica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Test unitario e rigenerazione
+        run: |
+          python strumenti/test_patrimonio_letterario.py
+          python - <<'PY'
+          import json, re, subprocess, sys
+          from pathlib import Path
+          root = Path.cwd()
+          generator = root / 'strumenti/genera_centro_da_json_v3.py'
+          for name, expected in [('01_Atene',53),('02_Roma',41)]:
+              matches = [p for p in root.glob('03_P3*/*/Centri abitati/'+name) if (p/'dati/07_patrimonio_letterario.json').is_file()]
+              assert len(matches)==1, (name,matches)
+              p=matches[0]
+              data=json.loads((p/'dati/07_patrimonio_letterario.json').read_text(encoding='utf-8'))
+              ids={o['id'] for o in data['opere']}
+              assert len(ids)==len(data['opere'])==expected
+              for _ in range(2):
+                  subprocess.run([sys.executable,str(generator),'--data',str(p/'dati'),'--output',str(p),'--root',str(root)],check=True)
+                  page=(p/'index.html').read_text(encoding='utf-8')
+                  found=re.findall(r'LET-[0-9a-f]{14}(?=\.html)',page)
+                  assert len(found)==expected and set(found)==ids,(name,len(found),expected)
+              print(name, expected, 'collegamenti verificati in due rigenerazioni')
+          PY
