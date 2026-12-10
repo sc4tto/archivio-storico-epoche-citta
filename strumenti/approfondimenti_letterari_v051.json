@@ -1,5 +1,5 @@
 {
-  "versione": "0.5.7",
+  "versione": "0.5.8",
   "nota": "Dati bibliografici preliminari: le epoche si riferiscono al tipo di evidenza indicato, non necessariamente alla composizione; nessun luogo di composizione attribuito.",
   "opere": {
     "LET-1eb4ea36c69e1f": {
@@ -5039,6 +5039,1104 @@
       "tipo_evidenza": "verifica_necessaria",
       "stato": "ricerca_da_completare",
       "fonti": []
+    },
+    "LET-b588283b31a39f": {
+      "titolo": "The Dutch Lover",
+      "tipologia": "dramma",
+      "cronologia": "Pubblicazione 1673; distinguere composizione, rappresentazione e stampa.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Dictionary of National Biography — Behn, Afra",
+          "url": "https://en.wikisource.org/wiki/Behn%2C_Afra_%28DNB00%29",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-fe0fdd412e9db1": {
+      "titolo": "The Rover",
+      "tipologia": "dramma",
+      "cronologia": "Identificazione e cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-6a24b351b3cd73": {
+      "titolo": "Epicoene",
+      "tipologia": "dramma",
+      "cronologia": "1609; distinguere composizione, rappresentazione e stampa.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Università di Atene — The Limits of Tradition: Ben Jonson's Comedies",
+          "url": "https://epub.lib.uoa.gr/index.php/epetirisphil/article/view/1392",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-7adfe06b77c6e0": {
+      "titolo": "L'alchimista",
+      "tipologia": "dramma",
+      "cronologia": "1610; distinguere composizione, rappresentazione e stampa.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Università di Atene — The Limits of Tradition: Ben Jonson's Comedies",
+          "url": "https://epub.lib.uoa.gr/index.php/epetirisphil/article/view/1392",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-01e500c1a5354d": {
+      "titolo": "La fiera di San Bartolomeo",
+      "tipologia": "dramma",
+      "cronologia": "1614; distinguere composizione, rappresentazione e stampa.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Università di Atene — The Limits of Tradition: Ben Jonson's Comedies",
+          "url": "https://epub.lib.uoa.gr/index.php/epetirisphil/article/view/1392",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-bfa4233378575a": {
+      "titolo": "Volpone",
+      "tipologia": "dramma",
+      "cronologia": "1606; distinguere composizione, rappresentazione e stampa.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Università di Atene — The Limits of Tradition: Ben Jonson's Comedies",
+          "url": "https://epub.lib.uoa.gr/index.php/epetirisphil/article/view/1392",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-e22a92effa1f77": {
+      "titolo": "Didone regina di Cartagine",
+      "tipologia": "dramma",
+      "cronologia": "Contesto teatrale inglese della prima età moderna; cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Oxford Handbook of Early Modern Theatre — Index",
+          "url": "https://academic.oup.com/edited-volume/40192/chapter/342107150",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-3c8dcf457c94f6": {
+      "titolo": "Dottor Faust",
+      "tipologia": "dramma",
+      "cronologia": "Contesto teatrale inglese della prima età moderna; cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Oxford Handbook of Early Modern Theatre — Index",
+          "url": "https://academic.oup.com/edited-volume/40192/chapter/342107150",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-6d296cdde85183": {
+      "titolo": "Edoardo II",
+      "tipologia": "dramma",
+      "cronologia": "Contesto teatrale inglese della prima età moderna; cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Oxford Handbook of Early Modern Theatre — Index",
+          "url": "https://academic.oup.com/edited-volume/40192/chapter/342107150",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-c9c283636040fa": {
+      "titolo": "L'ebreo di Malta",
+      "tipologia": "dramma",
+      "cronologia": "Contesto teatrale inglese della prima età moderna; cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Oxford Handbook of Early Modern Theatre — Index",
+          "url": "https://academic.oup.com/edited-volume/40192/chapter/342107150",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-03fa8a1dc86163": {
+      "titolo": "Tamerlano I",
+      "tipologia": "dramma",
+      "cronologia": "Contesto teatrale inglese della prima età moderna; cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Oxford Handbook of Early Modern Theatre — Index",
+          "url": "https://academic.oup.com/edited-volume/40192/chapter/342107150",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-5baab839341bb1": {
+      "titolo": "Tamerlano II",
+      "tipologia": "dramma",
+      "cronologia": "Contesto teatrale inglese della prima età moderna; cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Oxford Handbook of Early Modern Theatre — Index",
+          "url": "https://academic.oup.com/edited-volume/40192/chapter/342107150",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-6542aeddb8aa89": {
+      "titolo": "All for Love",
+      "tipologia": "dramma",
+      "cronologia": "Testo identificato nell'edizione delle opere; cronologia individuale da precisare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_editoriale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "The Works of John Dryden, vol. 5, edizione Walter Scott",
+          "url": "https://www.gutenberg.org/files/16208/16208-h/16208-h.htm",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-6fe003ab837e79": {
+      "titolo": "Aureng-Zebe",
+      "tipologia": "dramma",
+      "cronologia": "Testo identificato nell'edizione delle opere; cronologia individuale da precisare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_editoriale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "The Works of John Dryden, vol. 5, edizione Walter Scott",
+          "url": "https://www.gutenberg.org/files/16208/16208-h/16208-h.htm",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-d46265b682398e": {
+      "titolo": "Peccato che sia una sgualdrina",
+      "tipologia": "dramma",
+      "cronologia": "Identificazione e cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-6a87d5e2c05c1e": {
+      "titolo": "L'opera del mendicante",
+      "tipologia": "dramma",
+      "cronologia": "Identificazione e cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-3848529992fd25": {
+      "titolo": "Il diavolo bianco",
+      "tipologia": "dramma",
+      "cronologia": "Contesto teatrale inglese della prima età moderna; cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Oxford Handbook of Early Modern Theatre — Index",
+          "url": "https://academic.oup.com/edited-volume/40192/chapter/342107150",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-ab1b0541742782": {
+      "titolo": "La duchessa di Amalfi",
+      "tipologia": "dramma",
+      "cronologia": "Contesto teatrale inglese della prima età moderna; cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Oxford Handbook of Early Modern Theatre — Index",
+          "url": "https://academic.oup.com/edited-volume/40192/chapter/342107150",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-5d4a4a14f4f183": {
+      "titolo": "She Stoops to Conquer",
+      "tipologia": "dramma",
+      "cronologia": "Identificazione e cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-2d0e6743a364d5": {
+      "titolo": "I rivali",
+      "tipologia": "dramma",
+      "cronologia": "Identificazione e cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-ed705a9c5354b6": {
+      "titolo": "La scuola della maldicenza",
+      "tipologia": "dramma",
+      "cronologia": "Identificazione e cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-d7d3797b5220d0": {
+      "titolo": "La tragedia spagnola",
+      "tipologia": "dramma",
+      "cronologia": "Identificazione e cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-bcefc38c27fc23": {
+      "titolo": "The Changeling",
+      "tipologia": "dramma",
+      "cronologia": "Contesto teatrale inglese della prima età moderna; cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Oxford Handbook of Early Modern Theatre — Index",
+          "url": "https://academic.oup.com/edited-volume/40192/chapter/342107150",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-86a168b9b83c21": {
+      "titolo": "Una partita a scacchi",
+      "tipologia": "dramma",
+      "cronologia": "Contesto teatrale inglese della prima età moderna; cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Oxford Handbook of Early Modern Theatre — Index",
+          "url": "https://academic.oup.com/edited-volume/40192/chapter/342107150",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-9982cb54e0aba9": {
+      "titolo": "Women Beware Women",
+      "tipologia": "dramma",
+      "cronologia": "Contesto teatrale inglese della prima età moderna; cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Oxford Handbook of Early Modern Theatre — Index",
+          "url": "https://academic.oup.com/edited-volume/40192/chapter/342107150",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-4c5002aee66615": {
+      "titolo": "Love for Love",
+      "tipologia": "dramma",
+      "cronologia": "Identificazione e cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-7eeb69d4959f78": {
+      "titolo": "The Way of the World",
+      "tipologia": "dramma",
+      "cronologia": "Identificazione e cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-c9c3d29fe9f9bb": {
+      "titolo": "Amleto",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1600–1601.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-8f5b3d767a7d17": {
+      "titolo": "Antonio e Cleopatra",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1606–1607.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-6b89aef18f6f59": {
+      "titolo": "Cimbelino",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1610.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-d0c6e8785de453": {
+      "titolo": "Come vi piace",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1599.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-4be91b6561b263": {
+      "titolo": "Coriolano",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1608.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-5949285384b397": {
+      "titolo": "Edoardo III (alcuni titoli in collaborazione o con attribuzione discussa)",
+      "tipologia": "dramma",
+      "cronologia": "Attribuzione parziale discussa; cronologia da verificare con edizione critica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-008601a89d0bc0": {
+      "titolo": "Enrico IV parte I",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1596–1597.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-19e373674eff89": {
+      "titolo": "Enrico IV parte II",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1597–1598.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-c4e042d4a64523": {
+      "titolo": "Enrico V",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1599.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-d813409f0dfff2": {
+      "titolo": "Enrico VI parte I",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1592. Probabile collaborazione con Thomas Nashe e altri.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-8b688d2982d1ca": {
+      "titolo": "Enrico VI parte II",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1591. Possibile coautorialità.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-9655df4feb76fd": {
+      "titolo": "Enrico VI parte III",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1591. Probabile coautorialità.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-b1e177f893a3a7": {
+      "titolo": "Enrico VIII",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1613. Collaborazione con John Fletcher.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-6d1546f73fb795": {
+      "titolo": "Giulio Cesare",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1599.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-28a05f91e98346": {
+      "titolo": "I due gentiluomini di Verona",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1591–1592.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-ba8d2a80ecc397": {
+      "titolo": "I due nobili congiunti",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1613–1614. Collaborazione con John Fletcher.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-20c4f6cd4e0c0f": {
+      "titolo": "Il mercante di Venezia",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1596–1597.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-377288d3451774": {
+      "titolo": "Il racconto d'inverno",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1611.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-271ffc8c08ee30": {
+      "titolo": "La bisbetica domata",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1589–1592.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-d3e25ccf24d4b4": {
+      "titolo": "La commedia degli errori",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1594.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-9a1482b182f050": {
+      "titolo": "La dodicesima notte",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1601.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-f90bab9065cec5": {
+      "titolo": "La tempesta",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1611.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-cb7331c8f0505f": {
+      "titolo": "Le allegre comari di Windsor",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1600–1601.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-9f7433d9e914fa": {
+      "titolo": "Macbeth",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1606. Il testo conservato include interventi attribuiti a Thomas Middleton.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-0bb92fb00cf993": {
+      "titolo": "Misura per misura",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1604.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-eafbdf708c8450": {
+      "titolo": "Molto rumore per nulla",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1598.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-b216c150c6c811": {
+      "titolo": "Otello",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1604.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-a9cdb6f1d4c28d": {
+      "titolo": "Pene d'amor perdute",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1595.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-bd6546aafbb354": {
+      "titolo": "Pericle",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1608. Collaborazione con George Wilkins.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-996d334ff6b7cb": {
+      "titolo": "Re Giovanni",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1595–1597.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-30ad89a1c44a1a": {
+      "titolo": "Re Lear",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1605–1606.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-385d3cd15f868d": {
+      "titolo": "Riccardo II",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1595–1596.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-006b7f79bd85aa": {
+      "titolo": "Riccardo III",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1592 o 1594.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-c2bb8484edaefd": {
+      "titolo": "Romeo e Giulietta",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1595–1596.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-9eea4a87139425": {
+      "titolo": "Sogno di una notte di mezza estate",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1595–1596.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-36be8ab8b5a35b": {
+      "titolo": "Timone d'Atene",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1605. Collaborazione con Thomas Middleton.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-2589fe26053377": {
+      "titolo": "Tito Andronico",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1591–1592, possibile revisione 1594. Possibile collaborazione o rielaborazione di George Peele.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-882dbdd6a36c53": {
+      "titolo": "Troilo e Cressida",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1601–1602.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-460dbea31bb510": {
+      "titolo": "Tutto è bene quel che finisce bene",
+      "tipologia": "dramma",
+      "cronologia": "Datazione proposta nell'edizione RSC: 1605.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "RSC / Bloomsbury, Bate e Rasmussen — Chronology",
+          "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
     }
   }
 }
