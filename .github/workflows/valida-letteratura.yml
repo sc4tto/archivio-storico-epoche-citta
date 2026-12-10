@@ -23,6 +23,8 @@ jobs:
           python strumenti/classificatore_letterario_v050.py
           python strumenti/test_grafo_letterario_v060.py
           python strumenti/grafo_letterario_v060.py --export /tmp/grafo_letterario.json
+          python strumenti/test_registro_fonti_v070.py
+          python strumenti/registro_fonti_v070.py --export /tmp/registro_fonti.json
           python - <<'PY'
           import json, re, subprocess, sys
           from pathlib import Path
