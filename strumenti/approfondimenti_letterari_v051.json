@@ -4472,20 +4472,36 @@
     "LET-8602441c5f36c8": {
       "titolo": "Il figlio naturale",
       "tipologia": "voce teatrale da precisare",
-      "cronologia": "Cronologia della singola opera da verificare mediante fonte specifica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Commedia di Diderot discussa nel confronto critico con Goldoni; P6 si riferisce al contesto settecentesco dell’opera e della controversia.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Carlo Goldoni",
+          "url": "https://www.treccani.it/enciclopedia/carlo-goldoni_%28Dizionario-Biografico%29/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-a9036259c08c85": {
       "titolo": "Il padre di famiglia",
       "tipologia": "voce teatrale da precisare",
-      "cronologia": "Cronologia della singola opera da verificare mediante fonte specifica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Titolo di Diderot distinto dall’omonima commedia goldoniana; P6 si riferisce al contesto settecentesco documentato dalla fonte.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Carlo Goldoni",
+          "url": "https://www.treccani.it/enciclopedia/carlo-goldoni_%28Dizionario-Biografico%29/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-12a2d0f5e817ed": {
       "titolo": "Alessandro Magno",
@@ -5084,11 +5100,19 @@
     "LET-21d14b3217e32b": {
       "titolo": "Zamore et Mirza",
       "tipologia": "voce teatrale da precisare",
-      "cronologia": "Cronologia della singola opera da verificare mediante fonte specifica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Dramma di Olympe de Gouges: composto nel 1785, stampato nel 1788 e rappresentato nel 1789 secondo il record BnF.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Bibliothèque nationale de France — Zamore et Mirza",
+          "url": "https://catalogue.bnf.fr/ark%3A/12148/cb17852462p",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-c0927722792038": {
       "titolo": "Cinna",
@@ -7046,20 +7070,36 @@
     "LET-59bb08b4f0fbbb": {
       "titolo": "Guerras do Alecrim e Manjerona",
       "tipologia": "voce teatrale",
-      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Opera di António José da Silva; la fonte ne registra la rappresentazione nel 1737.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Teatro Nacional D. Maria II — António José da Silva",
+          "url": "https://www.tndm.pt/pt/eventos/detalhe.php?id=156",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-844efd2f174cda": {
       "titolo": "Vida do grande D. Quixote de la Mancha",
       "tipologia": "voce teatrale",
-      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Opera di António José da Silva; la fonte registra la prima nel 1733 al Teatro do Bairro Alto.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Teatro Nacional D. Maria II — António José da Silva",
+          "url": "https://www.tndm.pt/pt/eventos/detalhe.php?id=156",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-0648ebee7941b3": {
       "titolo": "Auto da Barca da Glória",
