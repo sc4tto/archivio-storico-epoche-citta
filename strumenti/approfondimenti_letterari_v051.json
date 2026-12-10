@@ -1,5 +1,5 @@
 {
-  "versione": "0.5.5",
+  "versione": "0.5.6",
   "nota": "Dati bibliografici preliminari: le epoche si riferiscono al tipo di evidenza indicato, non necessariamente alla composizione; nessun luogo di composizione attribuito.",
   "opere": {
     "LET-1eb4ea36c69e1f": {
@@ -3006,6 +3006,1092 @@
           "url": "https://www.cambridge.org/core/journals/theatre-research-international/article/abs/theatre-administration-at-the-court-of-catherine-ii-the-reforms-of-ivan-elagin/71051B20182245855AB3BE4745159B49",
           "data_consultazione": "2026-12-09",
           "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-add9bc3122434b": {
+      "titolo": "L'Orfeo (Monteverdi e Striggio, 1607)",
+      "tipologia": "voce teatrale da precisare",
+      "cronologia": "Datazione e tipologia da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-393f32105dd307": {
+      "titolo": "Orfeo ed Euridice (Gluck e Calzabigi, 1762)",
+      "tipologia": "voce teatrale da precisare",
+      "cronologia": "Datazione e tipologia da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-b6bf93ea8d32b7": {
+      "titolo": "Fabula di Orfeo",
+      "tipologia": "voce teatrale da precisare",
+      "cronologia": "Datazione e tipologia da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-8d69d67b6ae6a2": {
+      "titolo": "Il pastor fido",
+      "tipologia": "voce teatrale da precisare",
+      "cronologia": "Datazione e tipologia da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-26a8db183e52ce": {
+      "titolo": "La Calandria",
+      "tipologia": "voce teatrale da precisare",
+      "cronologia": "Datazione e tipologia da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-1f4ddc188f41c7": {
+      "titolo": "I rusteghi",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Carlo Goldoni",
+          "url": "https://www.treccani.it/enciclopedia/carlo-goldoni_%28Dizionario-Biografico%29/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-848651f4b003ee": {
+      "titolo": "Il campiello",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Carlo Goldoni",
+          "url": "https://www.treccani.it/enciclopedia/carlo-goldoni_%28Dizionario-Biografico%29/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-73a442c3a8c874": {
+      "titolo": "Il servitore di due padroni",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Carlo Goldoni",
+          "url": "https://www.treccani.it/enciclopedia/carlo-goldoni_%28Dizionario-Biografico%29/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-de7f521732dd15": {
+      "titolo": "La bottega del caffè",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Carlo Goldoni",
+          "url": "https://www.treccani.it/enciclopedia/carlo-goldoni_%28Dizionario-Biografico%29/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-3de9ead70a6d8e": {
+      "titolo": "La famiglia dell'antiquario",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Carlo Goldoni",
+          "url": "https://www.treccani.it/enciclopedia/carlo-goldoni_%28Dizionario-Biografico%29/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-238791a044e56a": {
+      "titolo": "La locandiera",
+      "tipologia": "commedia",
+      "cronologia": "Rappresentata e stampata nel 1753.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "rappresentazione_e_pubblicazione",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Carlo Goldoni",
+          "url": "https://www.treccani.it/enciclopedia/carlo-goldoni_%28Dizionario-Biografico%29/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        },
+        {
+          "ente": "Treccani — Goldoni, Enciclopedia dell'Italiano",
+          "url": "https://www.treccani.it/enciclopedia/carlo-goldoni_%28Enciclopedia-dell%27Italiano%29/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-bb4a05750d2b65": {
+      "titolo": "La trilogia della villeggiatura",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Carlo Goldoni",
+          "url": "https://www.treccani.it/enciclopedia/carlo-goldoni_%28Dizionario-Biografico%29/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-9d0a123e5056c8": {
+      "titolo": "Le baruffe chiozzotte",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Carlo Goldoni",
+          "url": "https://www.treccani.it/enciclopedia/carlo-goldoni_%28Dizionario-Biografico%29/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-0f234cc72279d4": {
+      "titolo": "Il corvo",
+      "tipologia": "fiaba teatrale",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Carlo Gozzi",
+          "url": "https://www.treccani.it/enciclopedia/carlo-gozzi/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-2964445b69841c": {
+      "titolo": "Il re cervo",
+      "tipologia": "fiaba teatrale",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Carlo Gozzi",
+          "url": "https://www.treccani.it/enciclopedia/carlo-gozzi/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-cfeba6ed5a403e": {
+      "titolo": "L'amore delle tre melarance",
+      "tipologia": "fiaba teatrale",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Carlo Gozzi",
+          "url": "https://www.treccani.it/enciclopedia/carlo-gozzi/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-4a4b03e24c18d3": {
+      "titolo": "L'augellin belverde",
+      "tipologia": "fiaba teatrale",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Carlo Gozzi",
+          "url": "https://www.treccani.it/enciclopedia/carlo-gozzi/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-4b55c442e90be2": {
+      "titolo": "La donna serpente",
+      "tipologia": "fiaba teatrale",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Carlo Gozzi",
+          "url": "https://www.treccani.it/enciclopedia/carlo-gozzi/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-56acc2e5531199": {
+      "titolo": "Turandot",
+      "tipologia": "fiaba teatrale",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Carlo Gozzi",
+          "url": "https://www.treccani.it/enciclopedia/carlo-gozzi/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-d5a755a553021f": {
+      "titolo": "Il teatro delle favole rappresentative (raccolta di canovacci)",
+      "tipologia": "voce teatrale da precisare",
+      "cronologia": "Datazione e tipologia da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-6e54dcfdeec811": {
+      "titolo": "Il Giasone",
+      "tipologia": "voce teatrale da precisare",
+      "cronologia": "Datazione e tipologia da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-fae2d17128a1d6": {
+      "titolo": "Orbecche",
+      "tipologia": "voce teatrale da precisare",
+      "cronologia": "Datazione e tipologia da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-57fba699447fc1": {
+      "titolo": "Sofonisba",
+      "tipologia": "voce teatrale da precisare",
+      "cronologia": "Datazione e tipologia da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-f7e4c96f500f95": {
+      "titolo": "Il Candelaio",
+      "tipologia": "voce teatrale da precisare",
+      "cronologia": "Datazione e tipologia da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-9ecb8db6b69f03": {
+      "titolo": "Gli Studenti",
+      "tipologia": "commedia",
+      "cronologia": "Redazione incompiuta, circa 1520–1524; continuazioni successive.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — La commedia in Italia",
+          "url": "https://www.treccani.it/enciclopedia/la-commedia-in-italia_%28Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco%29/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-5bb1110b8a6998": {
+      "titolo": "I Suppositi",
+      "tipologia": "commedia",
+      "cronologia": "1509, rappresentazione della versione in prosa a Ferrara; successiva redazione in versi.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "rappresentazione",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — La commedia in Italia",
+          "url": "https://www.treccani.it/enciclopedia/la-commedia-in-italia_%28Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco%29/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-117a660ab80040": {
+      "titolo": "Il Negromante",
+      "tipologia": "commedia",
+      "cronologia": "Prima redazione 1509–1520, poi rielaborata.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "redazione",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — La commedia in Italia",
+          "url": "https://www.treccani.it/enciclopedia/la-commedia-in-italia_%28Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco%29/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-92ef492ced138b": {
+      "titolo": "La Cassaria",
+      "tipologia": "commedia",
+      "cronologia": "1508, rappresentazione della versione in prosa a Ferrara; successiva redazione in versi.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "rappresentazione",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — La commedia in Italia",
+          "url": "https://www.treccani.it/enciclopedia/la-commedia-in-italia_%28Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco%29/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-a68d5ce21d6891": {
+      "titolo": "La Lena",
+      "tipologia": "commedia",
+      "cronologia": "1528.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — La commedia in Italia",
+          "url": "https://www.treccani.it/enciclopedia/la-commedia-in-italia_%28Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco%29/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-91fc8d34c21b48": {
+      "titolo": "Clizia",
+      "tipologia": "commedia",
+      "cronologia": "Rappresentazione a Firenze nel gennaio 1525.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "rappresentazione",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Vita e opere, Enciclopedia machiavelliana",
+          "url": "https://www.treccani.it/enciclopedia/vita-e-opere_%28Enciclopedia-machiavelliana%29/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-5466fb0e814c29": {
+      "titolo": "Mandragola",
+      "tipologia": "commedia",
+      "cronologia": "Rappresentazione documentata nel 1524; non necessariamente prima rappresentazione.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "rappresentazione",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Vita e opere, Enciclopedia machiavelliana",
+          "url": "https://www.treccani.it/enciclopedia/vita-e-opere_%28Enciclopedia-machiavelliana%29/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-4ff13e3f1c4207": {
+      "titolo": "Il Filosofo",
+      "tipologia": "commedia",
+      "cronologia": "1546.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Pietro Aretino",
+          "url": "https://www.treccani.it/magazine/strumenti/una_poesia_al_giorno/01_23_Aretino_Pietro.html",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-9f4e72bfb27879": {
+      "titolo": "Il Marescalco",
+      "tipologia": "commedia",
+      "cronologia": "1527–1530.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Pietro Aretino",
+          "url": "https://www.treccani.it/magazine/strumenti/una_poesia_al_giorno/01_23_Aretino_Pietro.html",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-d7d713e0f11896": {
+      "titolo": "L'Ipocrito",
+      "tipologia": "commedia",
+      "cronologia": "1542.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Pietro Aretino",
+          "url": "https://www.treccani.it/magazine/strumenti/una_poesia_al_giorno/01_23_Aretino_Pietro.html",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-594f557a31bc10": {
+      "titolo": "La Cortigiana",
+      "tipologia": "commedia",
+      "cronologia": "Redazioni 1525 e 1534.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "redazione",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Pietro Aretino",
+          "url": "https://www.treccani.it/magazine/strumenti/una_poesia_al_giorno/01_23_Aretino_Pietro.html",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-85fb4c4fee4de6": {
+      "titolo": "La Talanta",
+      "tipologia": "commedia",
+      "cronologia": "1542.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Pietro Aretino",
+          "url": "https://www.treccani.it/magazine/strumenti/una_poesia_al_giorno/01_23_Aretino_Pietro.html",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-8156505294d7a9": {
+      "titolo": "Orazia",
+      "tipologia": "tragedia",
+      "cronologia": "1546.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Pietro Aretino",
+          "url": "https://www.treccani.it/magazine/strumenti/una_poesia_al_giorno/01_23_Aretino_Pietro.html",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-c56bcec251a37a": {
+      "titolo": "Adriano in Siria",
+      "tipologia": "dramma per musica",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Pietro Metastasio",
+          "url": "https://www.treccani.it/enciclopedia/pietro-metastasio/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-66d1e3b37b86f0": {
+      "titolo": "Alessandro nell'Indie",
+      "tipologia": "dramma per musica",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Pietro Metastasio",
+          "url": "https://www.treccani.it/enciclopedia/pietro-metastasio/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-b95b6c5a3b6ea6": {
+      "titolo": "Artaserse",
+      "tipologia": "dramma per musica",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Pietro Metastasio",
+          "url": "https://www.treccani.it/enciclopedia/pietro-metastasio/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-c1285ec499fa74": {
+      "titolo": "Attilio Regolo",
+      "tipologia": "dramma per musica",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Pietro Metastasio",
+          "url": "https://www.treccani.it/enciclopedia/pietro-metastasio/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-58caaf8f8f3716": {
+      "titolo": "Catone in Utica",
+      "tipologia": "dramma per musica",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Pietro Metastasio",
+          "url": "https://www.treccani.it/enciclopedia/pietro-metastasio/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-964a3533e8c81f": {
+      "titolo": "Demofoonte",
+      "tipologia": "dramma per musica",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Pietro Metastasio",
+          "url": "https://www.treccani.it/enciclopedia/pietro-metastasio/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-6990141c517dc2": {
+      "titolo": "Didone abbandonata",
+      "tipologia": "dramma per musica",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Pietro Metastasio",
+          "url": "https://www.treccani.it/enciclopedia/pietro-metastasio/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-84e1cfdafdce61": {
+      "titolo": "Olimpiade",
+      "tipologia": "dramma per musica",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Pietro Metastasio",
+          "url": "https://www.treccani.it/enciclopedia/pietro-metastasio/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-dc25a38c5f91c6": {
+      "titolo": "Anconitana",
+      "tipologia": "commedia o dialogo teatrale",
+      "cronologia": "1522 oppure 1529–1530.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Ruzzante",
+          "url": "https://www.treccani.it/enciclopedia/angelo-beolco-detto-ruzzante/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-209fcff200ebd1": {
+      "titolo": "Bilora",
+      "tipologia": "commedia o dialogo teatrale",
+      "cronologia": "1527, proposta cronologica.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Ruzzante",
+          "url": "https://www.treccani.it/enciclopedia/angelo-beolco-detto-ruzzante/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-e1c09fcf92d902": {
+      "titolo": "Moschetta",
+      "tipologia": "commedia o dialogo teatrale",
+      "cronologia": "1528, proposta cronologica.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Ruzzante",
+          "url": "https://www.treccani.it/enciclopedia/angelo-beolco-detto-ruzzante/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-9ddbf172f087f0": {
+      "titolo": "Parlamento",
+      "tipologia": "commedia o dialogo teatrale",
+      "cronologia": "1527, proposta cronologica.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Ruzzante",
+          "url": "https://www.treccani.it/enciclopedia/angelo-beolco-detto-ruzzante/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-a6762832c92da3": {
+      "titolo": "Piovana",
+      "tipologia": "commedia o dialogo teatrale",
+      "cronologia": "1532–1533, proposta cronologica.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Ruzzante",
+          "url": "https://www.treccani.it/enciclopedia/angelo-beolco-detto-ruzzante/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-742a1ab7644495": {
+      "titolo": "Vaccaria",
+      "tipologia": "commedia o dialogo teatrale",
+      "cronologia": "1533, proposta cronologica.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Ruzzante",
+          "url": "https://www.treccani.it/enciclopedia/angelo-beolco-detto-ruzzante/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-fc7a7db458412f": {
+      "titolo": "Aminta",
+      "tipologia": "voce teatrale da precisare",
+      "cronologia": "Datazione e tipologia da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-08df3d541e8513": {
+      "titolo": "Re Torrismondo",
+      "tipologia": "voce teatrale da precisare",
+      "cronologia": "Datazione e tipologia da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-b5d30511915612": {
+      "titolo": "Agamennone",
+      "tipologia": "tragedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Fondazione Centro di studi Alfieriani — Le tragedie",
+          "url": "https://www.fondazionealfieri.it/le-tragedie/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-24ef8ea3aae91d": {
+      "titolo": "Antigone",
+      "tipologia": "tragedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Fondazione Centro di studi Alfieriani — Le tragedie",
+          "url": "https://www.fondazionealfieri.it/le-tragedie/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-f4e8113bb2e6e0": {
+      "titolo": "Bruto primo",
+      "tipologia": "tragedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Fondazione Centro di studi Alfieriani — Le tragedie",
+          "url": "https://www.fondazionealfieri.it/le-tragedie/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-edc370f9412c47": {
+      "titolo": "Bruto secondo",
+      "tipologia": "tragedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Fondazione Centro di studi Alfieriani — Le tragedie",
+          "url": "https://www.fondazionealfieri.it/le-tragedie/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-966269403f21cf": {
+      "titolo": "Filippo",
+      "tipologia": "tragedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Fondazione Centro di studi Alfieriani — Le tragedie",
+          "url": "https://www.fondazionealfieri.it/le-tragedie/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-e624ed09f219d6": {
+      "titolo": "Merope",
+      "tipologia": "tragedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Fondazione Centro di studi Alfieriani — Le tragedie",
+          "url": "https://www.fondazionealfieri.it/le-tragedie/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-7baa1feae8b43f": {
+      "titolo": "Mirra",
+      "tipologia": "tragedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Fondazione Centro di studi Alfieriani — Le tragedie",
+          "url": "https://www.fondazionealfieri.it/le-tragedie/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-718c0d65fed569": {
+      "titolo": "Oreste",
+      "tipologia": "tragedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Fondazione Centro di studi Alfieriani — Le tragedie",
+          "url": "https://www.fondazionealfieri.it/le-tragedie/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-22bde2c14775ad": {
+      "titolo": "Ottavia",
+      "tipologia": "tragedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Fondazione Centro di studi Alfieriani — Le tragedie",
+          "url": "https://www.fondazionealfieri.it/le-tragedie/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-c5dae84e6a1f1d": {
+      "titolo": "Polinice",
+      "tipologia": "tragedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Fondazione Centro di studi Alfieriani — Le tragedie",
+          "url": "https://www.fondazionealfieri.it/le-tragedie/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-e8bb37fcaf95c6": {
+      "titolo": "Saul",
+      "tipologia": "tragedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Fondazione Centro di studi Alfieriani — Le tragedie",
+          "url": "https://www.fondazionealfieri.it/le-tragedie/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-568478f1019338": {
+      "titolo": "Timoleone",
+      "tipologia": "tragedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Fondazione Centro di studi Alfieriani — Le tragedie",
+          "url": "https://www.fondazionealfieri.it/le-tragedie/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-35b871d2f05cf2": {
+      "titolo": "Virginia",
+      "tipologia": "tragedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Fondazione Centro di studi Alfieriani — Le tragedie",
+          "url": "https://www.fondazionealfieri.it/le-tragedie/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
         }
       ]
     }
