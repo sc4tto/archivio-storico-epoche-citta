@@ -1037,11 +1037,19 @@
     "LET-dbcb90ae5b045e": {
       "titolo": "Shanhaijing",
       "tipologia": "voce da precisare",
-      "cronologia": "Corpus geografico e mitologico cinese; datazioni delle sezioni e delle redazioni da verificare.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "fonti": [],
-      "stato": "ricerca_da_completare"
+      "cronologia": "Cosmografia antica cinese; la fonte conferma l’identificazione del Classico delle montagne e dei mari. La datazione precisa del testo stratificato resta da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "tradizione_testuale",
+      "fonti": [
+        {
+          "ente": "Metropolitan Museum of Art — Classic of Mountains and Seas",
+          "url": "https://www.metmuseum.org/art/collection/search/78470",
+          "data_consultazione": "2026-12-10"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
     },
     "LET-1f02bae7ee8ed1": {
       "titolo": "Viaggio in Occidente",
@@ -1501,11 +1509,19 @@
     "LET-455fc76e29d22f": {
       "titolo": "Gli amanti suicidi di Amijima",
       "tipologia": "voce da precisare",
-      "cronologia": "Dramma giapponese; data e attribuzione specifiche da verificare.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "fonti": [],
-      "stato": "ricerca_da_completare"
+      "cronologia": "Titolo attestato nel repertorio bunraku; l’epoca proposta riguarda la tradizione drammaturgica del periodo Edo, mentre la datazione puntuale richiede un’edizione specifica.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "tradizione_testuale",
+      "fonti": [
+        {
+          "ente": "Columbia University Libraries — Bunraku performance database",
+          "url": "https://cul.github.io/ldpd-bunraku/performances/",
+          "data_consultazione": "2026-12-10"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
     },
     "LET-fccc1a4b691479": {
       "titolo": "Gli amanti suicidi di Sonezaki",
@@ -1713,11 +1729,19 @@
     "LET-fc3a0aa58d755c": {
       "titolo": "La festa estiva di Osaka",
       "tipologia": "voce da precisare",
-      "cronologia": "Dramma giapponese; identificazione del titolo originale da verificare.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "fonti": [],
-      "stato": "ricerca_da_completare"
+      "cronologia": "Titolo attestato nel repertorio bunraku; l’epoca proposta riguarda la tradizione drammaturgica del periodo Edo, mentre la datazione puntuale richiede un’edizione specifica.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "tradizione_testuale",
+      "fonti": [
+        {
+          "ente": "Columbia University Libraries — Bunraku performance database",
+          "url": "https://cul.github.io/ldpd-bunraku/performances/",
+          "data_consultazione": "2026-12-10"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
     },
     "LET-1ffcb93ed5409a": {
       "titolo": "Le battaglie di Coxinga",
@@ -2153,11 +2177,19 @@
     "LET-cb0227f776dbab": {
       "titolo": "Nangsa Öbum",
       "tipologia": "voce da precisare",
-      "cronologia": "Titolo del repertorio tibetano; identificazione e datazione specifiche da verificare.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "fonti": [],
-      "stato": "ricerca_da_completare"
+      "cronologia": "La fonte distingue l’agiografia di Nangsa dalla sua elaborazione come opera tibetana; P5 si riferisce alla tradizione biografica dell’XI secolo, non a una data unica della forma scenica.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "tradizione_testuale",
+      "fonti": [
+        {
+          "ente": "Tibetan Institute of Performing Arts — Nangsa Woebum",
+          "url": "https://tipa.asia/nangsa-woebum",
+          "data_consultazione": "2026-12-10"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
     },
     "LET-48c224662290c8": {
       "titolo": "Ciclo di Panji (tradizione narrativa)",
