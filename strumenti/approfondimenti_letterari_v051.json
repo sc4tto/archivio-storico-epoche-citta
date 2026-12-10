@@ -1,5 +1,5 @@
 {
-  "versione": "0.5.9",
+  "versione": "0.5.10",
   "nota": "Dati bibliografici preliminari: le epoche si riferiscono al tipo di evidenza indicato, non necessariamente alla composizione; nessun luogo di composizione attribuito.",
   "opere": {
     "LET-1eb4ea36c69e1f": {
@@ -6783,6 +6783,180 @@
           "url": "https://www.gutenberg.org/cache/epub/5749/pg5749.html",
           "data_consultazione": "2026-12-10",
           "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-0d2257b38f90ad": {
+      "titolo": "Alarinjo (tradizione teatrale Yoruba)",
+      "tipologia": "tradizione teatrale",
+      "cronologia": "Fioritura nel XVIII secolo presso le corti e nei festival egungun, secondo lo studio di Adedeji; origine esatta non stabilita.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "sviluppo_performativo",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "University of Ibadan — The Alarinjo Theatre",
+          "url": "https://repository.ui.edu.ng/items/8aa0ffd0-e14a-48e7-98bb-6ed21e512230",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-8625b1ad07a4fe": {
+      "titolo": "Egungun (tradizione Yoruba)",
+      "tipologia": "tradizione rituale",
+      "cronologia": "Tradizione di mascheramento e culto degli antenati; rapporto con Alarinjo documentato nello studio storico, non datazione delle origini.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "contesto_rituale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "University of Ibadan — The Alarinjo Theatre",
+          "url": "https://repository.ui.edu.ng/items/8aa0ffd0-e14a-48e7-98bb-6ed21e512230",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-188f7febe9319e": {
+      "titolo": "Epopea di Sundiata (tradizione mandinga)",
+      "tipologia": "epica orale",
+      "cronologia": "Narrazione relativa al fondatore dell'impero del Mali nel XIII secolo; data degli eventi narrati, non data di composizione. Le trascrizioni conosciute sono successive.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "contesto_narrativo",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "UC Berkeley — Sundiata",
+          "url": "https://orias.berkeley.edu/resources-teachers/monomyth-heros-journey-project/sundiata",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "British Academy — Corpus of Early Accounts of the Sunjata Epic, 1889–1959",
+          "url": "https://academic.oup.com/british-academy-scholarship-online/book/55807",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-4d83d1d6ad11eb": {
+      "titolo": "Ollantay (andina, datazione discussa)",
+      "tipologia": "dramma quechua",
+      "cronologia": "Dramma coloniale associato al XVIII secolo; origine e stratificazione discusse.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Universidad Nacional Mayor de San Marcos — El Ollantay",
+          "url": "https://revistaletras.unmsm.edu.pe/index.php/le/en/article/view/1474",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "University of Tennessee — Reading Ollantay",
+          "url": "https://trace.tennessee.edu/entities/publication/d65d61cb-908c-4e5e-ad71-6efbbfd9b2da",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-17305d189d66d2": {
+      "titolo": "Popol Vuh (maya, fonte mitologica)",
+      "tipologia": "corpus narrativo maya k'iche'",
+      "cronologia": "Probabile redazione alfabetica del XVI secolo secondo alcuni studiosi; copia di Ximénez successiva. Non data delle tradizioni orali originarie.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "redazione_probabile",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Newberry Library — Popol Vuh",
+          "url": "https://www.newberry.org/collection/research-guide/popol-vuh",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-45801455aeda55": {
+      "titolo": "Rabinal Achí (maya)",
+      "tipologia": "dramma danzato",
+      "cronologia": "Sviluppo nel XV secolo secondo UNESCO; distinzione fra tradizione performativa e trascrizioni successive.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "sviluppo_performativo",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "UNESCO — Rabinal Achí dance drama tradition",
+          "url": "https://ich.unesco.org/en/RL/rabinal-ach-dance-drama-tradition-00144",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-bd9dc6425b17f3": {
+      "titolo": "Rappresentazioni missionarie e drammi rituali nahua",
+      "tipologia": "aggregato performativo",
+      "cronologia": "Teatro missionario francescano in lingua nahuatl nel XVI secolo; rapporti con tradizioni performative indigene anteriori.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_repertorio",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Harvard — Franciscan Missionary Theater in Sixteenth-Century New Spain",
+          "url": "https://atlantic.fas.harvard.edu/Fleming-wp98012",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        },
+        {
+          "ente": "Università di Bologna — La tradizione drammatico-performativa della cultura náhuatl",
+          "url": "https://confluenze.unibo.it/article/view/6650",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-8246b31de75bf0": {
+      "titolo": "Cicli di Māui",
+      "tipologia": "ciclo mitologico",
+      "cronologia": "Tradizioni mitologiche polinesiane; riferimento specifico a una variante māori, non datazione dell'intero ciclo.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "tradizione_orale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Te Ara — Māui and his grandfather",
+          "url": "https://teara.govt.nz/en/artwork/11480/maui-and-his-grandfather",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-ca913e62d36494": {
+      "titolo": "Genealogie e narrazioni rituali",
+      "tipologia": "aggregato di tradizioni orali",
+      "cronologia": "Whakapapa māori come esempio di tradizioni genealogiche del Pacifico; nessuna cronologia unitaria o generalizzazione a tutte le culture oceaniche.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "contesto_tradizione",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Te Ara — Whakapapa, genealogy",
+          "url": "https://teara.govt.nz/en/whakapapa-genealogy",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_bibliografico"
         }
       ]
     }
