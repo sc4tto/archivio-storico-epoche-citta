@@ -2572,20 +2572,34 @@
     "LET-72fdc9a4be048d": {
       "titolo": "Christus patiens (attribuzione e datazione discusse)",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Il testo è tramandato sotto il nome di Gregorio di Nazianzo, ma attribuzione e datazione restano discusse; una ricostruzione di riferimento lo considera un centone bizantino anonimo dell’XI–XII secolo.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "cronologia_discussa",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Oxford Reference",
+          "url": "https://academic.oup.com/edited-volume/61673/chapter-abstract/548732512",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-98d4269d77cde7": {
       "titolo": "Tradizioni agiografiche e liturgiche",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
+      "cronologia": "Voce di corpus: agiografia e testi liturgici comprendono tradizioni plurali, dal cristianesimo antico all’età contemporanea; non è quindi assegnabile una singola cronologia dell’opera.",
       "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "tipo_evidenza": "corpus_non_unitario",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani",
+          "url": "https://www.treccani.it/enciclopedia/agiografia/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-13da20eb1e929a": {
       "titolo": "Abraham",
@@ -2608,11 +2622,19 @@
     "LET-9c8cfaaedb6f37": {
       "titolo": "Auto de los Reyes Magos",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "L’Auto è ritenuto il più antico testo drammatico castigliano conservato; la tradizione lo colloca nella seconda metà del XII secolo, mentre il testimone BNE VITR/5/9 è del XIII secolo.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "attestazione_manuscritta",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Biblioteca electrónica del Instituto Cervantes",
+          "url": "https://libroselectronicos.cervantes.es/resources/603937da295d590001da0d43?l=es",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-b7fab06adc97ea": {
       "titolo": "Ciclo di Chester",
@@ -2717,11 +2739,19 @@
     "LET-d9c225dbc16095": {
       "titolo": "Dramma della Passione di Francoforte",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "La Dirigierrolle del Passionsspiel di Francoforte è un manoscritto pergamenaceo datato intorno al 1350; conserva istruzioni sceniche e incipit per il dramma della Passione.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "attestazione_manuscritta",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Stadtbibliothek Frankfurt am Main",
+          "url": "https://sammlungen.ub.uni-frankfurt.de/download/pdf/3927151.pdf",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-dfede39a14c3cd": {
       "titolo": "Dulcitius",
@@ -2866,20 +2896,37 @@
     "LET-83bbe5b80b3aa7": {
       "titolo": "La rappresentazione di Abramo e Isacco",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "La Rappresentazione di Abram e Isac di Feo Belcari è attestata come rappresentata per la prima volta a Firenze nel 1449–1450.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "rappresentazione",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Università degli Studi di Firenze — FLORE",
+          "url": "https://flore.unifi.it/handle/2158/1401381",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-02a65828bc19d5": {
       "titolo": "La rappresentazione di San Giovanni e Paolo",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "La Rappresentazione dei santi Giovanni e Paolo è attribuita a Lorenzo de’ Medici; la data precisa della composizione non è qui stabilita, mentre l’edizione antica è collocata nei primi decenni del Cinquecento.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "attribuzione_bibliografica",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Folger Shakespeare Library",
+          "url": "https://catalog.folger.edu/record/65070",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-e4ae4b6c4efd4f": {
       "titolo": "Lanseloet van Denemerken",
@@ -2901,11 +2948,19 @@
     "LET-520ced6cd78828": {
       "titolo": "Laude drammatiche di Jacopone da Todi",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "La voce riguarda il corpus delle laude di Iacopone da Todi: la tradizione gli attribuisce circa 90 testi, con attribuzioni in parte controverse; Donna de Paradiso è indicata come il più antico esempio di lauda drammatica.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "corpus_non_unitario",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani",
+          "url": "https://www.treccani.it/enciclopedia/iacopone-da-todi-e-la-poesia-religiosa_%28Storia-della-civilta-europea-a-cura-di-Umberto-Eco%29/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-2d1db4df6579af": {
       "titolo": "Le Jeu de la feuillée",
@@ -2997,29 +3052,54 @@
     "LET-0a01f451510e23": {
       "titolo": "Mariken van Nieumeghen",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "La forma nederlandese nota è documentata da un’edizione di Anversa circa 1515 e da un’edizione inglese circa 1518; la composizione del racconto è discussa e probabilmente collocabile tra la fine del Quattrocento e l’inizio del Cinquecento.",
+      "epoche_documentate_o_proposte": [
+        "P5",
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_editoriale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "DBNL — Digitale Bibliotheek voor de Nederlandse Letteren",
+          "url": "https://www.dbnl.org/tekst/coig002mari01_01/coig002mari01_01.pdf",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-6c967c08d5d041": {
       "titolo": "Miracle de Théophile",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Il Miracle de Théophile è attribuito a Rutebeuf, autore del XIII secolo; la tradizione bibliografica della BnF lo identifica come miracolo del XIII secolo.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "cronologia_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Bibliothèque nationale de France",
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb32594329w",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-4d443a8bf720d4": {
       "titolo": "Mystère de la Passion",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Il Mystère de la Passion di Arnoul Gréban è documentato prima del 1452: una fonte del 1452 registra un pagamento all’autore per il jeu de la Passion; il testo viene ulteriormente attestato nel 1456.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "composizione_probabile",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Académie royale de Belgique",
+          "url": "https://www.academieroyale.be/Academie/documents/XIII2_Jodogne_LeMysteredelaPassion_198319736.pdf",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-918e2ed8b4b03b": {
       "titolo": "Ordo Virtutum",
@@ -3148,11 +3228,19 @@
     "LET-7715c1924aa928": {
       "titolo": "Odino, Thor, Loki, Ragnarök",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Voce di tradizione mitologica nordica: le figure e gli episodi sono attestati in più testi; il Codex Regius della Edda poetica, principale manoscritto di riferimento, fu scritto intorno al 1270.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "tradizione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Bibliothèque nationale de France",
+          "url": "https://fantasy.bnf.fr/en/grand/fan_061.php",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-daaa291766876a": {
       "titolo": "Sigfrido, Brunilde, Nibelunghi",
@@ -5307,11 +5395,19 @@
     "LET-d25586622b0862": {
       "titolo": "Bradamante",
       "tipologia": "voce teatrale da precisare",
-      "cronologia": "Cronologia della singola opera da verificare mediante fonte specifica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Bradamante di Robert Garnier è una tragicommedia francese derivata dagli ultimi canti dell’Orlando furioso; la fonte digitale ne registra la creazione/pubblicazione nel 1585.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "composizione_e_pubblicazione",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "CNRS — Cenhtor / Melponum",
+          "url": "https://cenhtor-msh-lorraine.cnrs.fr/s/melponum/item/18323",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-edcc4b3dab7d09": {
       "titolo": "Les Juives",
