@@ -1,5 +1,5 @@
 {
-  "versione": "0.5.8",
+  "versione": "0.5.9",
   "nota": "Dati bibliografici preliminari: le epoche si riferiscono al tipo di evidenza indicato, non necessariamente alla composizione; nessun luogo di composizione attribuito.",
   "opere": {
     "LET-1eb4ea36c69e1f": {
@@ -6135,6 +6135,654 @@
           "url": "https://www.bloomsburyonlineresources.com/rsc-shakespeare/chronology",
           "data_consultazione": "2026-12-10",
           "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-2306bb81b6341c": {
+      "titolo": "Il disdegno con il disdegno",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-718da6649015bf": {
+      "titolo": "La Celestina (commedia umanistica)",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-cc46c72d4a2717": {
+      "titolo": "Egloghe drammatiche",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-cba4bccd7d968c": {
+      "titolo": "La verità sospetta",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-c792fe38eb52b6": {
+      "titolo": "El viejo y la niña",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-9f01390475fb5c": {
+      "titolo": "La comedia nueva",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-d629d7384fb867": {
+      "titolo": "Eufemia",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-81449f220198b1": {
+      "titolo": "Los engañados",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-cb8bf98d2bd7e3": {
+      "titolo": "Fuenteovejuna",
+      "tipologia": "voce teatrale",
+      "cronologia": "Titolo presente nel portale dedicato all'autore; cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "identificazione_repertorio",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Biblioteca Virtual Miguel de Cervantes — Lope de Vega, obra",
+          "url": "https://www.cervantesvirtual.com/portales/lope_de_vega/videoteca_obra/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-000b65abd72e9b": {
+      "titolo": "Il cane dell'ortolano",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-89a56d7265a3a6": {
+      "titolo": "Il castigo senza vendetta",
+      "tipologia": "voce teatrale",
+      "cronologia": "Titolo presente nel portale dedicato all'autore; cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "identificazione_repertorio",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Biblioteca Virtual Miguel de Cervantes — Lope de Vega, obra",
+          "url": "https://www.cervantesvirtual.com/portales/lope_de_vega/videoteca_obra/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-509ca82a181d57": {
+      "titolo": "Il cavaliere di Olmedo",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-43e200ce54b993": {
+      "titolo": "La dama boba",
+      "tipologia": "voce teatrale",
+      "cronologia": "Titolo presente nel portale dedicato all'autore; cronologia individuale da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "identificazione_repertorio",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Biblioteca Virtual Miguel de Cervantes — Lope de Vega, obra",
+          "url": "https://www.cervantesvirtual.com/portales/lope_de_vega/videoteca_obra/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-d09d21a0f23e87": {
+      "titolo": "Peribáñez",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-6f29dce3738c0d": {
+      "titolo": "El trato de Argel",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-7a20872a897e1a": {
+      "titolo": "Entremeses",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-e506dd60e1b62c": {
+      "titolo": "Numancia",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-3beea8157987ee": {
+      "titolo": "Eco e Narciso",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-a1a8e51174b6b2": {
+      "titolo": "Il grande teatro del mondo",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-0ba5163dd8b977": {
+      "titolo": "Il principe costante",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-1002d98006b3d0": {
+      "titolo": "Il sindaco di Zalamea",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-a17d68135a47d9": {
+      "titolo": "La dama duende",
+      "tipologia": "voce teatrale",
+      "cronologia": "Edizione attestata nel 1636; data di composizione distinta.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_editoriale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Biblioteca Virtual Miguel de Cervantes — Calderón, obras de 1636",
+          "url": "https://www.cervantesvirtual.com/obras/autor/calderon-de-la-barca-pedro-1600-1681-79/11?ffechaanyopublicacion=1636&ffechasiglopublicacion=17&orden=TITULO",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-67c4cc38a7b1e7": {
+      "titolo": "La vita è sogno",
+      "tipologia": "voce teatrale",
+      "cronologia": "Edizione attestata a Saragozza nel 1636; composizione precedente.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_editoriale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Biblioteca Virtual Miguel de Cervantes — Calderón, edición 1636",
+          "url": "https://www.cervantesvirtual.com/obra/la-vida-es-sueno-2/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-8d0304744d48e0": {
+      "titolo": "Amor es más laberinto",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-9ef521acba702d": {
+      "titolo": "El divino Narciso",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-c577eee10b89c7": {
+      "titolo": "Los empeños de una casa",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-45c1483e9cad3b": {
+      "titolo": "Don Gil dalle calze verdi",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-2c87e9ab37483c": {
+      "titolo": "Il seduttore di Siviglia (attribuzione tradizionale)",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-59bb08b4f0fbbb": {
+      "titolo": "Guerras do Alecrim e Manjerona",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-844efd2f174cda": {
+      "titolo": "Vida do grande D. Quixote de la Mancha",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-0648ebee7941b3": {
+      "titolo": "Auto da Barca da Glória",
+      "tipologia": "voce teatrale",
+      "cronologia": "1519.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Gil Vicente",
+          "url": "https://www.treccani.it/enciclopedia/gil-vicente/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-c2721b8f38026c": {
+      "titolo": "Auto da Barca do Inferno",
+      "tipologia": "voce teatrale",
+      "cronologia": "Prima rappresentazione nel 1517.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "rappresentazione",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "De Gruyter Brill — Gil Vicente: Auto da Barca do Inferno",
+          "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781399546362-011/html",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-964e33aebbdf92": {
+      "titolo": "Auto da Barca do Purgatório",
+      "tipologia": "voce teatrale",
+      "cronologia": "Cronologia indicativa: 1517–1518.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Gil Vicente",
+          "url": "https://www.treccani.it/enciclopedia/gil-vicente/",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-a4b98e8370ac9d": {
+      "titolo": "Farsa de Inês Pereira",
+      "tipologia": "voce teatrale",
+      "cronologia": "Stampa volante datata 1523.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_editoriale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "García Martín e Serra — Da cena à página, Centro de Literatura Portuguesa",
+          "url": "https://www.academia.edu/34145067/_Da_cena_%C3%A0_p%C3%A1gina_in_Gil_Vicente_Autos_%C3%8Dndia_Barca_do_Inferno_In%C3%AAs_Pereira_edi%C3%A7%C3%A3o_de_Ana_Mar%C3%ADa_Garc%C3%ADa_Mart%C3%ADn_e_Pedro_Serra_Coimbra_Angelus_Novus_Centro_de_Literatura_Portuguesa_2015",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-7a677327e47d21": {
+      "titolo": "Cardenio und Celinde",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-0b212b987bd2ae": {
+      "titolo": "Catharina von Georgien",
+      "tipologia": "voce teatrale",
+      "cronologia": "1657, data riportata nell'elenco universitario; tipo di data da precisare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Universität Göttingen — Prosa und Drama, chronologisch",
+          "url": "https://www.uni-goettingen.de/en/prosa%2Bund%2Bdrama%2B-%2Bchonologisch/701313.html",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-4a129ada7d46d2": {
+      "titolo": "Leo Armenius",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-a40356a6796856": {
+      "titolo": "Don Carlos",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-d46bbf554da0c2": {
+      "titolo": "I masnadieri",
+      "tipologia": "voce teatrale",
+      "cronologia": "1782, data riportata nell'elenco universitario; non data unica di composizione.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Universität Göttingen — Prosa und Drama, chronologisch",
+          "url": "https://www.uni-goettingen.de/en/prosa%2Bund%2Bdrama%2B-%2Bchonologisch/701313.html",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-494e256321fa66": {
+      "titolo": "Intrigo e amore",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-52f8e144384793": {
+      "titolo": "La congiura di Fiesco",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-5a7465533e9b14": {
+      "titolo": "Wallenstein",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-5b3efe8de81129": {
+      "titolo": "Emilia Galotti",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-f811b40f6a27d6": {
+      "titolo": "Minna von Barnhelm",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-31f52ea8ad4c21": {
+      "titolo": "Miss Sara Sampson",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-dcb4f723697d93": {
+      "titolo": "Nathan il saggio",
+      "tipologia": "voce teatrale",
+      "cronologia": "1779, data riportata nell'elenco universitario.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Universität Göttingen — Prosa und Drama, chronologisch",
+          "url": "https://www.uni-goettingen.de/en/prosa%2Bund%2Bdrama%2B-%2Bchonologisch/701313.html",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-76a5a15fe722c6": {
+      "titolo": "Farse carnevalesche (repertorio)",
+      "tipologia": "repertorio teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-b3b71dae6c681e": {
+      "titolo": "I soldati",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-e0f54ebb0bf0a9": {
+      "titolo": "Il precettore",
+      "tipologia": "voce teatrale",
+      "cronologia": "1774, data riportata nell'elenco universitario.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Universität Göttingen — Prosa und Drama, chronologisch",
+          "url": "https://www.uni-goettingen.de/en/prosa%2Bund%2Bdrama%2B-%2Bchonologisch/701313.html",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-56ea23637629f9": {
+      "titolo": "Egmont",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-7ec382a8216c96": {
+      "titolo": "Götz von Berlichingen",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-b36b189923cc5c": {
+      "titolo": "Ifigenia in Tauride",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-d8703d8bc3bd13": {
+      "titolo": "Torquato Tasso",
+      "tipologia": "voce teatrale",
+      "cronologia": "Identificazione e cronologia individuale da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-03544502fcae32": {
+      "titolo": "Erasmus Montanus",
+      "tipologia": "voce teatrale",
+      "cronologia": "Composizione circa 1723; prima stampa 1731.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "composizione_e_pubblicazione",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Bokselskap — Erasmus Montanus, edizione Ludvig Holbergs Skrifter",
+          "url": "https://www.bokselskap.no/boker/erasmus/akt1",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-7f573dae2cb3af": {
+      "titolo": "Il lattoniere politico",
+      "tipologia": "voce teatrale",
+      "cronologia": "Testo identificato nell'edizione inglese; cronologia originale da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "identificazione_editoriale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Project Gutenberg — Comedies by Holberg",
+          "url": "https://www.gutenberg.org/cache/epub/5749/pg5749.html",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-400dbfb9ac838d": {
+      "titolo": "Jeppe della montagna",
+      "tipologia": "voce teatrale",
+      "cronologia": "Testo identificato nell'edizione inglese; cronologia originale da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "identificazione_editoriale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Project Gutenberg — Comedies by Holberg",
+          "url": "https://www.gutenberg.org/cache/epub/5749/pg5749.html",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
         }
       ]
     }
