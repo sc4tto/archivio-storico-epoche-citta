@@ -5439,11 +5439,19 @@
     "LET-6a87d5e2c05c1e": {
       "titolo": "L'opera del mendicante",
       "tipologia": "dramma",
-      "cronologia": "Identificazione e cronologia individuale da verificare.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Identificazione e testimonianza bibliografica confermate dal catalogo istituzionale; la datazione individuale richiede una fonte cronologica specifica.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "British Library — catalogo manoscritti, The Beggar’s Opera",
+          "url": "https://searcharchives.bl.uk/catalog/040-001991538",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-3848529992fd25": {
       "titolo": "Il diavolo bianco",
@@ -5484,29 +5492,53 @@
     "LET-5d4a4a14f4f183": {
       "titolo": "She Stoops to Conquer",
       "tipologia": "dramma",
-      "cronologia": "Identificazione e cronologia individuale da verificare.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Identificazione e testimonianza bibliografica confermate dal catalogo istituzionale; la datazione individuale richiede una fonte cronologica specifica.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "British Library — documenti Goldsmith, She Stoops to Conquer",
+          "url": "https://searcharchives.bl.uk/catalog/040-002003091",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-2d0e6743a364d5": {
       "titolo": "I rivali",
       "tipologia": "dramma",
-      "cronologia": "Identificazione e cronologia individuale da verificare.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Identificazione e testimonianza bibliografica confermate dal catalogo istituzionale; la datazione individuale richiede una fonte cronologica specifica.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "British Library — catalogo, The Rivals",
+          "url": "https://searcharchives.bl.uk/catalog/040-003314272",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-ed705a9c5354b6": {
       "titolo": "La scuola della maldicenza",
       "tipologia": "dramma",
-      "cronologia": "Identificazione e cronologia individuale da verificare.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Identificazione e testimonianza bibliografica confermate dal catalogo istituzionale; la datazione individuale richiede una fonte cronologica specifica.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "British Library — catalogo, The School for Scandal",
+          "url": "https://searcharchives.bl.uk/catalog/040-001606001",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-d7d3797b5220d0": {
       "titolo": "La tragedia spagnola",
