@@ -2322,29 +2322,53 @@
     "LET-d7735074b6dd0e": {
       "titolo": "Ciclo epico troiano",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Corpo di poemi di autori diversi relativo alla guerra di Troia; P3 designa la tradizione epica arcaica e non una data unitaria dei singoli poemi.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "tradizione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — The Epic Cycle",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Aviaf2603144.viaf005i.perseus-eng1%3A2/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-cf5b1de53929b5": {
       "titolo": "Ciclo tebano",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Ciclo mitico ed epico composto da testimonianze plurime; P3 è una collocazione di tradizione, non una data unica di composizione.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "tradizione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Cambridge University Press — The Greek Epic Cycle and its Ancient Reception",
+          "url": "https://www.cambridge.org/core/books/greek-epic-cycle-and-its-ancient-reception/21C01778DFE41E056583F8845E3012C9/listing?pageNum=2",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-955f1402ca268c": {
       "titolo": "Inni omerici",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Raccolta di inni attribuiti convenzionalmente a Omero; le singole composizioni differiscono per data e autore. P3 indica il quadro arcaico principale.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "tradizione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Homeric Hymns",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0013/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-3b5fbf44bb4eb4": {
       "titolo": "Le opere e i giorni",
@@ -2435,20 +2459,36 @@
     "LET-42909261aceaaf": {
       "titolo": "Nonno di Panopoli, Dionisiache (tarda antichità)",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Opera attribuita a Nonno di Panopoli; P4 corrisponde alla tarda antichità del V secolo d.C.",
+      "epoche_documentate_o_proposte": [
+        "P4"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Nonnus, Dionysiaca",
+          "url": "https://catalog.perseus.tufts.edu/catalog/urn%3Acts%3AgreekLit%3Atlg2045.tlg001",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-b6737f4abdca9c": {
       "titolo": "Pseudo-Apollodoro, Biblioteca",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "La fonte colloca prudentemente la Bibliotheca fra I e II secolo d.C.; l’attribuzione ad Apollodoro di Atene è esclusa.",
+      "epoche_documentate_o_proposte": [
+        "P4"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "University of Oxford — studio sulla Bibliotheca di Pseudo-Apollodoro",
+          "url": "https://ora.ox.ac.uk/objects/uuid%3A6cf52f47-3611-43a4-a9c1-de2fdee29266/files/dg158bh733",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-ee15b6fa32916f": {
       "titolo": "Le mille e una notte (raccolta narrativa)",
@@ -2664,20 +2704,36 @@
     "LET-8512c7b3679a81": {
       "titolo": "Elckerlijc",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Opera morale nederlandese medievale; P5 indica il contesto tardo-medievale della tradizione, con data puntuale da verificare in un catalogo manoscritto.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "attestazione_manuscritta",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "DBNL — repertorio di letteratura nederlandese medievale",
+          "url": "https://www.dbnl.org/tekst/_lev004195801_01/_lev004195801_01_0031.php",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-9f7e7389a4f5a0": {
       "titolo": "Esmoreit",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Uno degli abele spelen del manoscritto di Hulthem; la fonte lo registra nel corpus, mentre P5 indica il contesto tardo-medievale.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "attestazione_manuscritta",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "DBNL — Esmoreit, Abele spelen",
+          "url": "https://www.dbnl.org/tekst/_esm001esmo01_01/colofon.php",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-69aa64b45d77d1": {
       "titolo": "Everyman",
@@ -2719,11 +2775,19 @@
     "LET-8151e4ec039824": {
       "titolo": "Gloriant",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Abele spel conservato nel manoscritto di Hulthem, collocato dalla fonte alla fine del XIV secolo.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "attestazione_manuscritta",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "DBNL — storia della letteratura nederlandese",
+          "url": "https://www.dbnl.org/tekst/jonc003gesc02_01/jonc003gesc02_01_0024.php",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-b54a6dd5173b22": {
       "titolo": "Jeu d'Adam",
@@ -2764,11 +2828,19 @@
     "LET-e4ae4b6c4efd4f": {
       "titolo": "Lanseloet van Denemerken",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Abele spel del manoscritto di Hulthem; P5 indica il contesto tardo-medievale della testimonianza.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "attestazione_manuscritta",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "DBNL — Lanseloet van Denemerken",
+          "url": "https://www.dbnl.org/tekst/_lan001lans01_01/colofon.php",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-520ced6cd78828": {
       "titolo": "Laude drammatiche di Jacopone da Todi",
@@ -2809,11 +2881,19 @@
     "LET-ddb9cede1c4fe2": {
       "titolo": "Ludus de Antichristo",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Dramma latino attestato nel manoscritto Clm 19411; la fonte ne colloca le origini intorno al 1160.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "attestazione_manuscritta",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Bayerische Staatsbibliothek — Ludus de Antichristo, Clm 19411",
+          "url": "https://www.digitale-sammlungen.de/en/details/bsb00008249",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-b8b2318b47e1ed": {
       "titolo": "Mankind",
