@@ -2792,20 +2792,36 @@
     "LET-b54a6dd5173b22": {
       "titolo": "Jeu d'Adam",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Dramma liturgico medievale articolato nei cicli di Adamo ed Eva, Caino e Abele e dei profeti; P5 è una collocazione di tradizione medievale.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Larousse — Les jeux du Moyen Âge",
+          "url": "https://www.larousse.fr/encyclopedie/divers/les_jeux_du_Moyen_%C3%82ge/187148",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-ea7fce5c456638": {
       "titolo": "La Farce de Maître Pathelin",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "La fonte data la farsa fra 1461 e 1469.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Larousse — La Farce de Maître Pathelin",
+          "url": "https://www.larousse.fr/encyclopedie/oeuvre/la_Farce_de_Ma%C3%AEtre_Pathelin/137236",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-83bbe5b80b3aa7": {
       "titolo": "La rappresentazione di Abramo e Isacco",
@@ -2854,29 +2870,53 @@
     "LET-2d1db4df6579af": {
       "titolo": "Le Jeu de la feuillée",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Opera di Adam de la Halle, troviero del XIII secolo; la datazione tradizionale è 1275–1276.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "BnF — catalogo Le jeu de la Feuillée et Le jeu de Robin et Marion",
+          "url": "https://catalogue.bnf.fr/ark%3A/12148/cb31699713v",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-bedbd17ce546c6": {
       "titolo": "Le Jeu de Robin et Marion",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Opera di Adam de la Halle, troviero del XIII secolo; la fonte ne attesta il corpus e la tradizione editoriale.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "BnF — catalogo Le jeu de la Feuillée et Le jeu de Robin et Marion",
+          "url": "https://catalogue.bnf.fr/ark%3A/12148/cb31699713v",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-a25d1253dfe04d": {
       "titolo": "Ludus Danielis",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Dramma liturgico di Beauvais, attestato in manoscritto del XIII secolo; la composizione è generalmente collocata tra XII e inizio XIII secolo.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "attestazione_manuscritta",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "British Library — Egerton MS 2615, Danielis ludus",
+          "url": "https://searcharchives.bl.uk/catalog/032-001983588",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-ddb9cede1c4fe2": {
       "titolo": "Ludus de Antichristo",
@@ -2980,11 +3020,19 @@
     "LET-e0fc129e894360": {
       "titolo": "Quem quaeritis",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Trope liturgico pasquale attestato intorno al 950; P4 è riferito alla prima attestazione, non a una singola opera autonoma.",
+      "epoche_documentate_o_proposte": [
+        "P4"
+      ],
+      "tipo_evidenza": "attestazione_manuscritta",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "University of Valencia — Timeline of Plays 950–1580",
+          "url": "https://www.uv.es/tronch/stu/med/TimelineOfPlays950-1580.html",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-8d4a23ba6c0fc2": {
       "titolo": "Sapientia",
