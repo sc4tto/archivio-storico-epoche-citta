@@ -21,6 +21,8 @@ jobs:
           python strumenti/test_patrimonio_letterario.py
           python strumenti/test_classificatore_letterario_v050.py
           python strumenti/classificatore_letterario_v050.py
+          python strumenti/test_grafo_letterario_v060.py
+          python strumenti/grafo_letterario_v060.py --export /tmp/grafo_letterario.json
           python - <<'PY'
           import json, re, subprocess, sys
           from pathlib import Path
