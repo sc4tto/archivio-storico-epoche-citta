@@ -2229,38 +2229,70 @@
     "LET-1660fd9cbd4157": {
       "titolo": "Inao",
       "tipologia": "voce da precisare",
-      "cronologia": "Tradizione narrativa thailandese; identificare redazione e cronologia.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "fonti": [],
-      "stato": "ricerca_da_completare"
+      "cronologia": "Versione thailandese della tradizione Panji; la fonte ne documenta l’introduzione in Thailandia intorno al XVIII secolo e la successiva fortuna di corte.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "tradizione_performativa",
+      "fonti": [
+        {
+          "ente": "University of Hamburg — Panji/Inao in Thailand",
+          "url": "https://www.aai.uni-hamburg.de/en/soa/aktuelles/24-04-19-hgt-thaneerat.html",
+          "data_consultazione": "2026-12-10"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
     },
     "LET-e9b89fa807ca7c": {
       "titolo": "Khon (forma teatrale)",
       "tipologia": "voce da precisare",
-      "cronologia": "Forma performativa thailandese; cronologia del repertorio da verificare.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "fonti": [],
-      "stato": "ricerca_da_completare"
+      "cronologia": "Forma performativa che integra danza, musica, letteratura e rituale; P6 indica il quadro storico della trasmissione di corte, non una singola composizione.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "tradizione_performativa",
+      "fonti": [
+        {
+          "ente": "UNESCO — Khon, masked dance drama in Thailand",
+          "url": "https://ich.unesco.org/en/RL/khon-masked-dance-drama-in-thailand-01385",
+          "data_consultazione": "2026-12-10"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
     },
     "LET-85c73ffbc70291": {
       "titolo": "Ramakien",
       "tipologia": "voce da precisare",
-      "cronologia": "Tradizione epica thailandese; distinguere le diverse redazioni.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "fonti": [],
-      "stato": "ricerca_da_completare"
+      "cronologia": "Tradizione narrativa e performativa ramayana nella cultura thailandese; P6 è una collocazione di contesto e non una data unica della tradizione.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "tradizione_performativa",
+      "fonti": [
+        {
+          "ente": "UNESCO — Khon, masked dance drama in Thailand",
+          "url": "https://ich.unesco.org/en/RL/khon-masked-dance-drama-in-thailand-01385",
+          "data_consultazione": "2026-12-10"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
     },
     "LET-8e1deaaebbabde": {
       "titolo": "Reamker",
       "tipologia": "voce da precisare",
-      "cronologia": "Tradizione epica khmer; distinguere le diverse redazioni.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "fonti": [],
-      "stato": "ricerca_da_completare"
+      "cronologia": "Versione khmer del Ramayana, attestata come fonte narrativa delle rappresentazioni Sbek Thom; P6 resta una proposta di contesto da distinguere dalle singole redazioni.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "tradizione_performativa",
+      "fonti": [
+        {
+          "ente": "UNESCO — Sbek Thom, Khmer shadow theatre",
+          "url": "https://ich.unesco.org/en/RL/royal-ballet-of-cambodia-00108",
+          "data_consultazione": "2026-12-10"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
     },
     "LET-bd60755ef080ca": {
       "titolo": "Sbek Thom (teatro delle ombre)",
