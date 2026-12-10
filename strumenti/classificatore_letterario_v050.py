@@ -62,7 +62,7 @@ def build(root):
             if record["titolo"] != row["titolo"]:
                 raise ValueError("Titolo non coincidente: "+row["id"])
             row["approfondimento_storico"]=record
-    return {"versione":"0.5.6","nota":"Proposte di ricerca, non classificazioni storiche validate.","conteggi":dict(Counter(r["stato"] for r in rows)),"approfondimenti":len(research),"opere":rows}
+    return {"versione":"0.5.7","nota":"Proposte di ricerca, non classificazioni storiche validate.","conteggi":dict(Counter(r["stato"] for r in rows)),"approfondimenti":len(research),"opere":rows}
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--root",type=Path,default=ROOT)

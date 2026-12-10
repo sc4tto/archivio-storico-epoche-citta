@@ -1,5 +1,5 @@
 {
-  "versione": "0.5.6",
+  "versione": "0.5.7",
   "nota": "Dati bibliografici preliminari: le epoche si riferiscono al tipo di evidenza indicato, non necessariamente alla composizione; nessun luogo di composizione attribuito.",
   "opere": {
     "LET-1eb4ea36c69e1f": {
@@ -4094,6 +4094,951 @@
           "livello": "riferimento_contesto"
         }
       ]
+    },
+    "LET-b99830fd66418b": {
+      "titolo": "Il barbiere di Siviglia",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-9f932851958681": {
+      "titolo": "La madre colpevole",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-612e7f8d3c4169": {
+      "titolo": "Le nozze di Figaro",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-8602441c5f36c8": {
+      "titolo": "Il figlio naturale",
+      "tipologia": "voce teatrale da precisare",
+      "cronologia": "Cronologia della singola opera da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-a9036259c08c85": {
+      "titolo": "Il padre di famiglia",
+      "tipologia": "voce teatrale da precisare",
+      "cronologia": "Cronologia della singola opera da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-12a2d0f5e817ed": {
+      "titolo": "Alessandro Magno",
+      "tipologia": "dramma classico",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-06894db021c326": {
+      "titolo": "Andromaca",
+      "tipologia": "dramma classico",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-00cb659ad959b0": {
+      "titolo": "Atalia",
+      "tipologia": "dramma classico",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-7d4e89126e501a": {
+      "titolo": "Bajazet",
+      "tipologia": "dramma classico",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-8de1483765cab2": {
+      "titolo": "Berenice",
+      "tipologia": "dramma classico",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-0dd957372377c5": {
+      "titolo": "Britannico",
+      "tipologia": "dramma classico",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-66805b8b9eeb79": {
+      "titolo": "Ester",
+      "tipologia": "dramma classico",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-a74bdf69ff666e": {
+      "titolo": "Fedra",
+      "tipologia": "dramma classico",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-74e4b8ba3c9806": {
+      "titolo": "I litiganti",
+      "tipologia": "dramma classico",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-83aca23e293d0a": {
+      "titolo": "Ifigenia",
+      "tipologia": "dramma classico",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-985349fafc1763": {
+      "titolo": "La Tebaide",
+      "tipologia": "dramma classico",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-a172f8d490a2d7": {
+      "titolo": "Mitridate",
+      "tipologia": "dramma classico",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-a7c4e970d69014": {
+      "titolo": "Il gioco dell'amore e del caso",
+      "tipologia": "commedia",
+      "cronologia": "1730, cronologia dell'opera.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-43ceef412faec6": {
+      "titolo": "L'isola degli schiavi",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-b84fff1eb3d0ff": {
+      "titolo": "La disputa",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-34295e3ecef645": {
+      "titolo": "Le false confidenze",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-0e99fce273b73e": {
+      "titolo": "Anfitrione",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        },
+        {
+          "ente": "Comédie-Française — Chronologie",
+          "url": "https://www.comedie-francaise.fr/chronologie",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-ba63d5fe477973": {
+      "titolo": "Don Giovanni",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        },
+        {
+          "ente": "Comédie-Française — Chronologie",
+          "url": "https://www.comedie-francaise.fr/chronologie",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-84002c468f5bac": {
+      "titolo": "Il borghese gentiluomo",
+      "tipologia": "commedia",
+      "cronologia": "1670, creazione a Chambord.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Comédie-Française — Chronologie",
+          "url": "https://www.comedie-francaise.fr/chronologie",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-a5acfe996c4954": {
+      "titolo": "Il malato immaginario",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        },
+        {
+          "ente": "Comédie-Française — Chronologie",
+          "url": "https://www.comedie-francaise.fr/chronologie",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-c67c96d899ed5b": {
+      "titolo": "Il medico per forza",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        },
+        {
+          "ente": "Comédie-Française — Chronologie",
+          "url": "https://www.comedie-francaise.fr/chronologie",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-c0bc3ee8964124": {
+      "titolo": "Il misantropo",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        },
+        {
+          "ente": "Comédie-Française — Chronologie",
+          "url": "https://www.comedie-francaise.fr/chronologie",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-f462cc27a1fe4d": {
+      "titolo": "L'avaro",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        },
+        {
+          "ente": "Comédie-Française — Chronologie",
+          "url": "https://www.comedie-francaise.fr/chronologie",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-7f0bbfc2ad39f2": {
+      "titolo": "La scuola dei mariti",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        },
+        {
+          "ente": "Comédie-Française — Chronologie",
+          "url": "https://www.comedie-francaise.fr/chronologie",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-0df3a23df586c8": {
+      "titolo": "La scuola delle mogli",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        },
+        {
+          "ente": "Comédie-Française — Chronologie",
+          "url": "https://www.comedie-francaise.fr/chronologie",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-66003d8cb32b19": {
+      "titolo": "Le intellettuali",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        },
+        {
+          "ente": "Comédie-Française — Chronologie",
+          "url": "https://www.comedie-francaise.fr/chronologie",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-d1a5fa1e791d87": {
+      "titolo": "Le preziose ridicole",
+      "tipologia": "commedia",
+      "cronologia": "18 novembre 1659, rappresentazione al Petit-Bourbon.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Bibliothèques de Lisieux — Répertoire théâtral",
+          "url": "https://www.mediatheques-lisieuxnormandie.fr/node/5107587",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        },
+        {
+          "ente": "Comédie-Française — Chronologie",
+          "url": "https://www.comedie-francaise.fr/chronologie",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-75c9daabd408e2": {
+      "titolo": "Scapino",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        },
+        {
+          "ente": "Comédie-Française — Chronologie",
+          "url": "https://www.comedie-francaise.fr/chronologie",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-757ad889b5907e": {
+      "titolo": "Tartufo",
+      "tipologia": "commedia",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        },
+        {
+          "ente": "Comédie-Française — Chronologie",
+          "url": "https://www.comedie-francaise.fr/chronologie",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-21d14b3217e32b": {
+      "titolo": "Zamore et Mirza",
+      "tipologia": "voce teatrale da precisare",
+      "cronologia": "Cronologia della singola opera da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-c0927722792038": {
+      "titolo": "Cinna",
+      "tipologia": "dramma classico",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-333e9191cd2001": {
+      "titolo": "Il Cid",
+      "tipologia": "dramma classico",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-b17fdc19d69feb": {
+      "titolo": "L'illusione comica",
+      "tipologia": "dramma classico",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-2bdc8b066abddd": {
+      "titolo": "Medea",
+      "tipologia": "dramma classico",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-107d7099f5df0a": {
+      "titolo": "Orazio",
+      "tipologia": "dramma classico",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-7fa21d7e5799e8": {
+      "titolo": "Poliuto",
+      "tipologia": "dramma classico",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-f869cb3a63e77a": {
+      "titolo": "Rodogune",
+      "tipologia": "dramma classico",
+      "cronologia": "Contesto dell'attività teatrale dell'autore; cronologia della singola opera da verificare.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "contesto_autore",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Ministère de la Culture — Repère théâtre",
+          "url": "https://histoiredesarts.culture.gouv.fr/Fiches-reperes/Theatre",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_contesto"
+        }
+      ]
+    },
+    "LET-d25586622b0862": {
+      "titolo": "Bradamante",
+      "tipologia": "voce teatrale da precisare",
+      "cronologia": "Cronologia della singola opera da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-edcc4b3dab7d09": {
+      "titolo": "Les Juives",
+      "tipologia": "voce teatrale da precisare",
+      "cronologia": "Cronologia della singola opera da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-c33570e4d7a98c": {
+      "titolo": "Alzira",
+      "tipologia": "tragedia",
+      "cronologia": "27 gennaio 1736, rappresentazione.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Bibliothèques de Lisieux — Répertoire théâtral",
+          "url": "https://www.mediatheques-lisieuxnormandie.fr/node/5107587",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        },
+        {
+          "ente": "La première réception tragique de Voltaire en Italie",
+          "url": "https://elibrary.narr.digital/xibrary/oec200820133",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-c70855cba8c381": {
+      "titolo": "Edipo",
+      "tipologia": "tragedia",
+      "cronologia": "18 novembre 1718, prima rappresentazione.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Bibliothèques de Lisieux — Répertoire théâtral",
+          "url": "https://www.mediatheques-lisieuxnormandie.fr/node/5107587",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-f5e763fa248282": {
+      "titolo": "Maometto",
+      "tipologia": "tragedia",
+      "cronologia": "Creazione nel 1741; pubblicazione nel 1742; rappresentazione parigina il 9 agosto 1742.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "BnF — Œuvres de Voltaire, notices d'autorité",
+          "url": "https://catalogue.bnf.fr/resultats-autorite-avancee.do?index=OEUV3&numNotice=11928669&pageRech=rat",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        },
+        {
+          "ente": "La première réception tragique de Voltaire en Italie",
+          "url": "https://elibrary.narr.digital/xibrary/oec200820133",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-4c8cae348b423c": {
+      "titolo": "Mérope",
+      "tipologia": "tragedia",
+      "cronologia": "20 febbraio 1743, rappresentazione parigina.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "La première réception tragique de Voltaire en Italie",
+          "url": "https://elibrary.narr.digital/xibrary/oec200820133",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-9c75994d2fe978": {
+      "titolo": "Zaira",
+      "tipologia": "tragedia",
+      "cronologia": "13 agosto 1732, rappresentazione.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "cronologia_opera",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Bibliothèques de Lisieux — Répertoire théâtral",
+          "url": "https://www.mediatheques-lisieuxnormandie.fr/node/5107587",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        },
+        {
+          "ente": "La première réception tragique de Voltaire en Italie",
+          "url": "https://elibrary.narr.digital/xibrary/oec200820133",
+          "data_consultazione": "2026-12-10",
+          "livello": "riferimento_specifico"
+        }
+      ]
+    },
+    "LET-bc55c030287d3e": {
+      "titolo": "Cléopâtre captive",
+      "tipologia": "voce teatrale da precisare",
+      "cronologia": "Cronologia della singola opera da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
+    },
+    "LET-5ea29dd2165f62": {
+      "titolo": "Eugène",
+      "tipologia": "voce teatrale da precisare",
+      "cronologia": "Cronologia della singola opera da verificare mediante fonte specifica.",
+      "epoche_documentate_o_proposte": [],
+      "tipo_evidenza": "verifica_necessaria",
+      "stato": "ricerca_da_completare",
+      "fonti": []
     }
   }
 }
