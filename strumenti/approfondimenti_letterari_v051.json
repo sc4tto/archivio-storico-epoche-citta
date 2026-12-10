@@ -2493,11 +2493,19 @@
     "LET-ee15b6fa32916f": {
       "titolo": "Le mille e una notte (raccolta narrativa)",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Raccolta narrativa stratificata; la fonte attesta un frammento del XIV secolo. P5 riguarda il testimone, non l’origine di tutte le narrazioni.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "attestazione_manuscritta",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "British Library — Or 2601, frammento delle Mille e una notte",
+          "url": "https://searcharchives.bl.uk/catalog/040-002755965",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-a0e0ad5bd1357e": {
       "titolo": "Trilogia del teatro delle ombre di Ibn Dāniyāl",
@@ -3074,20 +3082,36 @@
     "LET-5499522bc3e1a4": {
       "titolo": "Ciclo arturiano",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Tradizione arturiana plurale: la fonte colloca le grandi elaborazioni nel XII–XIII secolo e il ciclo della Vulgata all’inizio del XIII secolo.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "attestazione_manuscritta",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "British Library — King Arthur: fable, fact and fiction",
+          "url": "https://www.bl.uk/stories/blogs/posts/king-arthur-fable-fact-and-fiction",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-13934c3d2f413a": {
       "titolo": "Ciclo dell'Ulster",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Ciclo narrativo irlandese: la fonte attesta frammenti in un manoscritto del XV–XVI secolo. P5 indica il testimone medievale, non l’origine orale del ciclo.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "attestazione_manuscritta",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "British Library — Egerton MS 93, Ulster Cycle tales",
+          "url": "https://searcharchives.bl.uk/?f%5Bcollection_area_ssi%5D%5B%5D=Western+Manuscripts&f%5Blanguage_ssim%5D%5B%5D=Irish&f%5Blevel_ssi%5D%5B%5D=%5B32%5D+Fonds&f%5Bmaterial_type_si%5D%5B%5D=Archives+and+Manuscripts&f%5Bproject_collections_ssim%5D%5B%5D=Egerton+Manuscripts&per_page=20&sort=date",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-7715c1924aa928": {
       "titolo": "Odino, Thor, Loki, Ragnarök",
@@ -3101,11 +3125,19 @@
     "LET-daaa291766876a": {
       "titolo": "Sigfrido, Brunilde, Nibelunghi",
       "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Tradizione nibelungica attestata in un frammento medio-neerlandese tradotto dal Nibelungenlied, datato intorno al 1200.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "attestazione_manuscritta",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "British Library — Egerton MS 2323, Nevelingenlied",
+          "url": "https://searcharchives.bl.uk/catalog/040-001983272",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-408d53e3a4ea6b": {
       "titolo": "Chorev",
