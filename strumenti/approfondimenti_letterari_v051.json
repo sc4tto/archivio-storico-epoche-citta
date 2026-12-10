@@ -5189,11 +5189,19 @@
     "LET-fe0fdd412e9db1": {
       "titolo": "The Rover",
       "tipologia": "dramma",
-      "cronologia": "Identificazione e cronologia individuale da verificare.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Identificazione e testimonianza bibliografica confermate dalla fonte istituzionale; la datazione individuale richiede una fonte cronologica specifica.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Folger Shakespeare Library — catalogo, The Rover",
+          "url": "https://catalog.folger.edu/record/834137",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-6a24b351b3cd73": {
       "titolo": "Epicoene",
@@ -5414,11 +5422,19 @@
     "LET-d46265b682398e": {
       "titolo": "Peccato che sia una sgualdrina",
       "tipologia": "dramma",
-      "cronologia": "Identificazione e cronologia individuale da verificare.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Identificazione e testimonianza bibliografica confermate dalla fonte istituzionale; la datazione individuale richiede una fonte cronologica specifica.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Folger — Early Modern English Drama, ’Tis Pity She’s a Whore",
+          "url": "https://emed.folger.edu/tpsw",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-6a87d5e2c05c1e": {
       "titolo": "L'opera del mendicante",
@@ -5495,11 +5511,19 @@
     "LET-d7d3797b5220d0": {
       "titolo": "La tragedia spagnola",
       "tipologia": "dramma",
-      "cronologia": "Identificazione e cronologia individuale da verificare.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Identificazione e testimonianza bibliografica confermate dalla fonte istituzionale; la datazione individuale richiede una fonte cronologica specifica.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Folger — Early Modern English Drama, The Spanish Tragedy",
+          "url": "https://www.earlymodernenglishdrama.folger.edu/st",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-bcefc38c27fc23": {
       "titolo": "The Changeling",
@@ -5558,20 +5582,36 @@
     "LET-4c5002aee66615": {
       "titolo": "Love for Love",
       "tipologia": "dramma",
-      "cronologia": "Identificazione e cronologia individuale da verificare.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Identificazione e testimonianza bibliografica confermate dalla fonte istituzionale; la datazione individuale richiede una fonte cronologica specifica.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Folger — Catalogue of English Literary Manuscripts, Congreve",
+          "url": "https://celm.folger.edu/authors/congrevewilliam.html",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-7eeb69d4959f78": {
       "titolo": "The Way of the World",
       "tipologia": "dramma",
-      "cronologia": "Identificazione e cronologia individuale da verificare.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Identificazione e testimonianza bibliografica confermate dalla fonte istituzionale; la datazione individuale richiede una fonte cronologica specifica.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Folger — Catalogue of English Literary Manuscripts, Congreve",
+          "url": "https://celm.folger.edu/authors/congrevewilliam.html",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-c9c3d29fe9f9bb": {
       "titolo": "Amleto",
@@ -5666,11 +5706,19 @@
     "LET-5949285384b397": {
       "titolo": "Edoardo III (alcuni titoli in collaborazione o con attribuzione discussa)",
       "tipologia": "dramma",
-      "cronologia": "Attribuzione parziale discussa; cronologia da verificare con edizione critica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Identificazione e testimonianza bibliografica confermate dalla fonte istituzionale; la datazione individuale richiede una fonte cronologica specifica.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Folger Shakespeare Library — Edward III, prima edizione",
+          "url": "https://shakespearedocumented.folger.edu/resource/document/edward-iii-first-edition",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-008601a89d0bc0": {
       "titolo": "Enrico IV parte I",
