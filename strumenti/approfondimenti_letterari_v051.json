@@ -2284,39 +2284,71 @@
     },
     "LET-3b5fbf44bb4eb4": {
       "titolo": "Le opere e i giorni",
-      "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Hesiod",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0020/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-d32b7c45b18f4b": {
       "titolo": "Teogonia",
-      "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Hesiod",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0020/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-75c6b9e7e2bb36": {
       "titolo": "Iliade",
-      "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Homer",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0012/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-f0ae7a76e830d1": {
       "titolo": "Odissea",
-      "tipologia": "voce da precisare",
-      "cronologia": "Identificazione, tipologia e cronologia da verificare tramite fonte individuale; nessuna assegnazione storica automatica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Homer",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0012/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-c397ae67ee1e48": {
       "titolo": "Apollonio Rodio, Argonautiche",
@@ -6957,6 +6989,754 @@
           "url": "https://teara.govt.nz/en/whakapapa-genealogy",
           "data_consultazione": "2026-12-10",
           "livello": "riferimento_bibliografico"
+        }
+      ]
+    },
+    "LET-af7c9091cf9a1f": {
+      "titolo": "Ippolito",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Euripides",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0006/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-06add4ea3c04a3": {
+      "titolo": "Edipo a Colono",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Sophocles",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0011/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-cf2e27c9f9e9b0": {
+      "titolo": "Le vespe",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Aristophanes",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0019/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-cb468c21e5bdcd": {
+      "titolo": "Le Baccanti",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Euripides",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0006/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-fd92ef17c35584": {
+      "titolo": "Antigone",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Sophocles",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0011/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-66b0f1fc428a6b": {
+      "titolo": "Ifigenia in Tauride",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Euripides",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0006/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-da102659c09c2f": {
+      "titolo": "Agamennone",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Aeschylus",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0085/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-5b7027b684e8f9": {
+      "titolo": "Le rane",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Aristophanes",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0019/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-e8174adc1b62a2": {
+      "titolo": "Le donne alle Tesmoforie",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Aristophanes",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0019/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-2a876ba8cbea94": {
+      "titolo": "Ione",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Euripides",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0006/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-a4534391a9c4de": {
+      "titolo": "Le Troiane",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Euripides",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0006/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-3d8162e87bc8dd": {
+      "titolo": "Eracle",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Euripides",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0006/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-5590008d2e85ad": {
+      "titolo": "Lisistrata",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Aristophanes",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0019/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-7b8e157c388fa1": {
+      "titolo": "Medea",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Euripides",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0006/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-b02caf71321350": {
+      "titolo": "I Persiani",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Aeschylus",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0085/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-cb78f221704ed0": {
+      "titolo": "Andromaca",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Euripides",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0006/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-20477363f61458": {
+      "titolo": "Alcesti",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Euripides",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0006/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-aeedc3ec475771": {
+      "titolo": "Sette contro Tebe",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Aeschylus",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0085/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-b80b1f55e58a67": {
+      "titolo": "Elena",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Euripides",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0006/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-288db141b19886": {
+      "titolo": "I cavalieri",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Aristophanes",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0019/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-3a69ed99d87018": {
+      "titolo": "Oreste",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Euripides",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0006/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-5785fb7662d137": {
+      "titolo": "Le nuvole",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Aristophanes",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0019/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-dc9ab698f7e7aa": {
+      "titolo": "Ecuba",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Euripides",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0006/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-23e74fd0864ddd": {
+      "titolo": "Gli uccelli",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Aristophanes",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0019/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-e58c9f33fa5a80": {
+      "titolo": "La pace",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Aristophanes",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0019/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-b07bb117d9561c": {
+      "titolo": "Le Trachinie",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Sophocles",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0011/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-a5ed8dfe2bd76b": {
+      "titolo": "Le supplici",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Euripides",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0006/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-6babd5e35e1e70": {
+      "titolo": "Le donne al parlamento",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Aristophanes",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0019/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-5c8b2b39c74ade": {
+      "titolo": "Le Coefore",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Aeschylus",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0085/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-4b9bbfd412bafd": {
+      "titolo": "Aiace",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Sophocles",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0011/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-ec6a789091b6b4": {
+      "titolo": "Edipo re",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Sophocles",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0011/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-6e91893c3acd6e": {
+      "titolo": "Gli Acarnesi",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Aristophanes",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0019/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-5172d710a9bae9": {
+      "titolo": "Prometeo incatenato (attribuzione discussa)",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Aeschylus",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0085/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-1fd9c530239ac0": {
+      "titolo": "Le supplici",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Aeschylus",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0085/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-a3708d8d882c2f": {
+      "titolo": "Gli Eraclidi",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Euripides",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0006/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-073f79ed1b1b3c": {
+      "titolo": "Le Eumenidi",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Aeschylus",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0085/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-300e657cb432d1": {
+      "titolo": "Reso (attribuzione discussa)",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Euripides",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0006/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-f87d57027dc156": {
+      "titolo": "Pluto",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Aristophanes",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0019/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-152b3eaabdabbd": {
+      "titolo": "Elettra",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Euripides",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0006/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-e8b9f0c25c0f2c": {
+      "titolo": "Elettra",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Sophocles",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0011/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-f0effabb2bb2f2": {
+      "titolo": "Filottete",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Sophocles",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0011/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-27f6f83d40aa84": {
+      "titolo": "Ifigenia in Aulide",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Euripides",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0006/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-cc6dc31805f37d": {
+      "titolo": "Il Ciclope",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Euripides",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0006/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
+    },
+    "LET-9ac94e4a58fd66": {
+      "titolo": "Le Fenicie",
+      "tipologia": "opera letteraria greca antica",
+      "cronologia": "Il catalogo digitale conferma l’identificazione dell’opera nel corpus dell’autore; la datazione puntuale resta da verificare con un’edizione o studio specifico.",
+      "epoche_documentate_o_proposte": [
+        "P3"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Perseus Digital Library — Euripides",
+          "url": "https://atlas.perseus.tufts.edu/library/urn%3Acts%3AgreekLit%3Atlg0006/",
+          "data_consultazione": "2026-12-10"
         }
       ]
     }
