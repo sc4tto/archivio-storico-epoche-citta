@@ -1913,11 +1913,19 @@
     "LET-9f24bed8de68dd": {
       "titolo": "Shibaraku",
       "tipologia": "voce da precisare",
-      "cronologia": "Repertorio kabuki; distinguere prima rappresentazione e versione corrente.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "fonti": [],
-      "stato": "ricerca_da_completare"
+      "cronologia": "Scena del repertorio Kabuki-Jūhachiban, attribuita nella fonte alla prima esecuzione di Ichikawa Danjūrō I; P6 si riferisce al periodo Edo.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "tradizione_performativa",
+      "fonti": [
+        {
+          "ente": "Japan Arts Council — Kabuki A to Z: Shibaraku",
+          "url": "https://www2.ntj.jac.go.jp/dglib/modules/kabuki_dic_en/entry.php?entryid=1153",
+          "data_consultazione": "2026-12-10"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
     },
     "LET-dd400add7a7e41": {
       "titolo": "Sotoba Komachi",
@@ -2095,11 +2103,19 @@
     "LET-9f8efdc501d3b1": {
       "titolo": "Maschere Hahoe",
       "tipologia": "voce da precisare",
-      "cronologia": "Patrimonio materiale e performativo; non opera letteraria unitaria.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "fonti": [],
-      "stato": "ricerca_da_completare"
+      "cronologia": "Maschere e dramma danzato Hahoe derivati dai riti sciamanici del villaggio; la fonte ne colloca la tradizione nella dinastia Goryeo.",
+      "epoche_documentate_o_proposte": [
+        "P5"
+      ],
+      "tipo_evidenza": "tradizione_performativa",
+      "fonti": [
+        {
+          "ente": "National Folk Museum of Korea — Hahoe Byeolsingut Talnori",
+          "url": "https://folkency.nfm.go.kr/en/topic/detail/1437",
+          "data_consultazione": "2026-12-10"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
     },
     "LET-ff70e5e06e7372": {
       "titolo": "Pansori",
@@ -2152,11 +2168,19 @@
     "LET-2119e3f5e2737b": {
       "titolo": "Drime Kunden",
       "tipologia": "voce da precisare",
-      "cronologia": "Titolo del repertorio tibetano; identificazione e datazione specifiche da verificare.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "fonti": [],
-      "stato": "ricerca_da_completare"
+      "cronologia": "Tradizione narrativa tibetana documentata in un libro manoscritto; P6 si riferisce alla trasformazione in dramma lhamo del XVII secolo indicata dalla bibliografia specialistica.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "tradizione_testuale",
+      "fonti": [
+        {
+          "ente": "British Library — The Story of Drimet Kunden",
+          "url": "https://searcharchives.bl.uk/catalog/040-003318133",
+          "data_consultazione": "2026-12-10"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
     },
     "LET-787d55c99e5634": {
       "titolo": "Epopea di Gesar (fonte epica)",
@@ -2313,11 +2337,19 @@
     "LET-abfa0ef844c285": {
       "titolo": "Yama Zatdaw (tradizione del Rāmāyaṇa)",
       "tipologia": "voce da precisare",
-      "cronologia": "Tradizione birmana; cronologia delle versioni da verificare.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "fonti": [],
-      "stato": "ricerca_da_completare"
+      "cronologia": "La fonte descrive Yama Pya-zat-taw-gyi come dramma birmano della fine del XVIII o dell’inizio del XIX secolo; P6 designa la redazione scenica settecentesca.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "tradizione_performativa",
+      "fonti": [
+        {
+          "ente": "Universities Historical Research Centre — The Ramayana Drama in Myanmar",
+          "url": "https://www.uclmyanmar.org/wp-content/uploads/2016/01/8-The-Ramayana-Drama-in-Myanmar.pdf",
+          "data_consultazione": "2026-12-10"
+        }
+      ],
+      "stato": "approfondimento_preliminare"
     },
     "LET-d7735074b6dd0e": {
       "titolo": "Ciclo epico troiano",
