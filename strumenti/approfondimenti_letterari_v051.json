@@ -5036,11 +5036,19 @@
     "LET-edcc4b3dab7d09": {
       "titolo": "Les Juives",
       "tipologia": "voce teatrale da precisare",
-      "cronologia": "Cronologia della singola opera da verificare mediante fonte specifica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Identificazione e inquadramento storico confermati da fonte bibliografica o istituzionale.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Gallica — Bibliothèque nationale de France, Garnier",
+          "url": "https://gallica.bnf.fr/selections/fr/html/classiques-de-la-litterature-francaise-acces-par-ordre-alphabetique-dauteur-lettre-g",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-c33570e4d7a98c": {
       "titolo": "Alzira",
@@ -5153,20 +5161,36 @@
     "LET-bc55c030287d3e": {
       "titolo": "Cléopâtre captive",
       "tipologia": "voce teatrale da precisare",
-      "cronologia": "Cronologia della singola opera da verificare mediante fonte specifica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Identificazione e inquadramento storico confermati da fonte bibliografica o istituzionale.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Bibliothèque nationale de France — Cléopâtre captive",
+          "url": "https://www.bnf.fr/fr/mediatheque/cleopatre-captive-detienne-jodelle-1553",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-5ea29dd2165f62": {
       "titolo": "Eugène",
       "tipologia": "voce teatrale da precisare",
-      "cronologia": "Cronologia della singola opera da verificare mediante fonte specifica.",
-      "epoche_documentate_o_proposte": [],
-      "tipo_evidenza": "verifica_necessaria",
-      "stato": "ricerca_da_completare",
-      "fonti": []
+      "cronologia": "Identificazione e inquadramento storico confermati da fonte bibliografica o istituzionale.",
+      "epoche_documentate_o_proposte": [
+        "P6"
+      ],
+      "tipo_evidenza": "attestazione_testuale",
+      "stato": "approfondimento_preliminare",
+      "fonti": [
+        {
+          "ente": "Treccani — Étienne Jodelle",
+          "url": "https://www.treccani.it/enciclopedia/etienne-jodelle/",
+          "data_consultazione": "2026-12-10"
+        }
+      ]
     },
     "LET-b588283b31a39f": {
       "titolo": "The Dutch Lover",
